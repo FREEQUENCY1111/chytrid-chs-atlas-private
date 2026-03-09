@@ -1,0 +1,437 @@
+{
+  "aligned_fasta": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644_seed_aligned.fasta",
+  "domain_name": "CS1",
+  "model_source": "LOCAL_CUSTOM",
+  "output_hmm": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm",
+  "pfam_accession_expected": "PF01644",
+  "reference_fasta": "/Users/romanjavorek/chytrid_chs/chs_classifier/reference/div1_ref_sequences.fasta",
+  "rpsblast_results": "/Users/romanjavorek/chytrid_chs/output/rpsblast_results.txt",
+  "seed_count": 65,
+  "seed_fasta": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644_seed_domains.fasta",
+  "seed_metadata": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644_seed_metadata.tsv",
+  "threshold_mode": "evalue<=1e-05",
+  "tool_versions": {
+    "hmmbuild": {
+      "path": "/opt/anaconda3/pkgs/hmmer-3.4-h5eaf441_3/bin/hmmbuild",
+      "version": "# hmmbuild :: profile HMM construction from multiple sequence alignments"
+    },
+    "hmmsearch": {
+      "path": "/Users/romanjavorek/chytrid_chs/hmmer_bin/hmmsearch",
+      "version": "# hmmsearch :: search profile(s) against a sequence database"
+    },
+    "mafft": {
+      "path": "/opt/anaconda3/pkgs/mafft-7.526-hfdf4475_0/bin/mafft",
+      "version": "v7.526 (2024/Apr/26)"
+    }
+  },
+  "validation_details": {
+    "div1_ref": {
+      "Anaeromyces_robustus__I/II/III__ORX82831.1": {
+        "end": 821,
+        "evalue": 1.5e-74,
+        "score": 241.3,
+        "start": 661
+      },
+      "Batrachochytrium_dendrobatidis_JAM81__I/II/III__EGF80647.1": {
+        "end": 259,
+        "evalue": 1.6e-78,
+        "score": 254.2,
+        "start": 97
+      },
+      "Batrachochytrium_dendrobatidis_JEL423__I/II/III__OAJ45205.1": {
+        "end": 496,
+        "evalue": 3.8e-81,
+        "score": 262.8,
+        "start": 334
+      },
+      "Batrachochytrium_dendrobatidis__I/II/III__KAJ8329389.1": {
+        "end": 496,
+        "evalue": 3.8e-81,
+        "score": 262.8,
+        "start": 334
+      },
+      "Batrachochytrium_salamandrivorans__I/II/III__KAH9264370.1": {
+        "end": 1520,
+        "evalue": 2.6e-77,
+        "score": 250.3,
+        "start": 1358
+      },
+      "Blyttiomyces_sp_JEL0837__I/II/III__KAJ3332865.1": {
+        "end": 491,
+        "evalue": 2.1e-83,
+        "score": 270.1,
+        "start": 329
+      },
+      "Boothiomyces_macroporosus__I/II/III__KAJ3258048.1": {
+        "end": 356,
+        "evalue": 7.8e-81,
+        "score": 261.8,
+        "start": 194
+      },
+      "Boothiomyces_sp_JEL0838__I/II/III__KAJ3314852.1": {
+        "end": 350,
+        "evalue": 9.5e-86,
+        "score": 277.8,
+        "start": 188
+      },
+      "Boothiomyces_sp_JEL0866__I/II/III__KAJ3322669.1": {
+        "end": 374,
+        "evalue": 2.3e-70,
+        "score": 227.7,
+        "start": 220
+      },
+      "Borealophlyctis_nickersoniae__I/II/III__KAJ3282861.1": {
+        "end": 379,
+        "evalue": 2.6e-80,
+        "score": 260.1,
+        "start": 218
+      },
+      "Caulochytrium_protostelioides__I/II/III__RKP02920.1": {
+        "end": 240,
+        "evalue": 5.7e-85,
+        "score": 275.2,
+        "start": 78
+      },
+      "Chytridiales_sp_JEL_0842__I/II/III__KAJ3415249.1": {
+        "end": 580,
+        "evalue": 3.6e-56,
+        "score": 181.6,
+        "start": 402
+      },
+      "Chytridium_lagenaria__I/II/III__KAI8847542.1": {
+        "end": 388,
+        "evalue": 1.5e-77,
+        "score": 251.1,
+        "start": 221
+      },
+      "Chytriomyces_cf_hyalinus_JEL632__I/II/III__KAI8843989.1": {
+        "end": 692,
+        "evalue": 4.3e-76,
+        "score": 246.4,
+        "start": 527
+      },
+      "Chytriomyces_confervae__I/II/III__TPX75821.1": {
+        "end": 694,
+        "evalue": 6.6e-76,
+        "score": 245.8,
+        "start": 529
+      },
+      "Chytriomyces_hyalinus__I/II/III__KAJ3244018.1": {
+        "end": 694,
+        "evalue": 6.7e-76,
+        "score": 245.7,
+        "start": 529
+      },
+      "Chytriomyces_sp_MP71__I/II/III__KAI8620208.1": {
+        "end": 531,
+        "evalue": 3.4e-77,
+        "score": 249.9,
+        "start": 366
+      },
+      "Cladochytrium_replicatum__I/II/III__KAI8808100.1": {
+        "end": 436,
+        "evalue": 1e-60,
+        "score": 196.4,
+        "start": 273
+      },
+      "Cladochytrium_tenue__I/II/III__KAJ1554890.1": {
+        "end": 473,
+        "evalue": 6.7e-86,
+        "score": 278.2,
+        "start": 311
+      },
+      "Clydaea_vesicula__I/II/III__KAJ3225508.1": {
+        "end": 889,
+        "evalue": 5.8e-83,
+        "score": 268.7,
+        "start": 727
+      },
+      "Dinochytrium_kinnereticum__I/II/III__KAJ3208139.1": {
+        "end": 1335,
+        "evalue": 6.9e-79,
+        "score": 255.4,
+        "start": 1168
+      },
+      "Entophlyctis_helioformis__I/II/III__KAI8930059.1": {
+        "end": 447,
+        "evalue": 4.6e-79,
+        "score": 256.0,
+        "start": 286
+      },
+      "Entophlyctis_luteolus__I/II/III__KAJ3201071.1": {
+        "end": 843,
+        "evalue": 5.8e-75,
+        "score": 242.7,
+        "start": 676
+      },
+      "Entophlyctis_sp_JEL0112__I/II/III__KAJ3385127.1": {
+        "end": 405,
+        "evalue": 2.3e-85,
+        "score": 276.5,
+        "start": 243
+      },
+      "Fimicolochytrium_jonesii__I/II/III__KAI8822864.1": {
+        "end": 492,
+        "evalue": 9.4e-71,
+        "score": 229.0,
+        "start": 331
+      },
+      "Gaertneriomyces_semiglobifer__I/II/III__KAI8997956.1": {
+        "end": 385,
+        "evalue": 4.1e-86,
+        "score": 279.0,
+        "start": 223
+      },
+      "Gaertneriomyces_sp_JEL0708__I/II/III__KAJ3188412.1": {
+        "end": 462,
+        "evalue": 1.7e-84,
+        "score": 273.7,
+        "start": 300
+      },
+      "Geranomyces_michiganensis__I/II/III__KAJ3158680.1": {
+        "end": 517,
+        "evalue": 4.6e-83,
+        "score": 269.0,
+        "start": 354
+      },
+      "Geranomyces_variabilis__I/II/III__KAJ3145546.1": {
+        "end": 530,
+        "evalue": 2.9e-83,
+        "score": 269.7,
+        "start": 367
+      },
+      "Globomyces_pollinis-pini__I/II/III__KAI8902281.1": {
+        "end": 348,
+        "evalue": 4.6e-83,
+        "score": 269.0,
+        "start": 186
+      },
+      "Globomyces_sp_JEL0801__I/II/III__KAJ2994869.1": {
+        "end": 488,
+        "evalue": 8.8e-85,
+        "score": 274.6,
+        "start": 422
+      },
+      "Gonapodya_prolifera_JEL478__I/II/III__KXS14698.1": {
+        "end": 369,
+        "evalue": 9e-68,
+        "score": 219.3,
+        "start": 200
+      },
+      "Gonapodya_sp_JEL0774__I/II/III__KAJ3338558.1": {
+        "end": 288,
+        "evalue": 1.7e-69,
+        "score": 224.9,
+        "start": 120
+      },
+      "Gorgonomyces_haynaldii__I/II/III__KAI8907300.1": {
+        "end": 345,
+        "evalue": 2.3e-87,
+        "score": 283.0,
+        "start": 183
+      },
+      "Hyaloraphidium_curvatum__I/II/III__KAI9031195.1": {
+        "end": 314,
+        "evalue": 5.1e-70,
+        "score": 226.6,
+        "start": 153
+      },
+      "Irineochytrium_annulatum__I/II/III__KAJ3148053.1": {
+        "end": 399,
+        "evalue": 5e-79,
+        "score": 255.9,
+        "start": 237
+      },
+      "Kappamyces_sp_JEL0680__I/II/III__KAJ3367563.1": {
+        "end": 1068,
+        "evalue": 6.1e-66,
+        "score": 213.4,
+        "start": 907
+      },
+      "Kappamyces_sp_JEL0829__I/II/III__KAJ3306134.1": {
+        "end": 329,
+        "evalue": 5.7e-85,
+        "score": 275.2,
+        "start": 167
+      },
+      "Lobulomyces_angularis__I/II/III__KAJ3397553.1": {
+        "end": 406,
+        "evalue": 6e-79,
+        "score": 255.6,
+        "start": 249
+      },
+      "Neocallimastix_californiae__I/II/III__ORY73503.1": {
+        "end": 471,
+        "evalue": 5.4e-82,
+        "score": 265.5,
+        "start": 311
+      },
+      "Neocallimastix_lanati_nom_inval__I/II/III__KAG4104029.1": {
+        "end": 471,
+        "evalue": 5.4e-82,
+        "score": 265.5,
+        "start": 311
+      },
+      "Nowakowskiella_sp_JEL0078__I/II/III__KAJ1565946.1": {
+        "end": 574,
+        "evalue": 1.2e-77,
+        "score": 251.4,
+        "start": 413
+      },
+      "Nowakowskiella_sp_JEL0407__I/II/III__KAJ3130294.1": {
+        "end": 330,
+        "evalue": 2.6e-77,
+        "score": 250.4,
+        "start": 169
+      },
+      "Obelidium_mucronatum__I/II/III__KAI9327092.1": {
+        "end": 744,
+        "evalue": 7e-75,
+        "score": 242.4,
+        "start": 578
+      },
+      "Phlyctochytrium_arcticum__I/II/III__KAI9091744.1": {
+        "end": 614,
+        "evalue": 1.7e-75,
+        "score": 244.4,
+        "start": 453
+      },
+      "Phlyctochytrium_bullatum__I/II/III__KAJ3113392.1": {
+        "end": 640,
+        "evalue": 2.5e-76,
+        "score": 247.2,
+        "start": 473
+      },
+      "Phlyctochytrium_planicorne__I/II/III__KAJ3097499.1": {
+        "end": 497,
+        "evalue": 3.7e-83,
+        "score": 269.4,
+        "start": 335
+      },
+      "Physocladia_obscura__I/II/III__KAJ3113796.1": {
+        "end": 367,
+        "evalue": 1.1e-77,
+        "score": 251.5,
+        "start": 201
+      },
+      "Piromyces_finnis__I/II/III__ORX48099.1": {
+        "end": 440,
+        "evalue": 7e-86,
+        "score": 278.2,
+        "start": 278
+      },
+      "Piromyces_sp_E2__I/II/III__OUM68694.1": {
+        "end": 403,
+        "evalue": 1.4e-82,
+        "score": 267.4,
+        "start": 243
+      },
+      "Podochytrium_sp_JEL0797__I/II/III__KAJ3064834.1": {
+        "end": 427,
+        "evalue": 4.9e-85,
+        "score": 275.4,
+        "start": 265
+      },
+      "Polychytrium_aggregatum__I/II/III__KAI9206504.1": {
+        "end": 331,
+        "evalue": 1.8e-78,
+        "score": 254.1,
+        "start": 166
+      },
+      "Polyrhizophydium_stewartii__I/II/III__KAL2918753.1": {
+        "end": 662,
+        "evalue": 2.4e-79,
+        "score": 256.9,
+        "start": 500
+      },
+      "Powellomyces_hirtus__I/II/III__KAI8904640.1": {
+        "end": 527,
+        "evalue": 1.2e-85,
+        "score": 277.4,
+        "start": 365
+      },
+      "Rhizoclosmatium_globosum__I/II/III__ORY48846.1": {
+        "end": 341,
+        "evalue": 3.8e-115,
+        "score": 373.3,
+        "start": 218
+      },
+      "Rhizoclosmatium_sp_JEL0117__I/II/III__KAJ3288999.1": {
+        "end": 640,
+        "evalue": 3.5e-76,
+        "score": 246.6,
+        "start": 475
+      },
+      "Rhizophlyctis_rosea__I/II/III__KAJ3042656.1": {
+        "end": 363,
+        "evalue": 4.9e-79,
+        "score": 255.9,
+        "start": 202
+      },
+      "Siphonaria_sp_JEL0065__I/II/III__KAJ3029489.1": {
+        "end": 413,
+        "evalue": 2.9e-85,
+        "score": 276.2,
+        "start": 251
+      },
+      "Spizellomyces_punctatus_DAOM_BR117__I/II/III__KNC99359.1": {
+        "end": 458,
+        "evalue": 4.7e-84,
+        "score": 272.2,
+        "start": 296
+      },
+      "Spizellomyces_sp_palustris__I/II/III__TPX66804.1": {
+        "end": 437,
+        "evalue": 3.8e-82,
+        "score": 266.1,
+        "start": 275
+      },
+      "Synchytrium_endobioticum__I/II/III__TPX47919.1": {
+        "end": 534,
+        "evalue": 6.6e-79,
+        "score": 255.5,
+        "start": 373
+      },
+      "Synchytrium_microbalum__I/II/III__TPX34360.1": {
+        "end": 539,
+        "evalue": 4.2e-79,
+        "score": 256.2,
+        "start": 378
+      },
+      "Terramyces_sp_JEL0728__I/II/III__KAJ3275492.1": {
+        "end": 349,
+        "evalue": 1e-85,
+        "score": 277.6,
+        "start": 187
+      },
+      "Thoreauomyces_humboldtii__I/II/III__KAJ3011050.1": {
+        "end": 429,
+        "evalue": 1.1e-85,
+        "score": 277.6,
+        "start": 267
+      },
+      "Zopfochytrium_polystomum__I/II/III__KAI9361230.1": {
+        "end": 313,
+        "evalue": 5e-79,
+        "score": 255.9,
+        "start": 152
+      }
+    },
+    "div2_ref": {},
+    "div3_ref": {
+      "Globomyces_sp_JEL0801__VI__KAJ2996769.1": {
+        "end": 794,
+        "evalue": 2.2e-48,
+        "score": 156.3,
+        "start": 670
+      },
+      "Polyrhizophydium_stewartii__VI__KAL2912427.1": {
+        "end": 78,
+        "evalue": 6.4e-77,
+        "score": 249.1,
+        "start": 25
+      }
+    }
+  },
+  "validation_summary": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644_validation_summary.tsv"
+}

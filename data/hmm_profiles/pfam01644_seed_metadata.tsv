@@ -1,0 +1,66 @@
+accession	source_header	start	end	bits	evalue	pident	aln_len	extracted_len
+EGF80647.1	Batrachochytrium_dendrobatidis_JAM81__I/II/III__EGF80647.1 EGF80647.1 hypothetical protein BATDEDRAFT_19415 [Batrachochytrium dendrobatidis JAM81]	97	259	276.0	9.64e-89	55.215	163	163
+KAG4104029.1	Neocallimastix_lanati_nom_inval__I/II/III__KAG4104029.1 KAG4104029.1 hypothetical protein H8356DRAFT_981495 [Neocallimastix lanati (nom. inval.)]	311	471	306.0	1.22e-98	63.804	163	161
+KAH9264370.1	Batrachochytrium_salamandrivorans__I/II/III__KAH9264370.1 KAH9264370.1 hypothetical protein BASA83_012127 [Batrachochytrium salamandrivorans]	1358	1520	282.0	1.19e-87	57.055	163	163
+KAI8620208.1	Chytriomyces_sp_MP71__I/II/III__KAI8620208.1 KAI8620208.1 chitin synthase-domain-containing protein [Chytriomyces sp. MP71]	366	531	267.0	1.64e-83	57.738	168	166
+KAI8808100.1	Cladochytrium_replicatum__I/II/III__KAI8808100.1 KAI8808100.1 chitin synthase-domain-containing protein [Cladochytrium replicatum]	273	436	189.0	1.78e-55	43.452	168	164
+KAI8822864.1	Fimicolochytrium_jonesii__I/II/III__KAI8822864.1 KAI8822864.1 chitin synthetase [Fimicolochytrium jonesii]	332	492	264.0	2.24e-82	56.79	162	161
+KAI8843989.1	Chytriomyces_cf_hyalinus_JEL632__I/II/III__KAI8843989.1 KAI8843989.1 chitin synthase-domain-containing protein [Chytriomyces cf. hyalinus JEL632]	527	692	263.0	1.36e-81	55.952	168	166
+KAI8847542.1	Chytridium_lagenaria__I/II/III__KAI8847542.1 KAI8847542.1 chitin synthase-domain-containing protein [Chytridium lagenaria]	221	388	262.0	1.37e-82	55.03	169	168
+KAI8902281.1	Globomyces_pollinis-pini__I/II/III__KAI8902281.1 KAI8902281.1 chitin synthase-domain-containing protein [Globomyces pollinis-pini]	186	348	311.0	1.55e-101	65.644	163	163
+KAI8904640.1	Powellomyces_hirtus__I/II/III__KAI8904640.1 KAI8904640.1 chitin synthase-domain-containing protein [Powellomyces hirtus]	365	527	326.0	1.41e-105	69.939	163	163
+KAI8907300.1	Gorgonomyces_haynaldii__I/II/III__KAI8907300.1 KAI8907300.1 chitin synthase-domain-containing protein [Gorgonomyces haynaldii]	183	345	339.0	4.43e-112	74.233	163	163
+KAI8930059.1	Entophlyctis_helioformis__I/II/III__KAI8930059.1 KAI8930059.1 chitin synthase-domain-containing protein [Entophlyctis helioformis]	286	447	286.0	1.3e-90	57.055	163	162
+KAI8997956.1	Gaertneriomyces_semiglobifer__I/II/III__KAI8997956.1 KAI8997956.1 chitin synthase-domain-containing protein [Gaertneriomyces semiglobifer]	223	385	341.0	7.85e-113	73.006	163	163
+KAI9031195.1	Hyaloraphidium_curvatum__I/II/III__KAI9031195.1 KAI9031195.1 glycosyltransferase family 2 protein [Hyaloraphidium curvatum]	153	314	259.0	1.35e-81	49.693	163	162
+KAI9091744.1	Phlyctochytrium_arcticum__I/II/III__KAI9091744.1 KAI9091744.1 chitin synthase-domain-containing protein [Phlyctochytrium arcticum]	453	614	272.0	6.61e-85	55.758	165	162
+KAI9206504.1	Polychytrium_aggregatum__I/II/III__KAI9206504.1 KAI9206504.1 chitin synthase 1 [Polychytrium aggregatum]	166	331	299.0	5.01e-96	62.048	166	166
+KAI9327092.1	Obelidium_mucronatum__I/II/III__KAI9327092.1 KAI9327092.1 chitin synthase-domain-containing protein [Obelidium mucronatum]	578	744	256.0	7.46e-79	55.621	169	167
+KAI9361230.1	Zopfochytrium_polystomum__I/II/III__KAI9361230.1 KAI9361230.1 chitin synthase 1 [Zopfochytrium polystomum]	152	313	288.0	7.9e-92	57.669	163	162
+KAJ1554890.1	Cladochytrium_tenue__I/II/III__KAJ1554890.1 KAJ1554890.1 Chitin synthase, class 2 [Cladochytrium tenue]	311	473	329.0	9.15e-109	68.098	163	163
+KAJ1565946.1	Nowakowskiella_sp_JEL0078__I/II/III__KAJ1565946.1 KAJ1565946.1 Chitin synthase, class 2 [Nowakowskiella sp. JEL0078]	413	574	269.0	1.15e-84	52.761	163	162
+KAJ2994869.1	Globomyces_sp_JEL0801__I/II/III__KAJ2994869.1 KAJ2994869.1 Chitin synthase, class 2 [Globomyces sp. JEL0801]	491	653	325.0	1.6e-104	68.098	163	163
+KAJ3011050.1	Thoreauomyces_humboldtii__I/II/III__KAJ3011050.1 KAJ3011050.1 Chitin synthase, class 2 [Thoreauomyces humboldtii]	267	429	342.0	2.15e-112	72.393	163	163
+KAJ3029489.1	Siphonaria_sp_JEL0065__I/II/III__KAJ3029489.1 KAJ3029489.1 UNVERIFIED_CONTAM: Chitin synthase, class 2 [Siphonaria sp. JEL0065]	251	413	334.0	5.95e-107	68.712	163	163
+KAJ3042656.1	Rhizophlyctis_rosea__I/II/III__KAJ3042656.1 KAJ3042656.1 Chitin synthase, class 2 [Rhizophlyctis rosea]	202	363	275.0	8.18e-87	53.988	163	162
+KAJ3064834.1	Podochytrium_sp_JEL0797__I/II/III__KAJ3064834.1 KAJ3064834.1 Chitin synthase, class 2 [Podochytrium sp. JEL0797]	265	427	332.0	2.06e-108	66.871	163	163
+KAJ3097499.1	Phlyctochytrium_planicorne__I/II/III__KAJ3097499.1 KAJ3097499.1 Chitin synthase, class 2 [Phlyctochytrium planicorne]	335	497	324.0	3.35e-105	66.871	163	163
+KAJ3113392.1	Phlyctochytrium_bullatum__I/II/III__KAJ3113392.1 KAJ3113392.1 Chitin synthase, class 2 [Phlyctochytrium bullatum]	473	640	265.0	1.39e-82	54.438	169	168
+KAJ3113796.1	Physocladia_obscura__I/II/III__KAJ3113796.1 KAJ3113796.1 Chitin synthase, class 2 [Physocladia obscura]	201	367	269.0	4.36e-85	52.381	168	167
+KAJ3130294.1	Nowakowskiella_sp_JEL0407__I/II/III__KAJ3130294.1 KAJ3130294.1 Chitin synthase, class 2 [Nowakowskiella sp. JEL0407]	169	330	266.0	3.16e-83	47.239	163	162
+KAJ3145546.1	Geranomyces_variabilis__I/II/III__KAJ3145546.1 KAJ3145546.1 Chitin synthase, class 1 [Geranomyces variabilis]	367	530	316.0	6.11e-100	68.293	164	164
+KAJ3148053.1	Irineochytrium_annulatum__I/II/III__KAJ3148053.1 KAJ3148053.1 Chitin synthase, class 1 [Irineochytrium annulatum]	237	399	282.0	2.31e-89	56.442	163	163
+KAJ3158680.1	Geranomyces_michiganensis__I/II/III__KAJ3158680.1 KAJ3158680.1 Chitin synthase, class 2 [Geranomyces michiganensis]	354	517	315.0	1.85e-101	68.293	164	164
+KAJ3188412.1	Gaertneriomyces_sp_JEL0708__I/II/III__KAJ3188412.1 KAJ3188412.1 Chitin synthase, class 2 [Gaertneriomyces sp. JEL0708]	300	462	285.0	8.93e-91	66.871	163	163
+KAJ3201071.1	Entophlyctis_luteolus__I/II/III__KAJ3201071.1 KAJ3201071.1 Chitin synthase, class 1 [Entophlyctis luteolus]	676	843	280.0	2.86e-87	54.971	171	168
+KAJ3208139.1	Dinochytrium_kinnereticum__I/II/III__KAJ3208139.1 KAJ3208139.1 Chitin synthase, class 2 [Dinochytrium kinnereticum]	1168	1335	268.0	1.14e-82	56.213	169	168
+KAJ3225508.1	Clydaea_vesicula__I/II/III__KAJ3225508.1 KAJ3225508.1 Chitin synthase, class 1 [Clydaea vesicula]	727	889	324.0	7.21e-104	68.098	163	163
+KAJ3244018.1	Chytriomyces_hyalinus__I/II/III__KAJ3244018.1 KAJ3244018.1 Chitin synthase, class 2 [Chytriomyces hyalinus]	529	694	271.0	2.48e-84	59.524	168	166
+KAJ3258048.1	Boothiomyces_macroporosus__I/II/III__KAJ3258048.1 KAJ3258048.1 Chitin synthase, class 1 [Boothiomyces macroporosus]	194	356	288.0	1.85e-92	56.442	163	163
+KAJ3275492.1	Terramyces_sp_JEL0728__I/II/III__KAJ3275492.1 KAJ3275492.1 Chitin synthase, class 2 [Terramyces sp. JEL0728]	187	349	331.0	9.32e-109	70.552	163	163
+KAJ3282861.1	Borealophlyctis_nickersoniae__I/II/III__KAJ3282861.1 KAJ3282861.1 Chitin synthase, class 1 [Borealophlyctis nickersoniae]	218	379	279.0	2.03e-88	57.055	163	162
+KAJ3288999.1	Rhizoclosmatium_sp_JEL0117__I/II/III__KAJ3288999.1 KAJ3288999.1 Chitin synthase, class 2 [Rhizoclosmatium sp. JEL0117]	475	640	259.0	1.12e-79	53.571	168	166
+KAJ3306134.1	Kappamyces_sp_JEL0829__I/II/III__KAJ3306134.1 KAJ3306134.1 Chitin synthase, class 2 [Kappamyces sp. JEL0829]	167	329	332.0	7.45e-110	70.552	163	163
+KAJ3314852.1	Boothiomyces_sp_JEL0838__I/II/III__KAJ3314852.1 KAJ3314852.1 Chitin synthase, class 2 [Boothiomyces sp. JEL0838]	188	350	331.0	7.78e-109	70.552	163	163
+KAJ3322669.1	Boothiomyces_sp_JEL0866__I/II/III__KAJ3322669.1 KAJ3322669.1 Chitin synthase, class 1 [Boothiomyces sp. JEL0866]	220	374	259.0	1.44e-81	51.534	163	155
+KAJ3332865.1	Blyttiomyces_sp_JEL0837__I/II/III__KAJ3332865.1 KAJ3332865.1 Chitin synthase, class 2 [Blyttiomyces sp. JEL0837]	329	491	325.0	9.16e-106	64.417	163	163
+KAJ3338558.1	Gonapodya_sp_JEL0774__I/II/III__KAJ3338558.1 KAJ3338558.1 Chitin synthase, class 1 [Gonapodya sp. JEL0774]	120	288	264.0	1.48e-83	52.601	173	169
+KAJ3367563.1	Kappamyces_sp_JEL0680__I/II/III__KAJ3367563.1 KAJ3367563.1 Chitin synthase, class 2 [Kappamyces sp. JEL0680]	907	1068	222.0	7.95e-67	46.667	165	162
+KAJ3385127.1	Entophlyctis_sp_JEL0112__I/II/III__KAJ3385127.1 KAJ3385127.1 Chitin synthase, class 2 [Entophlyctis sp. JEL0112]	243	405	327.0	3.33e-104	65.031	163	163
+KAJ3397553.1	Lobulomyces_angularis__I/II/III__KAJ3397553.1 KAJ3397553.1 Chitin synthase, class 1 [Lobulomyces angularis]	249	406	283.0	3.58e-90	60.736	163	158
+KAJ3415249.1	Chytridiales_sp_JEL_0842__I/II/III__KAJ3415249.1 KAJ3415249.1 Chitin synthase, class 2 [Chytridiales sp. JEL 0842]	404	580	173.0	6.53e-50	37.079	178	177
+KAJ8329389.1	Batrachochytrium_dendrobatidis__I/II/III__KAJ8329389.1 KAJ8329389.1 hypothetical protein O5D80_002406 [Batrachochytrium dendrobatidis]	334	496	306.0	1.79e-98	58.896	163	163
+KAL2918753.1	Polyrhizophydium_stewartii__I/II/III__KAL2918753.1 KAL2918753.1 hypothetical protein HK105_201587 [Polyrhizophydium stewartii]	500	662	297.0	3.56e-94	57.055	163	163
+KNC99359.1	Spizellomyces_punctatus_DAOM_BR117__I/II/III__KNC99359.1 KNC99359.1 hypothetical protein, variant [Spizellomyces punctatus DAOM BR117]	296	458	323.0	5.82e-105	66.258	163	163
+KXS14698.1	Gonapodya_prolifera_JEL478__I/II/III__KXS14698.1 KXS14698.1 glycosyltransferase family 2 protein [Gonapodya prolifera JEL478]	200	369	242.0	8.1e-75	51.724	174	170
+OAJ45205.1	Batrachochytrium_dendrobatidis_JEL423__I/II/III__OAJ45205.1 OAJ45205.1 chitin synthase [Batrachochytrium dendrobatidis JEL423]	334	496	306.0	1.84e-98	58.896	163	163
+ORX48099.1	Piromyces_finnis__I/II/III__ORX48099.1 ORX48099.1 hypothetical protein BCR36DRAFT_329649 [Piromyces finnis]	278	440	329.0	1.77e-107	65.644	163	163
+ORX82831.1	Anaeromyces_robustus__I/II/III__ORX82831.1 ORX82831.1 hypothetical protein BCR32DRAFT_267385 [Anaeromyces robustus]	661	821	259.0	6.22e-80	53.988	163	161
+ORY48846.1	Rhizoclosmatium_globosum__I/II/III__ORY48846.1 ORY48846.1 hypothetical protein BCR33DRAFT_735065 [Rhizoclosmatium globosum]	994	1163	259.0	4.13e-80	52.047	171	170
+ORY73503.1	Neocallimastix_californiae__I/II/III__ORY73503.1 ORY73503.1 hypothetical protein LY90DRAFT_378655 [Neocallimastix californiae]	311	471	306.0	1.22e-98	63.804	163	161
+OUM68694.1	Piromyces_sp_E2__I/II/III__OUM68694.1 OUM68694.1 glycosyltransferase family 2 protein [Piromyces sp. E2]	243	403	312.0	7.48e-102	63.804	163	161
+RKP02920.1	Caulochytrium_protostelioides__I/II/III__RKP02920.1 RKP02920.1 hypothetical protein CXG81DRAFT_10190 [Caulochytrium protostelioides]	78	240	335.0	1.14e-111	71.166	163	163
+TPX34360.1	Synchytrium_microbalum__I/II/III__TPX34360.1 TPX34360.1 chitin synthase [Synchytrium microbalum]	378	539	299.0	2.05e-95	60.736	163	162
+TPX47919.1	Synchytrium_endobioticum__I/II/III__TPX47919.1 TPX47919.1 chitin synthase [Synchytrium endobioticum]	373	534	300.0	9.17e-96	57.669	163	162
+TPX66804.1	Spizellomyces_sp_palustris__I/II/III__TPX66804.1 TPX66804.1 chitin synthase [Spizellomyces sp. 'palustris']	275	437	308.0	2.22e-99	68.098	163	163
+TPX75821.1	Chytriomyces_confervae__I/II/III__TPX75821.1 TPX75821.1 chitin synthase [Chytriomyces confervae]	529	694	271.0	2.48e-84	59.524	168	166

@@ -1,0 +1,13 @@
+#                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name             accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----   -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm
+# Target file:     /Users/romanjavorek/chytrid_chs/chs_classifier/reference/div2_ref_sequences.fasta
+# Option settings: /Users/romanjavorek/chytrid_chs/hmmer_bin/hmmsearch --domtblout /Users/romanjavorek/chytrid_chs/pfam_hmms/div2_ref.domtbl --noali -E 1e-05 /Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm /Users/romanjavorek/chytrid_chs/chs_classifier/reference/div2_ref_sequences.fasta 
+# Current dir:     /Users/romanjavorek/Documents/app
+# Date:            Mon Mar  9 12:00:04 2026
+# [ok]

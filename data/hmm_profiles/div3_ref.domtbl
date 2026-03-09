@@ -1,0 +1,16 @@
+#                                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                accession   tlen query name             accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                        ------------------- ---------- -----   -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Polyrhizophydium_stewartii__VI__KAL2912427.1 -           1957 pfam01644_seed_aligned -            162   6.4e-77  249.1   0.1   1   2         2        66  -10.9   8.0    75   107    33    63    25    78 0.45 KAL2912427.1 hypothetical protein HK105_208071 [Polyrhizophydium stewartii]
+Polyrhizophydium_stewartii__VI__KAL2912427.1 -           1957 pfam01644_seed_aligned -            162   6.4e-77  249.1   0.1   2   2   1.9e-78   6.4e-77  249.1   0.1     1   162  1275  1437  1275  1437 1.00 KAL2912427.1 hypothetical protein HK105_208071 [Polyrhizophydium stewartii]
+Globomyces_sp_JEL0801__VI__KAJ2996769.1      -           1263 pfam01644_seed_aligned -            162   2.2e-48  156.3   0.3   1   1   8.4e-48   2.8e-46  149.5   0.3    38   162   686   794   670   794 0.93 KAJ2996769.1 GTP-binding protein 1 [Globomyces sp. JEL0801]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm
+# Target file:     /Users/romanjavorek/chytrid_chs/chs_classifier/reference/div3_ref_sequences.fasta
+# Option settings: /Users/romanjavorek/chytrid_chs/hmmer_bin/hmmsearch --domtblout /Users/romanjavorek/chytrid_chs/pfam_hmms/div3_ref.domtbl --noali -E 1e-05 /Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm /Users/romanjavorek/chytrid_chs/chs_classifier/reference/div3_ref_sequences.fasta 
+# Current dir:     /Users/romanjavorek/Documents/app
+# Date:            Mon Mar  9 12:00:04 2026
+# [ok]
