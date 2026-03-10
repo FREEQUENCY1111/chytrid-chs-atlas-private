@@ -1,0 +1,81 @@
+{
+  "atlas_dir": "/private/tmp/chs_atlas_build_hmm_v6_final",
+  "atlas_pipeline_version": "0.5.0",
+  "atlas_run_id": "run_20260309T150144Z_5c0319db",
+  "atlas_threshold_mode": "evalue<=1e-05",
+  "class_manifest": [
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/i_ii_iii_cs2.aligned.fasta",
+      "chs_class": "I/II/III",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/i_ii_iii_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 493,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/i_ii_iii_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/i_ii_iii_cs2.fasttree.nwk"
+    },
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/iv_cs2.aligned.fasta",
+      "chs_class": "IV",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/iv_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 340,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/iv_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/iv_cs2.fasttree.nwk"
+    },
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/v_vii_cs2.aligned.fasta",
+      "chs_class": "V/VII",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/v_vii_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 262,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/v_vii_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/v_vii_cs2.fasttree.nwk"
+    },
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/v_vii_like_cs2.aligned.fasta",
+      "chs_class": "V/VII-like",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/v_vii_like_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 48,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/v_vii_like_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/v_vii_like_cs2.fasttree.nwk"
+    },
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/vi_cs2.aligned.fasta",
+      "chs_class": "VI",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/vi_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 158,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/vi_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/vi_cs2.fasttree.nwk"
+    },
+    {
+      "aligned_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/aligned_cs2_regions/unclassified_cs2.aligned.fasta",
+      "chs_class": "Unclassified",
+      "raw_fasta": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/raw_cs2_regions/unclassified_cs2.fasta",
+      "region": "CS2",
+      "sequence_count": 43,
+      "status": "tree_built",
+      "support_metric": "SH-like local support values",
+      "tip_metadata": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/unclassified_cs2.tip_metadata.tsv",
+      "tree_file": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/unclassified_cs2.fasttree.nwk"
+    }
+  ],
+  "fasttree_path": "/opt/anaconda3/pkgs/fasttree-2.2.0-h5c2640d_1/bin/FastTree",
+  "fasttree_version": "FastTree Version 2.2.0 Double precision",
+  "mafft_path": "/opt/anaconda3/pkgs/mafft-7.526-hfdf4475_0/bin/mafft",
+  "mafft_version": "v7.526 (2024/Apr/26)",
+  "phylogeny_output_dir": "/private/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db",
+  "region": "CS2",
+  "support_metric": "FastTree internal node labels are SH-like local support values."
+}

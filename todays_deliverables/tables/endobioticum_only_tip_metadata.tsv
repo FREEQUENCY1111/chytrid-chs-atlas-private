@@ -1,0 +1,17 @@
+sequence_id	species	putative_class	division	partition	domain_architecture	class_call_confidence
+TPX36409.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX39855.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX41830.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX46105.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX46496.1	Synchytrium endobioticum	V/VII-like	2	v_vii_like_cs2	MMD + Cyt-b5 + CS2	supported
+TPX46809.1	Synchytrium endobioticum	V/VII-like	2	v_vii_like_cs2	MMD + Cyt-b5 + CS2	supported
+TPX47488.1	Synchytrium endobioticum	I/II/III	1	i_ii_iii_cs2	CS1 + CS1N + CS2	supported
+TPX47489.1	Synchytrium endobioticum	I/II/III	1	i_ii_iii_cs2	CS1 + CS1N + CS2	supported
+TPX47919.1	Synchytrium endobioticum	I/II/III	1	i_ii_iii_cs2	CS1 + CS1N + CS2	supported
+TPX48765.1	Synchytrium endobioticum	V/VII	2	v_vii_cs2	MMD + Cyt-b5 + CS2 + DEK	supported
+TPX49293.1	Synchytrium endobioticum	I/II/III	1	i_ii_iii_cs2	CS1 + CS1N + CS2	supported
+TPX49294.1	Synchytrium endobioticum	I/II/III	1	i_ii_iii_cs2	CS1 + CS1N + CS2	supported
+TPX51047.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX51448.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX53428.1	Synchytrium endobioticum	IV	2	iv_cs2	Cyt-b5 + CS2	supported
+TPX54351.1	Synchytrium endobioticum	V/VII	2	v_vii_cs2	MMD + Cyt-b5 + CS2 + DEK	supported

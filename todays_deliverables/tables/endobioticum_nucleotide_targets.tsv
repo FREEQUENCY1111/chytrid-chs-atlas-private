@@ -1,0 +1,22 @@
+sequence_id	accession	nucleotide_accession	cds_start	cds_end	strand	nt_length	complete_or_partial	primer_design_flag	sequence_available	mapping_note
+TPX48765.1	TPX48765	QEAM01000046.1	40602	47433	-	6832	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX48765.1	TPX48765	QEAN01000006.1	93850	100681	-	6832	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX54351.1	TPX54351						NO_MAPPING	MISSING_mapping	no	No local coordinate mapping was available for this candidate.
+TPX46496.1	TPX46496	QEAN01000134.1	9994	16374	-	6381	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX46496.1	TPX46496	QEAM01000093.1	40844	47224	+	6381	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX46809.1	TPX46809						NO_MAPPING	MISSING_mapping	no	No local coordinate mapping was available for this candidate.
+TPX36409.1	TPX36409	QEAN01000456.1	4301	8503	-	4203	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX39855.1	TPX39855	QEAN01000336.1	18768	22730	+	3963	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX39855.1	TPX39855	QEAM01000009.1	7239	11171	-	3933	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX41830.1	TPX41830	QEAN01000255.1	25803	30759	+	4957	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX46105.1	TPX46105	QEAM01000114.1	41697	45899	+	4203	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX51047.1	TPX51047						NO_MAPPING	MISSING_mapping	no	No local coordinate mapping was available for this candidate.
+TPX51448.1	TPX51448	QEAM01000004.1	150037	153539	-	3503	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX53428.1	TPX53428	QEAN01000017.1	6377	9539	+	3163	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX47488.1	TPX47488	QEAN01000115.1	6667	10624	-	3958	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX47488.1	TPX47488	QEAM01000036.1	39415	43372	-	3958	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX47489.1	TPX47489	QEAN01000115.1	11396	15060	-	3665	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX47489.1	TPX47489	QEAM01000036.1	44144	47808	-	3665	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX47919.1	TPX47919	QEAM01000065.1	45783	49604	+	3822	UNVERIFIED_coordinates_only	BLOCKED_no_local_nucleotide_sequence	no	Coordinates are available locally, but the nucleotide sequence/CDS extraction source is absent.
+TPX49293.1	TPX49293						NO_MAPPING	MISSING_mapping	no	No local coordinate mapping was available for this candidate.
+TPX49294.1	TPX49294						NO_MAPPING	MISSING_mapping	no	No local coordinate mapping was available for this candidate.

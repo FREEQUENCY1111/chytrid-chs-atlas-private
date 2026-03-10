@@ -1,0 +1,58 @@
+relative_path	exists	size_bytes	category	authoritative_status	include_in_git	reason
+README.md	1	3246	repo_doc	curated_repo_entrypoint	yes	Top-level GitHub overview and handoff entrypoint.
+.gitignore	1	1711	repo_control	curated_ignore_rules	yes	Excludes oversized and scratch artifacts from normal Git staging.
+.gitattributes	0	0	repo_control	not_needed_for_curated_set	no	No Git LFS tracking is required for the curated commit set.
+GITHUB_UPLOAD_PLAN.md	1	5852	repo_doc	github_prep_doc	yes	Explains include/exclude policy and exact next commands.
+GITHUB_FILE_INVENTORY.tsv	1	7999	repo_doc	github_prep_inventory	yes	Curated include/exclude inventory for upload review.
+AGENTS.md	1	3338	repo_doc	project_instruction	yes	Primary agent operating rules for the repository.
+PROJECT_CONTEXT.md	1	8101	repo_doc	project_context	yes	Current scientific and technical project context.
+CODEX_TASKS.md	1	8083	repo_doc	project_task_context	yes	Current Codex task guidance and cautions.
+METHODS.md	1	7700	repo_doc	methods_doc	yes	Current methods and evidence-status description.
+EXECUTION_SUMMARY.md	1	13846	repo_doc	execution_summary	yes	Validated v6 atlas execution record.
+VALIDATION_NOTES.md	1	4808	repo_doc	validation_doc	yes	Validation caveats and checks worth preserving.
+HMM_ASSET_REQUIREMENTS.md	1	4446	repo_doc	asset_requirements	yes	Documents HMM asset requirements and caveats.
+RERUN_COMMANDS.md	1	4556	repo_doc	rerun_doc	yes	Preserves the main rerun command record.
+CLI_USAGE.md	1	3947	repo_doc	cli_doc	yes	Documents the local CHS CLI commands.
+CHS_ATLAS.md	1	5842	repo_doc	atlas_doc	yes	Atlas-focused documentation for users and reviewers.
+SYNCHYTRIUM_ENDOBIOTICUM_CHS_REPORT.md	1	2290	species_report	validated_species_report	yes	Flagship validated species report.
+BATRACHOCHYTRIUM_DENDROBATIDIS_CHS_REPORT.md	1	2498	species_report	validated_species_report	yes	Validated species report retained for context.
+CHYTRIOMYCES_HYALINUS_CHS_REPORT.md	1	2460	species_report	validated_species_report	yes	Validated species report retained for context.
+chs	1	207	core_script	validated_cli_entrypoint	yes	Researcher-facing CLI entrypoint.
+chs_atlas.py	1	145401	core_script	validated_core_code	yes	Atlas builder and query implementation.
+comprehensive_chs_pipeline_fixed.py	1	47853	core_script	validated_core_code	yes	Corrected main pipeline implementation.
+comprehensive_chs_analysis_enhanced_viz.R	1	19156	core_script	validated_viz_code	yes	Publication-style tree rendering script.
+integrate_ncbi_metadata.py	1	14548	core_script	supporting_integration_code	yes	Coordinate/integration support script.
+ncbi_protein_ipg_mapper.py	1	9194	core_script	supporting_integration_code	yes	IPG mapping support script.
+generate_todays_deliverables.py	1	31996	generator_script	validated_generator	yes	Generator for the earlier validated deliverable package.
+generate_tonights_primer_ready_deliverables.py	1	105623	generator_script	validated_generator	yes	Generator for the synced checkpoint package.
+generate_codex_export_for_new_chat.py	1	25227	generator_script	validated_generator	yes	Generator for the compact export package.
+enhance_tree_visualizations.py	1	18583	generator_script	validated_generator	yes	Enhancement script for tree presentation outputs.
+build_cs1_custom_hmm.py	1	11025	generator_script	validated_generator	yes	Build script for the local custom CS1 HMM.
+sequence-5.fasta	1	1842194	primary_input	validated_primary_input	yes	Primary atlas input FASTA retained for reproducibility.
+pfam_hmms	1	870130	reference_assets	validated_reference_assets	yes	Compact custom/reference HMM assets and CS1 build metadata.
+chs_classifier	1	38763274	reference_code	validated_reference_package_with_ignored_outputs	yes	Classifier code and reference assets; generated demo/test outputs are ignored.
+chs_classifier/demo_output	1	136609	generated_output	non_authoritative_demo_output	no	Generated demo output inside chs_classifier; not needed in Git.
+chs_classifier/output	1	136579	generated_output	non_authoritative_demo_output	no	Generated local output inside chs_classifier; not needed in Git.
+chs_classifier/test_final_complete	1	7554145	generated_output	non_authoritative_test_output	no	Generated classifier test output; preserve code/reference assets instead.
+todays_deliverables	1	5696760	deliverable_package	validated_earlier_deliverable	yes	Earlier supervisor-review package and retained subset tree.
+tonights_primer_ready_deliverables	1	27815819	deliverable_package	current_synced_authoritative_checkpoint	yes	Current authoritative downstream checkpoint package kept inside the repo.
+tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/assets	1	17553580	fallback_assets	fallback_but_currently_required	yes	Fallback local genome assets used by current mapping/gene-structure outputs; each file is below 25 MiB.
+tonights_primer_ready_deliverables/checkpoint1_trees/i_ii_iii_cs2_tip_metadata.tsv	1	48707	supplemental_extra	repo_retained_extra	no	Repo-retained carryover tip metadata; not part of the primary synced checkpoint set.
+tonights_primer_ready_deliverables/checkpoint1_trees/iv_cs2__v_vii_cs2__v_vii_like_cs2_tree.raw.fasta	1	370813	supplemental_extra	repo_retained_extra	no	Repo-retained raw alignment input; excluded from normal Git staging.
+tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/cds_targets.fasta	1	61700	supplemental_extra	repo_retained_extra	no	Carryover intermediate retained locally, not part of the primary synced package.
+tonights_primer_ready_deliverables/checkpoint4_gene_structure/gene_structure_diagrams/TPX36409.1_gene_structure.png	1	122930	supplemental_extra	repo_retained_extra	no	Older diagram naming carryover retained locally, not part of the primary synced package.
+codex_export_for_new_chat	1	3217654	handoff_package	compact_secondary_handoff	yes	Compact endobioticum-focused handoff/export subset.
+codex_handoff_complete	1	18818188	handoff_package	primary_portable_handoff	yes	Primary portable handoff package for new AI sessions.
+codex_handoff_complete/ATLAS_SNAPSHOT/atlas.sqlite	1	8138752	atlas_snapshot	mirrored_ephemeral_authority	yes	Compact mirrored atlas DB copied out of /tmp for portability.
+chs_analysis_output	1	27352578	legacy_output	legacy_bulk_output	no	Large legacy output directory superseded by curated deliverable packages.
+analysis_comprehensive	1	5421103	legacy_output	legacy_bulk_output	no	Legacy analysis directory not part of the curated GitHub snapshot.
+analysis_corrected	1	10525	legacy_output	legacy_bulk_output	no	Small legacy analysis directory not part of the curated GitHub snapshot.
+audit_current_run	1	3762119	legacy_output	legacy_bulk_output	no	Local audit output directory not needed in Git.
+cdd_database	1	5562407184	third_party_bulk	external_dependency_bulk	no	5.2 GB third-party CDD database; unsuitable for normal Git history.
+cdd_database/Cdd_LE.tar.gz	1	1745781939	third_party_bulk	external_dependency_archive	release	1.7 GB compressed CDD bundle; only use as a Release asset if you must preserve it externally.
+output	1	107189373	raw_search_output	raw_bulk_output	no	Raw search output directory not suitable for normal Git history.
+output/rpsblast_results.txt	1	39575932	raw_search_output	raw_archive_candidate	release	39.6 MB raw archived search output; release-only if exact archive is required.
+output/cdsearch_raw_results.tsv	1	39436672	raw_search_output	raw_archive_candidate	release	39.4 MB raw archived search output; release-only if exact archive is required.
+S_endobioticum_CHS_Analysis_Complete.xlsx	1	8767	legacy_spreadsheet	legacy_local_export	no	Local spreadsheet export superseded by curated TSV/Markdown packages.
+sequence_analysis_table.xlsx	1	5204	legacy_spreadsheet	legacy_local_export	no	Local spreadsheet export superseded by curated TSV/Markdown packages.
+synchytrium_endobioticum_ncbi_complete.fasta	1	10566042	legacy_input	legacy_bulk_sequence_export	no	Large local FASTA export not needed for the curated GitHub snapshot.

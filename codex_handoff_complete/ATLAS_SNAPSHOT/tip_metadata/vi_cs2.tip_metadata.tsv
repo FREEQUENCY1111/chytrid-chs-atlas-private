@@ -1,0 +1,159 @@
+sequence_id	species	chs_class	domain_architecture	target_interest_score	class_call_confidence	motor_linked_candidate	mmd_positive	cytb5_positive	dek_positive	cs2_start	cs2_end	cs2_length
+ABK35072.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	147	689	543
+EGF77057.1	Batrachochytrium dendrobatidis JAM81	VI	CS2	47	supported	0	0	0	0	292	635	344
+EGF77481.1	Batrachochytrium dendrobatidis JAM81	VI	CS2	47	supported	0	0	0	0	550	1093	544
+KAG4095140.1	Neocallimastix lanati (nom. inval.)	VI	CS2	27	supported	0	0	0	0	834	1324	491
+KAG4101951.1	Neocallimastix lanati (nom. inval.)	VI	CS2	47	supported	0	0	0	0	376	936	561
+KAG4106790.1	Neocallimastix lanati (nom. inval.)	VI	CS2	47	supported	0	0	0	0	377	937	561
+KAH6573198.1	Batrachochytrium salamandrivorans	VI	CS2	34	supported	0	0	0	0	502	815	314
+KAH6573584.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	502	1039	538
+KAH6593927.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	502	1039	538
+KAH6596171.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	502	1039	538
+KAH9260883.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	10	462	453
+KAH9272032.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	502	1039	538
+KAH9272814.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	1906	2465	560
+KAI8589212.1	Geranomyces variabilis	VI	CS2	47	supported	0	0	0	0	497	1023	527
+KAI8591675.1	Geranomyces variabilis	VI	CS2	47	supported	0	0	0	0	364	887	524
+KAI8617433.1	Chytriomyces sp. MP71	VI	CS2	47	supported	0	0	0	0	403	952	550
+KAI8802010.1	Cladochytrium replicatum	VI	CS2	47	supported	0	0	0	0	515	1039	525
+KAI8805195.1	Cladochytrium replicatum	VI	CS2	47	supported	0	0	0	0	439	962	524
+KAI8809058.1	Cladochytrium replicatum	VI	CS2	47	supported	0	0	0	0	439	957	519
+KAI8810570.1	Cladochytrium replicatum	VI	CS2	47	supported	0	0	0	0	342	708	367
+KAI8823048.1	Fimicolochytrium jonesii	VI	CS2	47	supported	0	0	0	0	532	1062	531
+KAI8834167.1	Chytriomyces cf. hyalinus JEL632	VI	CS2	47	supported	0	0	0	0	411	975	565
+KAI8838520.1	Chytriomyces cf. hyalinus JEL632	VI	CS2	47	supported	0	0	0	0	412	975	564
+KAI8846501.1	Chytridium lagenaria	VI	CS2	47	supported	0	0	0	0	482	983	502
+KAI8898995.1	Globomyces pollinis-pini	VI	CS2	47	supported	0	0	0	0	376	904	529
+KAI8900367.1	Globomyces pollinis-pini	VI	CS2	47	supported	0	0	0	0	408	945	538
+KAI8908340.1	Gorgonomyces haynaldii	VI	CS2	47	supported	0	0	0	0	243	742	500
+KAI8913181.1	Entophlyctis helioformis	VI	CS2	47	supported	0	0	0	0	271	598	328
+KAI8914497.1	Gorgonomyces haynaldii	VI	CS2	47	supported	0	0	0	0	333	860	528
+KAI8917501.1	Powellomyces hirtus	VI	CS2	47	supported	0	0	0	0	375	908	534
+KAI8925582.1	Entophlyctis helioformis	VI	CS2	47	supported	0	0	0	0	533	1061	529
+KAI9003908.1	Hyaloraphidium curvatum	VI	CS2	47	supported	0	0	0	0	239	723	485
+KAI9088035.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	149	661	513
+KAI9088044.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	149	586	438
+KAI9088183.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	421	951	531
+KAI9092108.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	421	951	531
+KAI9104147.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	150	690	541
+KAI9104804.1	Phlyctochytrium arcticum	VI	CS2	47	supported	0	0	0	0	492	1000	509
+KAI9206621.1	Polychytrium aggregatum	VI	CS2	47	supported	0	0	0	0	486	1006	521
+KAI9330613.1	Obelidium mucronatum	VI	CS2	47	supported	0	0	0	0	226	775	550
+KAI9366904.1	Zopfochytrium polystomum	VI	CS2	47	supported	0	0	0	0	292	650	359
+KAJ1330268.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	366	714	349
+KAJ1330427.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	502	1039	538
+KAJ1340990.1	Batrachochytrium salamandrivorans	VI	CS2	47	supported	0	0	0	0	215	775	561
+KAJ1535289.1	Nowakowskiella sp. JEL0078	VI	CS2	47	supported	0	0	0	0	86	684	599
+KAJ1548018.1	Cladochytrium tenue	VI	CS2	34	supported	0	0	0	0	589	1086	498
+KAJ1548145.1	Nowakowskiella sp. JEL0078	VI	CS2	34	supported	0	0	0	0	608	1186	579
+KAJ1548572.1	Cladochytrium tenue	VI	CS2	47	supported	0	0	0	0	552	1113	562
+KAJ1552492.1	Cladochytrium tenue	VI	CS2	47	supported	0	0	0	0	138	690	553
+KAJ1554745.1	Nowakowskiella sp. JEL0078	VI	CS2	27	supported	0	0	0	0	488	621	134
+KAJ1555140.1	Nowakowskiella sp. JEL0078	VI	CS2	47	supported	0	0	0	0	188	728	541
+KAJ1556270.1	Cladochytrium tenue	VI	CS2	47	supported	0	0	0	0	1080	1611	532
+KAJ1559473.1	Cladochytrium tenue	VI	CS2	47	supported	0	0	0	0	168	728	561
+KAJ1562705.1	Cladochytrium tenue	VI	CS2	47	supported	0	0	0	0	469	1000	532
+KAJ2995706.1	Globomyces sp. JEL0801	VI	CS2	47	supported	0	0	0	0	380	910	531
+KAJ2995707.1	Globomyces sp. JEL0801	VI	CS2	47	supported	0	0	0	0	371	884	514
+KAJ3001009.1	Globomyces sp. JEL0801	VI	CS2	47	supported	0	0	0	0	405	941	537
+KAJ3014653.1	Thoreauomyces humboldtii	VI	CS2	47	supported	0	0	0	0	27	547	521
+KAJ3020983.1	Siphonaria sp. JEL0065	VI	CS2	47	supported	0	0	0	0	177	757	581
+KAJ3028881.1	Siphonaria sp. JEL0065	VI	CS2	30	supported	0	0	0	0	219	704	486
+KAJ3031879.1	Siphonaria sp. JEL0065	VI	CS2	34	supported	0	0	0	0	345	872	528
+KAJ3044729.1	Rhizophlyctis rosea	VI	CS2	47	supported	0	0	0	0	311	855	545
+KAJ3048127.1	Rhizophlyctis rosea	VI	CS2	47	supported	0	0	0	0	409	951	543
+KAJ3059316.1	Podochytrium sp. JEL0797	VI	CS2	47	supported	0	0	0	0	8	588	581
+KAJ3062054.1	Podochytrium sp. JEL0797	VI	CS2	47	supported	0	0	0	0	227	774	548
+KAJ3071035.1	Quaeritorhiza haematococci	VI	CS2	47	supported	0	0	0	0	419	949	531
+KAJ3075781.1	Quaeritorhiza haematococci	VI	CS2	27	supported	0	0	0	0	1	470	470
+KAJ3082009.1	Rhizoclosmatium hyalinum	VI	CS2	34	supported	0	0	0	0	1	196	196
+KAJ3101079.1	Phlyctochytrium planicorne	VI	CS2	34	supported	0	0	0	0	40	365	326
+KAJ3104032.1	Phlyctochytrium planicorne	VI	CS2	47	supported	0	0	0	0	547	1071	525
+KAJ3111434.1	Phlyctochytrium bullatum	VI	CS2	47	supported	0	0	0	0	467	994	528
+KAJ3122979.1	Physocladia obscura	VI	CS2	34	supported	0	0	0	0	319	694	376
+KAJ3126378.1	Nowakowskiella sp. JEL0407	VI	CS2	34	supported	0	0	0	0	386	982	597
+KAJ3127046.1	Nowakowskiella sp. JEL0407	VI	CS2	47	supported	0	0	0	0	408	951	544
+KAJ3128137.1	Nowakowskiella sp. JEL0407	VI	CS2	47	supported	0	0	0	0	1	439	439
+KAJ3135650.1	Geranomyces variabilis	VI	CS2	47	supported	0	0	0	0	432	970	539
+KAJ3149953.1	Geranomyces variabilis	VI	CS2	47	supported	0	0	0	0	432	970	539
+KAJ3158445.1	Geranomyces michiganensis	VI	CS2	47	supported	0	0	0	0	448	987	540
+KAJ3166702.1	Geranomyces variabilis	VI	CS2	47	supported	0	0	0	0	432	973	542
+KAJ3179615.1	Geranomyces variabilis	VI	CS2	30	supported	0	0	0	0	450	750	301
+KAJ3183484.1	Geranomyces variabilis	VI	CS2	27	supported	0	0	0	0	612	693	82
+KAJ3184432.1	Gaertneriomyces sp. JEL0708	VI	CS2	47	supported	0	0	0	0	600	1133	534
+KAJ3204260.1	Entophlyctis luteolus	VI	CS2	47	supported	0	0	0	0	411	938	528
+KAJ3212063.1	Entophlyctis luteolus	VI	CS2	27	supported	0	0	0	0	1058	1293	236
+KAJ3214456.1	Dinochytrium kinnereticum	VI	CS2	47	supported	0	0	0	0	463	987	525
+KAJ3224057.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	143	728	586
+KAJ3232047.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	412	975	564
+KAJ3247309.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	321	886	566
+KAJ3248755.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	313	879	567
+KAJ3254729.1	Boothiomyces macroporosus	VI	CS2	47	supported	0	0	0	0	386	922	537
+KAJ3265040.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	411	975	565
+KAJ3271374.1	Borealophlyctis nickersoniae	VI	CS2	47	supported	0	0	0	0	275	778	504
+KAJ3272478.1	Terramyces sp. JEL0728	VI	CS2	47	supported	0	0	0	0	376	898	523
+KAJ3276122.1	Terramyces sp. JEL0728	VI	CS2	27	supported	0	0	0	0	14	178	165
+KAJ3280688.1	Rhizoclosmatium sp. JEL0117	VI	CS2	47	supported	0	0	0	0	441	976	536
+KAJ3285234.1	Blyttiomyces sp. JEL0837	VI	CS2	30	supported	0	0	0	0	70	320	251
+KAJ3300023.1	Borealophlyctis nickersoniae	VI	CS2	47	supported	0	0	0	0	116	646	531
+KAJ3303841.1	Blyttiomyces sp. JEL0837	VI	CS2	34	supported	0	0	0	0	55	430	376
+KAJ3311132.1	Boothiomyces sp. JEL0838	VI	CS2	47	supported	0	0	0	0	386	907	522
+KAJ3312495.1	Boothiomyces sp. JEL0838	VI	CS2	47	supported	0	0	0	0	386	907	522
+KAJ3316386.1	Blyttiomyces sp. JEL0837	VI	CS2	47	supported	0	0	0	0	524	1051	528
+KAJ3322490.1	Boothiomyces sp. JEL0866	VI	CS2	47	supported	0	0	0	0	392	925	534
+KAJ3330707.1	Blyttiomyces sp. JEL0837	VI	CS2	30	supported	0	0	0	0	635	1324	690
+KAJ3344907.1	Kappamyces sp. JEL0680	VI	CS2	47	supported	0	0	0	0	1	422	422
+KAJ3345247.1	Entophlyctis luteolus	VI	CS2	47	supported	0	0	0	0	417	974	558
+KAJ3382642.1	Entophlyctis sp. JEL0112	VI	CS2	34	supported	0	0	0	0	441	801	361
+KAJ3391111.1	Entophlyctis sp. JEL0112	VI	CS2	27	supported	0	0	0	0	2	136	135
+KAJ3391353.1	Entophlyctis sp. JEL0112	VI	CS2	34	supported	0	0	0	0	1378	1628	251
+KAJ3397776.1	Chytriomyces hyalinus	VI	CS2	47	supported	0	0	0	0	389	953	565
+KAJ3400674.1	Chytriomyces hyalinus	VI	CS2	30	supported	0	0	0	0	769	1098	330
+KAJ3406317.1	Chytridiales sp. JEL 0842	VI	CS2	34	supported	0	0	0	0	757	1324	568
+KAJ3413825.1	Chytridiales sp. JEL 0842	VI	CS2	47	supported	0	0	0	0	488	1084	597
+KAJ8327570.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	550	1093	544
+KAJ8329815.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	556	1074	519
+KAL2914803.1	Polyrhizophydium stewartii	VI	CS2	47	supported	0	0	0	0	541	1068	528
+KAL3898494.1	Lobulomycetales sp.	VI	CS2	47	supported	0	0	0	0	393	940	548
+KAL3900521.1	Lobulomycetales sp.	VI	CS2	47	supported	0	0	0	0	1008	1538	531
+KAL3901365.1	Lobulomycetales sp.	VI	CS2	34	supported	0	0	0	0	2	332	331
+KAL5033713.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	550	1093	544
+KAL5034419.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	556	1074	519
+KNC95895.1	Spizellomyces punctatus DAOM BR117	VI	CS2	47	supported	0	0	0	0	154	687	534
+KNC99172.1	Spizellomyces punctatus DAOM BR117	VI	CS2	47	supported	0	0	0	0	393	927	535
+KXS14401.1	Gonapodya prolifera JEL478	VI	CS2	47	supported	0	0	0	0	437	958	522
+OAJ37739.1	Batrachochytrium dendrobatidis JEL423	VI	CS2	47	supported	0	0	0	0	550	1093	544
+OAJ38441.1	Batrachochytrium dendrobatidis JEL423	VI	CS2	47	supported	0	0	0	0	1212	1730	519
+OAJ44863.1	Batrachochytrium dendrobatidis JEL423	VI	CS2	47	supported	0	0	0	0	292	635	344
+ORX43112.1	Piromyces finnis	VI	CS2	47	supported	0	0	0	0	366	927	562
+ORX45223.1	Piromyces finnis	VI	CS2	27	supported	0	0	0	0	1152	1509	358
+ORX80828.1	Anaeromyces robustus	VI	CS2	47	supported	0	0	0	0	361	912	552
+ORX82617.1	Anaeromyces robustus	VI	CS2	27	supported	0	0	0	0	959	1489	531
+ORY59794.1	Neocallimastix californiae	VI	CS2	47	supported	0	0	0	0	377	937	561
+ORY74468.1	Neocallimastix californiae	VI	CS2	47	supported	0	0	0	0	432	969	538
+ORY77479.1	Neocallimastix californiae	VI	CS2	27	supported	0	0	0	0	834	1324	491
+ORY77880.1	Neocallimastix californiae	VI	CS2	47	supported	0	0	0	0	376	936	561
+ORY78806.1	Neocallimastix californiae	VI	CS2	47	supported	0	0	0	0	275	807	533
+OUM61140.1	Piromyces sp. E2	VI	CS2	47	supported	0	0	0	0	71	623	553
+OUM61944.1	Piromyces sp. E2	VI	CS2	47	supported	0	0	0	0	273	819	547
+OUM68173.1	Piromyces sp. E2	VI	CS2	27	supported	0	0	0	0	1175	1530	356
+RKP02583.1	Caulochytrium protostelioides	VI	CS2	27	supported	0	0	0	0	907	1442	536
+TPX30542.1	Synchytrium microbalum	VI	CS2	47	supported	0	0	0	0	345	656	312
+TPX36035.1	Synchytrium microbalum	VI	CS2	47	supported	0	0	0	0	461	990	530
+TPX56326.1	Powellomyces hirtus	VI	CS2	47	supported	0	0	0	0	420	952	533
+TPX56805.1	Spizellomyces sp. 'palustris'	VI	CS2	47	supported	0	0	0	0	154	687	534
+TPX60986.1	Chytriomyces confervae	VI	CS2	47	supported	0	0	0	0	386	881	496
+TPX66931.1	Spizellomyces sp. 'palustris'	VI	CS2	47	supported	0	0	0	0	395	928	534
+TPX68264.1	Chytriomyces confervae	VI	CS2	47	supported	0	0	0	0	1	191	191
+TPX68265.1	Chytriomyces confervae	VI	CS2	30	supported	0	0	0	0	444	773	330
+TPX72031.1	Chytriomyces confervae	VI	CS2	47	supported	0	0	0	0	411	975	565
+XJO72238.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	550	1093	544
+XJO72937.1	Batrachochytrium dendrobatidis	VI	CS2	47	supported	0	0	0	0	556	1074	519
+XP_006681997.1	Batrachochytrium dendrobatidis JAM81	VI	CS2	47	supported	0	0	0	0	550	1093	544
+XP_006682226.1	Batrachochytrium dendrobatidis JAM81	VI	CS2	47	supported	0	0	0	0	292	635	344
+XP_016603935.1	Spizellomyces punctatus DAOM BR117	VI	CS2	47	supported	0	0	0	0	154	687	534
+XP_016607212.1	Spizellomyces punctatus DAOM BR117	VI	CS2	47	supported	0	0	0	0	393	927	535
+XP_031022184.1	Synchytrium microbalum	VI	CS2	47	supported	0	0	0	0	345	656	312
+XP_031026420.1	Synchytrium microbalum	VI	CS2	47	supported	0	0	0	0	461	990	530
+XP_052927230.1	Fimicolochytrium jonesii	VI	CS2	47	supported	0	0	0	0	532	1062	531
+XP_052968701.1	Polychytrium aggregatum	VI	CS2	47	supported	0	0	0	0	486	1006	521

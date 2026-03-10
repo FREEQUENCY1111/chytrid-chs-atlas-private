@@ -1,0 +1,263 @@
+sequence_id	species	chs_class	domain_architecture	target_interest_score	class_call_confidence	motor_linked_candidate	mmd_positive	cytb5_positive	dek_positive	cs2_start	cs2_end	cs2_length
+EGF79520.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1185	1715	531
+EGF82537.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1273	1802	530
+EGF83568.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	958	1488	531
+KAG4096499.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1156	1686	531
+KAG4097881.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1686	530
+KAG4103996.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1094	1626	533
+KAG4103998.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1106	1638	533
+KAG4105678.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1137	1665	529
+KAG4106948.1	Neocallimastix lanati (nom. inval.)	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1093	1625	533
+KAH6561991.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	84	supported	1	1	1	1	1360	1630	271
+KAH6567649.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1285	1814	530
+KAH6568502.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1285	1814	530
+KAH6575682.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1190	1723	534
+KAH6584770.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1095	1625	531
+KAH6588782.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1539	383
+KAH6590761.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1360	1894	535
+KAH6594995.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1285	1814	530
+KAH6596989.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1360	1894	535
+KAH6596998.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1285	1814	530
+KAH6598617.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1690	534
+KAH6600792.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1190	1723	534
+KAH9257207.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1687	531
+KAH9257471.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1190	1723	534
+KAH9261989.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1687	531
+KAH9273457.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1112	1641	530
+KAH9273468.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1360	1894	535
+KAH9276303.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1190	1723	534
+KAI8591452.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1132	1662	531
+KAI8592085.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1170	1700	531
+KAI8617111.1	Chytriomyces sp. MP71	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1228	1759	532
+KAI8618859.1	Chytriomyces sp. MP71	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1150	1679	530
+KAI8799852.1	Cladochytrium replicatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1160	1691	532
+KAI8800774.1	Cladochytrium replicatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1261	1791	531
+KAI8809070.1	Cladochytrium replicatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1128	1657	530
+KAI8813203.1	Cladochytrium replicatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1263	1793	531
+KAI8814735.1	Cladochytrium replicatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1162	1693	532
+KAI8818378.1	Fimicolochytrium jonesii	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1109	1639	531
+KAI8820137.1	Fimicolochytrium jonesii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1063	1597	535
+KAI8829076.1	Chytriomyces cf. hyalinus JEL632	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1187	1720	534
+KAI8831710.1	Chytridium lagenaria	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1172	1703	532
+KAI8840500.1	Chytriomyces cf. hyalinus JEL632	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1151	1680	530
+KAI8840531.1	Chytridium lagenaria	V/VII	MMD + Cyt-b5 + CS2 + DEK	89	supported	1	1	1	1	1132	1614	483
+KAI8845271.1	Chytriomyces cf. hyalinus JEL632	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1205	1736	532
+KAI8849537.1	Chytridium lagenaria	V/VII	MMD + Cyt-b5 + CS2 + DEK	77	supported	1	1	1	1	499	938	440
+KAI8892881.1	Globomyces pollinis-pini	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1047	1576	530
+KAI8894189.1	Globomyces pollinis-pini	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1167	1697	531
+KAI8902781.1	Globomyces pollinis-pini	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1126	1655	530
+KAI8904257.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1304	1932	629
+KAI8906445.1	Gorgonomyces haynaldii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	853	1380	528
+KAI8910359.1	Gorgonomyces haynaldii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1096	1630	535
+KAI8915655.1	Gorgonomyces haynaldii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1174	1704	531
+KAI8919141.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1060	1594	535
+KAI8920090.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1157	1687	531
+KAI8920098.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1134	1664	531
+KAI8924380.1	Entophlyctis helioformis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1211	1742	532
+KAI8924446.1	Entophlyctis helioformis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1182	1713	532
+KAI8928593.1	Entophlyctis helioformis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1276	1806	531
+KAI8995084.1	Gaertneriomyces semiglobifer	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1061	1595	535
+KAI9007183.1	Gaertneriomyces semiglobifer	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1171	1705	535
+KAI9011443.1	Gaertneriomyces semiglobifer	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1270	1818	549
+KAI9029175.1	Hyaloraphidium curvatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1211	1742	532
+KAI9088866.1	Phlyctochytrium arcticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	920	1451	532
+KAI9091508.1	Phlyctochytrium arcticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	929	1460	532
+KAI9096605.1	Phlyctochytrium arcticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	981	1511	531
+KAI9100977.1	Phlyctochytrium arcticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1064	1598	535
+KAI9101861.1	Phlyctochytrium arcticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1362	1910	549
+KAI9193287.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1187	1716	530
+KAI9205665.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1155	1685	531
+KAI9206676.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1217	1746	530
+KAI9206842.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1129	1659	531
+KAI9208155.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1145	1675	531
+KAI9327398.1	Obelidium mucronatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1163	1693	531
+KAI9336628.1	Zopfochytrium polystomum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1234	1767	534
+KAI9349868.1	Zopfochytrium polystomum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1186	1715	530
+KAI9350347.1	Obelidium mucronatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1024	1553	530
+KAI9355051.1	Zopfochytrium polystomum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1003	1529	527
+KAI9359285.1	Zopfochytrium polystomum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1178	1688	511
+KAI9363452.1	Zopfochytrium polystomum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1229	1759	531
+KAJ1334681.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1190	1723	534
+KAJ1340948.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	484	1006	523
+KAJ1345427.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	84	supported	1	1	1	1	1319	1682	364
+KAJ1345429.1	Batrachochytrium salamandrivorans	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1285	1814	530
+KAJ1537107.1	Nowakowskiella sp. JEL0078	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1142	1673	532
+KAJ1561334.1	Cladochytrium tenue	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1198	1730	533
+KAJ1562867.1	Nowakowskiella sp. JEL0078	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1481	2017	537
+KAJ2992661.1	Globomyces sp. JEL0801	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1160	1690	531
+KAJ3008929.1	Thoreauomyces humboldtii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1139	1669	531
+KAJ3013499.1	Thoreauomyces humboldtii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1064	1596	533
+KAJ3019246.1	Thoreauomyces humboldtii	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1136	1666	531
+KAJ3020179.1	Thoreauomyces humboldtii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1215	1768	554
+KAJ3025980.1	Siphonaria sp. JEL0065	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1133	1662	530
+KAJ3030381.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1005	1550	546
+KAJ3037867.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1170	1721	552
+KAJ3039984.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1121	1650	530
+KAJ3040761.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1177	1708	532
+KAJ3044792.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1229	1763	535
+KAJ3049453.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1220	1749	530
+KAJ3050400.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1036	1577	542
+KAJ3056155.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1126	1655	530
+KAJ3057537.1	Rhizophlyctis rosea	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1167	1719	553
+KAJ3077159.1	Podochytrium sp. JEL0797	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1182	1715	534
+KAJ3080887.1	Quaeritorhiza haematococci	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1190	1720	531
+KAJ3084892.1	Rhizoclosmatium hyalinum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1139	1667	529
+KAJ3089172.1	Quaeritorhiza haematococci	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1282	1812	531
+KAJ3089830.1	Quaeritorhiza haematococci	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1233	1763	531
+KAJ3092077.1	Quaeritorhiza haematococci	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1165	1694	530
+KAJ3099149.1	Phlyctochytrium planicorne	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1364	1896	533
+KAJ3101391.1	Phlyctochytrium planicorne	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1246	1776	531
+KAJ3104433.1	Phlyctochytrium bullatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1338	1870	533
+KAJ3108426.1	Phlyctochytrium planicorne	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1159	1688	530
+KAJ3109019.1	Physocladia obscura	V/VII	MMD + Cyt-b5 + CS2 + DEK	89	supported	1	1	1	1	1209	1553	345
+KAJ3110436.1	Phlyctochytrium bullatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1153	1682	530
+KAJ3112874.1	Phlyctochytrium bullatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1765	2295	531
+KAJ3126609.1	Nowakowskiella sp. JEL0407	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1202	1733	532
+KAJ3127640.1	Physocladia obscura	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1163	1692	530
+KAJ3130242.1	Nowakowskiella sp. JEL0407	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1204	1735	532
+KAJ3136697.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1132	1662	531
+KAJ3137933.1	Irineochytrium annulatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	534	1064	531
+KAJ3142064.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1170	1700	531
+KAJ3143044.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1090	1624	535
+KAJ3145260.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1086	1620	535
+KAJ3151028.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1132	1662	531
+KAJ3153754.1	Geranomyces michiganensis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1167	1697	531
+KAJ3154087.1	Geranomyces michiganensis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1094	1628	535
+KAJ3156331.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1170	1700	531
+KAJ3158262.1	Geranomyces michiganensis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1132	1662	531
+KAJ3165552.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1170	1700	531
+KAJ3168219.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1132	1662	531
+KAJ3168392.1	Irineochytrium annulatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1224	1755	532
+KAJ3171906.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1126	1656	531
+KAJ3173504.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1084	1618	535
+KAJ3176047.1	Geranomyces variabilis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1168	1698	531
+KAJ3180414.1	Gaertneriomyces sp. JEL0708	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1067	1601	535
+KAJ3180810.1	Gaertneriomyces sp. JEL0708	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1171	1705	535
+KAJ3182881.1	Gaertneriomyces sp. JEL0708	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1067	1602	536
+KAJ3187299.1	Gaertneriomyces sp. JEL0708	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1150	1680	531
+KAJ3188598.1	Gaertneriomyces sp. JEL0708	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1271	1819	549
+KAJ3190616.1	Irineochytrium annulatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1251	1780	530
+KAJ3196908.1	Irineochytrium annulatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1728	2259	532
+KAJ3207935.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1162	1696	535
+KAJ3208093.1	Dinochytrium kinnereticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1276	1819	544
+KAJ3209792.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1253	1783	531
+KAJ3212682.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	82	supported	1	1	1	1	1143	1373	231
+KAJ3212692.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	82	supported	1	1	1	1	1143	1373	231
+KAJ3217904.1	Dinochytrium kinnereticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1271	1801	531
+KAJ3225366.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1187	1719	533
+KAJ3225427.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1149	1678	530
+KAJ3228228.1	Clydaea vesicula	V/VII	MMD + Cyt-b5 + CS2 + DEK	89	supported	1	1	1	1	1372	1641	270
+KAJ3233175.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1178	1711	534
+KAJ3238984.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1201	1732	532
+KAJ3245816.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1151	1680	530
+KAJ3246772.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1187	1720	534
+KAJ3246982.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1205	1736	532
+KAJ3253218.1	Boothiomyces macroporosus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1188	1716	529
+KAJ3254350.1	Boothiomyces macroporosus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1140	1651	512
+KAJ3256419.1	Boothiomyces macroporosus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1091	1619	529
+KAJ3264305.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1151	1680	530
+KAJ3267275.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1205	1736	532
+KAJ3268996.1	Terramyces sp. JEL0728	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1188	1716	529
+KAJ3270303.1	Terramyces sp. JEL0728	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1068	1596	529
+KAJ3271197.1	Terramyces sp. JEL0728	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1089	1617	529
+KAJ3274250.1	Terramyces sp. JEL0728	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1140	1669	530
+KAJ3279807.1	Borealophlyctis nickersoniae	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1236	1768	533
+KAJ3284351.1	Borealophlyctis nickersoniae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1213	1746	534
+KAJ3287115.1	Rhizoclosmatium sp. JEL0117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1174	1705	532
+KAJ3292979.1	Rhizoclosmatium sp. JEL0117	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1076	1610	535
+KAJ3296371.1	Rhizoclosmatium sp. JEL0117	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1151	1679	529
+KAJ3298077.1	Borealophlyctis nickersoniae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1120	1674	555
+KAJ3300548.1	Borealophlyctis nickersoniae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1155	1686	532
+KAJ3306225.1	Kappamyces sp. JEL0829	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1110	1640	531
+KAJ3309903.1	Boothiomyces sp. JEL0838	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1188	1716	529
+KAJ3317882.1	Boothiomyces sp. JEL0866	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1188	1716	529
+KAJ3320361.1	Blyttiomyces sp. JEL0837	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	587	1118	532
+KAJ3329591.1	Blyttiomyces sp. JEL0837	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1100	1630	531
+KAJ3331041.1	Blyttiomyces sp. JEL0837	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	814	1342	529
+KAJ3348722.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1253	1783	531
+KAJ3357857.1	Entophlyctis luteolus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1172	1702	531
+KAJ3379807.1	Entophlyctis sp. JEL0112	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1253	1783	531
+KAJ3396972.1	Lobulomyces angularis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1122	1667	546
+KAJ3398336.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1187	1720	534
+KAJ3402526.1	Chytriomyces hyalinus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1205	1746	542
+KAJ3417264.1	Chytridiales sp. JEL 0842	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1184	1695	512
+KAJ3417367.1	Chytridiales sp. JEL 0842	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1172	1702	531
+KAJ8322906.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1183	1713	531
+KAJ8327251.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1172	1703	532
+KAJ8327925.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1273	1802	530
+KAL2915139.1	Polyrhizophydium stewartii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1426	1965	540
+KAL2915816.1	Polyrhizophydium stewartii	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1213	1746	534
+KAL2918511.1	Polyrhizophydium stewartii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1154	1685	532
+KAL2919163.1	Polyrhizophydium stewartii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1164	1695	532
+KAL3895964.1	Lobulomycetales sp.	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1149	1686	538
+KAL3898082.1	Lobulomycetales sp.	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1714	2250	537
+KAL5033367.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1172	1703	532
+KAL5035313.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1273	1802	530
+KAL5037294.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1185	1715	531
+KNC98261.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1282	1828	547
+KNC98434.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1156	1687	532
+KND01644.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1063	1597	535
+KND03454.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1137	1667	531
+KXS16678.1	Gonapodya prolifera JEL478	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1214	1745	532
+OAJ37352.1	Batrachochytrium dendrobatidis JEL423	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1172	1703	532
+OAJ39427.1	Batrachochytrium dendrobatidis JEL423	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1274	1803	530
+OAJ42714.1	Batrachochytrium dendrobatidis JEL423	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1113	1460	348
+ORX49960.1	Piromyces finnis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1150	1679	530
+ORX52983.1	Piromyces finnis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1138	1666	529
+ORX53443.1	Piromyces finnis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1103	1635	533
+ORX53444.1	Piromyces finnis	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1111	1643	533
+ORX75130.1	Anaeromyces robustus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1131	1659	529
+ORX75918.1	Anaeromyces robustus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1155	1684	530
+ORX87272.1	Anaeromyces robustus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1076	1608	533
+ORX87273.1	Anaeromyces robustus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1117	1649	533
+ORY24618.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1156	1686	531
+ORY36855.1	Rhizoclosmatium globosum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1125	1659	535
+ORY37340.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1137	1665	529
+ORY49570.1	Rhizoclosmatium globosum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1152	1680	529
+ORY53285.1	Rhizoclosmatium globosum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1179	1710	532
+ORY73531.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1106	1638	533
+ORY73532.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1094	1626	533
+ORY73770.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1157	1686	530
+ORY75282.1	Neocallimastix californiae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1093	1625	533
+OUM61397.1	Piromyces sp. E2	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1011	1539	529
+OUM62684.1	Piromyces sp. E2	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1155	1684	530
+OUM68725.1	Piromyces sp. E2	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	980	1512	533
+OUM68726.1	Piromyces sp. E2	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1093	1625	533
+RKP01154.1	Caulochytrium protostelioides	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1180	1707	528
+RKP02978.1	Caulochytrium protostelioides	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1174	1702	529
+RKP03804.1	Caulochytrium protostelioides	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1237	1755	519
+RKP04020.1	Caulochytrium protostelioides	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1006	1536	531
+TPX32124.1	Synchytrium microbalum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1109	1636	528
+TPX33598.1	Synchytrium microbalum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1066	1597	532
+TPX48765.1	Synchytrium endobioticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1054	1584	531
+TPX54223.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1064	1598	535
+TPX54351.1	Synchytrium endobioticum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1054	1584	531
+TPX58008.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1304	1931	628
+TPX58678.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1157	1687	531
+TPX58714.1	Powellomyces hirtus	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1134	1664	531
+TPX66555.1	Spizellomyces sp. 'palustris'	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1156	1687	532
+TPX67033.1	Chytriomyces confervae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1187	1720	534
+TPX70549.1	Spizellomyces sp. 'palustris'	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1137	1667	531
+TPX70813.1	Spizellomyces sp. 'palustris'	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1288	1834	547
+TPX72818.1	Spizellomyces sp. 'palustris'	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1063	1597	535
+TPX75745.1	Chytriomyces confervae	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1151	1680	530
+TPX77813.1	Chytriomyces confervae	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1205	1736	532
+XJO70737.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1172	1703	532
+XJO74445.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1273	1802	530
+XJO76261.1	Batrachochytrium dendrobatidis	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1185	1715	531
+XP_006675011.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	958	1488	531
+XP_006676829.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1273	1802	530
+XP_006679996.1	Batrachochytrium dendrobatidis JAM81	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1185	1715	531
+XP_016606301.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1282	1828	547
+XP_016606474.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1156	1687	532
+XP_016609683.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1063	1597	535
+XP_016611493.1	Spizellomyces punctatus DAOM BR117	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1137	1667	531
+XP_031023386.1	Synchytrium microbalum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1109	1636	528
+XP_031024540.1	Synchytrium microbalum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1066	1597	532
+XP_052923346.1	Fimicolochytrium jonesii	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1109	1639	531
+XP_052924912.1	Fimicolochytrium jonesii	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1063	1597	535
+XP_052962225.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1187	1716	530
+XP_052967745.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1155	1685	531
+XP_052968756.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1217	1746	530
+XP_052968922.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	97	supported	1	1	1	1	1129	1659	531
+XP_052970235.1	Polychytrium aggregatum	V/VII	MMD + Cyt-b5 + CS2 + DEK	100	supported	1	1	1	1	1145	1675	531

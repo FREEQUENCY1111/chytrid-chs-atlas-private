@@ -1,0 +1,4 @@
+panel	total_sequences	unique_targets_hit	min_evalue	max_score
+div1_ref	65	65	3.8e-115	373.3
+div2_ref	63	0		
+div3_ref	66	2	6.4e-77	249.1

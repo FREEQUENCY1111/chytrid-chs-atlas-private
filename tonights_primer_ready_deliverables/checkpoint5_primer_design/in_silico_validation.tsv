@@ -1,0 +1,4 @@
+candidate_id	primer_pair_id	forward_exact_match_count	reverse_exact_match_count	amplicon_count_across_available_genomes	source_locus_present	validation_status	notes
+TPX47919.1	TPX47919.1_P1	2	2	2	1	cross_reactive_or_nonunique_exact_amplicon	GCA_006535955.1:QEAN01000563.1:161-400; GCA_006536045.1:QEAM01000065.1:45979-46218
+TPX48765.1	TPX48765.1_P1	2	2	2	1	cross_reactive_or_nonunique_exact_amplicon	GCA_006535955.1:QEAN01000006.1|revcomp:28959-29118; GCA_006536045.1:QEAM01000046.1|revcomp:37459-37618
+TPX54351.1	TPX54351.1_P1	2	2	2	1	cross_reactive_or_nonunique_exact_amplicon	GCA_006535955.1:QEAN01000006.1|revcomp:28959-29118; GCA_006536045.1:QEAM01000046.1|revcomp:37459-37618

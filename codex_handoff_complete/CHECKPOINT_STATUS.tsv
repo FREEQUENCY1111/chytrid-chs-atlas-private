@@ -1,0 +1,6 @@
+checkpoint	status	authoritative_source	notes
+checkpoint1	PASS	/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint1_trees/tree_render_summary.tsv	Use the synced repo-local authoritative tree figures; Division 3 absence is explicit.
+checkpoint2	PASS	/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint2_species_profile/target_species_chs_profile.tsv	Current authoritative target-species profile.
+checkpoint3	PARTIAL	/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/candidate_to_genome_mapping.tsv	Authoritative current mapping table, but fallback-dependent.
+checkpoint4	PARTIAL	/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint4_gene_structure/gene_structure_table.tsv	Authoritative current gene structure table, but fallback-dependent.
+checkpoint5	PARTIAL	/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/manifests/CHECKPOINT_STATUS.tsv	Primer work exists but is not the focus of this handoff package.

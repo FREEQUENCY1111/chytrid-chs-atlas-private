@@ -1,0 +1,70 @@
+species	candidate_count	I_II_III_count	IV_count	V_VII_count	V_VII_like_count	Unclassified_count	motor_linked_candidate_count	mmd_positive_count	cytb5_positive_count	dek_positive_count	likely_class_iv_count	likely_class_v_vii_count	unresolved_but_specialized_count	max_target_interest_score	mean_target_interest_score
+Anaeromyces robustus	13	3	4	4	0	0	4	4	8	4	4	4	0	100	65.92
+Batrachochytrium dendrobatidis	52	10	18	9	8	0	17	17	35	9	18	17	0	97	67.0
+Batrachochytrium dendrobatidis JAM81	18	6	0	6	2	0	8	8	8	6	0	8	0	97	65.89
+Batrachochytrium dendrobatidis JEL423	15	3	4	3	2	0	5	5	9	3	4	5	0	97	66.33
+Batrachochytrium salamandrivorans	91	26	17	22	8	8	30	30	55	30	17	30	8	97	62.82
+Blyttiomyces helicus	1	0	1	0	0	0	0	0	1	0	1	0	0	62	62.0
+Blyttiomyces sp. JEL0837	20	8	3	3	1	1	4	4	8	4	3	4	1	97	55.35
+Boothiomyces macroporosus	10	3	3	3	0	0	3	3	6	3	3	3	0	97	66.5
+Boothiomyces sp. JEL0838	13	5	5	1	0	0	1	1	6	1	5	1	0	97	55.62
+Boothiomyces sp. JEL0866	9	4	3	1	0	0	1	1	4	1	3	1	0	97	57.56
+Borealophlyctis nickersoniae	14	4	3	4	0	1	4	4	8	5	3	4	1	100	65.14
+Caulochytrium protostelioides	9	2	2	4	0	0	4	4	6	4	2	4	0	97	70.33
+Chytridiales sp. JEL 0842	16	7	4	2	1	0	3	3	7	2	4	3	0	97	55.0
+Chytridium lagenaria	10	4	1	3	1	0	4	4	4	4	1	4	0	100	62.4
+Chytriomyces cf. hyalinus JEL632	21	10	6	3	0	0	3	3	9	3	6	3	0	100	58.71
+Chytriomyces confervae	21	8	5	3	1	0	4	4	9	3	5	4	0	100	59.1
+Chytriomyces hyalinus	70	30	19	11	3	0	14	14	33	11	19	14	0	100	60.7
+Chytriomyces sp. MP71	17	8	5	2	0	1	2	2	8	3	5	2	1	100	57.47
+Cladochytrium replicatum	28	12	6	5	0	1	5	5	12	6	6	5	1	100	58.89
+Cladochytrium tenue	15	3	1	1	3	1	4	4	6	2	1	4	1	100	56.33
+Clydaea vesicula	5	3	1	1	0	0	1	1	2	1	1	1	0	89	53.2
+Dinochytrium kinnereticum	14	6	4	2	1	0	3	3	7	2	4	3	0	100	61.5
+Entophlyctis helioformis	11	4	1	3	0	1	3	3	5	4	1	3	1	100	62.27
+Entophlyctis luteolus	28	11	7	6	1	0	7	7	14	6	7	7	0	100	57.75
+Entophlyctis sp. JEL0112	14	5	4	1	0	1	1	1	6	2	4	1	1	100	49.36
+Fimicolochytrium jonesii	36	14	12	4	2	2	6	6	18	8	12	6	2	100	58.83
+Gaertneriomyces semiglobifer	10	4	1	3	1	1	4	4	6	4	1	4	1	100	68.1
+Gaertneriomyces sp. JEL0708	14	4	3	5	0	1	5	5	9	6	3	5	1	100	68.71
+Geranomyces michiganensis	16	6	5	3	0	1	3	3	9	4	5	3	1	100	61.44
+Geranomyces variabilis	84	30	28	13	1	5	14	14	47	18	28	14	5	100	59.17
+Globomyces pollinis-pini	15	7	2	3	0	1	3	3	6	4	2	3	1	97	59.0
+Globomyces sp. JEL0801	12	6	2	1	0	0	1	1	3	1	2	1	0	97	53.67
+Gonapodya prolifera JEL478	7	4	1	1	0	0	1	1	2	1	1	1	0	100	56.71
+Gonapodya sp. JEL0774	4	1	2	0	0	1	0	0	3	1	2	0	1	47	44.5
+Gorgonomyces haynaldii	14	5	3	3	0	1	3	3	7	4	3	3	1	97	60.0
+Hyaloraphidium curvatum	7	3	2	1	0	0	1	1	3	1	2	1	0	100	58.86
+Irineochytrium annulatum	18	7	6	4	0	1	4	4	11	5	6	4	1	100	61.78
+Kappamyces sp. JEL0680	6	1	2	0	1	1	1	1	4	1	2	1	1	67	53.17
+Kappamyces sp. JEL0829	6	4	0	1	0	1	1	1	2	2	0	1	1	97	55.33
+Lobulomyces angularis	7	5	1	1	0	0	1	1	2	1	1	1	0	100	53.86
+Lobulomycetales sp.	6	0	1	2	0	0	2	2	3	2	1	2	0	97	64.0
+Neocallimastix californiae	23	5	7	6	0	0	6	6	13	6	7	6	0	100	64.13
+Neocallimastix lanati (nom. inval.)	27	6	12	6	0	0	6	6	18	6	12	6	0	100	64.37
+Nowakowskiella sp. JEL0078	18	4	5	2	3	0	5	5	10	2	5	5	0	100	57.33
+Nowakowskiella sp. JEL0407	18	7	6	2	0	0	2	2	8	2	6	2	0	97	55.72
+Obelidium mucronatum	13	8	1	2	1	0	3	3	4	2	1	3	0	100	59.54
+Phlyctochytrium arcticum	22	6	3	5	0	2	5	5	10	7	3	5	2	100	59.77
+Phlyctochytrium bullatum	11	5	2	3	0	0	3	3	5	3	2	3	0	100	63.91
+Phlyctochytrium planicorne	15	7	3	3	0	0	3	3	6	3	3	3	0	100	58.67
+Physocladia obscura	16	7	5	2	1	0	3	3	7	3	5	3	0	100	56.62
+Piromyces finnis	14	3	5	4	0	0	4	4	9	4	5	4	0	100	65.64
+Piromyces sp. E2	12	2	3	4	0	0	4	4	7	4	3	4	0	100	66.5
+Podochytrium sp. JEL0797	19	10	4	1	2	0	3	3	7	1	4	3	0	100	54.53
+Polychytrium aggregatum	36	16	8	10	0	0	10	10	18	10	8	10	0	100	63.61
+Polyrhizophydium stewartii	14	5	4	4	0	0	4	4	8	4	4	4	0	100	65.79
+Powellomyces hirtus	34	12	10	8	0	2	8	8	20	10	10	8	2	100	62.53
+Quaeritorhiza haematococci	13	4	2	4	0	1	4	4	6	5	2	4	1	100	60.23
+Rhizoclosmatium globosum	16	11	2	3	0	0	3	3	5	3	2	3	0	100	57.56
+Rhizoclosmatium hyalinum	6	3	1	1	0	0	1	1	2	1	1	1	0	100	56.17
+Rhizoclosmatium sp. JEL0117	21	12	5	3	0	0	3	3	8	3	5	3	0	100	58.0
+Rhizophlyctis rosea	28	9	7	9	1	0	10	10	17	9	7	10	0	100	68.29
+Siphonaria sp. JEL0065	17	10	2	1	1	0	2	2	4	1	2	2	0	100	51.59
+Spizellomyces punctatus DAOM BR117	40	14	10	8	0	4	8	8	22	12	10	8	4	100	59.9
+Spizellomyces sp. 'palustris'	18	6	5	4	0	1	4	4	10	5	5	4	1	100	61.33
+Synchytrium endobioticum	16	5	7	2	2	0	4	4	11	2	7	4	0	100	65.19
+Synchytrium microbalum	30	10	12	4	0	0	4	4	16	4	12	4	0	97	57.67
+Terramyces sp. JEL0728	12	4	2	4	0	0	4	4	6	4	2	4	0	100	64.75
+Thoreauomyces humboldtii	17	7	4	4	0	1	4	4	9	5	4	4	1	100	62.47
+Zopfochytrium polystomum	21	9	5	5	0	1	5	5	11	6	5	5	1	100	61.33

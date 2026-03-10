@@ -1,0 +1,10 @@
+path	exists	type	role	authoritative_status	notes
+/tmp/chs_atlas_build_hmm_v6_final	yes	directory	authoritative_atlas_root	authoritative_current_session	Primary validated atlas root for this export package.
+/tmp/chs_atlas_build_hmm_v6_final/atlas.sqlite	yes	sqlite	authoritative_atlas_database	authoritative_current_session	Species-centric atlas database used for endobioticum counts and protein lengths.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db	yes	directory	authoritative_phylogeny_root	authoritative_current_session	Atlas-derived CS2 phylogeny used for division trees.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint1_trees/tree_render_summary.tsv	yes	tsv	division_tree_summary	authoritative_current_session	Validated source for the three division highlight figures copied into this export package.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint2_species_profile/target_species_chs_profile.tsv	yes	tsv	authoritative_species_profile	authoritative_current_session	Primary target-species class/domain profile table.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/candidate_to_genome_mapping.tsv	yes	tsv	authoritative_coordinate_mapping	authoritative_current_session	Annotation-backed genome mapping for all 16 candidates.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint4_gene_structure/gene_structure_table.tsv	yes	tsv	authoritative_gene_structure	authoritative_current_session	Annotation-backed exon/intron structure for all 16 candidates.
+/Users/romanjavorek/chytrid_chs/todays_deliverables/trees/endobioticum_only_tree.nwk	yes	newick	endobioticum_only_tree_source	authoritative_current_session_subset_tree	Validated endobioticum-only subset tree derived from the current v6 atlas candidate set.
+/Users/romanjavorek/chytrid_chs/todays_deliverables/trees/endobioticum_only_tree.pdf	yes	pdf	endobioticum_only_tree_figure_source	authoritative_current_session_subset_tree	Validated rendered endobioticum-only tree copied into this export package.

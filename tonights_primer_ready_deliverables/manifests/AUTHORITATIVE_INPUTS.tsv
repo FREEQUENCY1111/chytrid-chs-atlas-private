@@ -1,0 +1,26 @@
+relative_or_absolute_path	exists	file_type	authoritative_role	notes
+/tmp/chs_atlas_build_hmm_v6_final	1	directory	authoritative_atlas_root	Primary atlas root selected by user.
+/tmp/chs_atlas_build_hmm_v6_final/atlas.sqlite	1	sqlite	authoritative_atlas_database	Atlas DB with proteins/domain hits.
+/tmp/chs_atlas_build_hmm_v6_final/chs_candidates.tsv	1	tsv	authoritative_candidate_table	Species and candidate-level class calls.
+/tmp/chs_atlas_build_hmm_v6_final/species_summary.tsv	1	tsv	authoritative_species_summary	Species-level candidate counts.
+/tmp/chs_atlas_build_hmm_v6_final/domain_hits.tsv	1	tsv	authoritative_domain_hits	Per-domain evidence table.
+/tmp/chs_atlas_build_hmm_v6_final/motif_hits.tsv	1	tsv	authoritative_motif_hits	Catalytic motif evidence table.
+/tmp/chs_atlas_build_hmm_v6_final/run_metadata.json	1	json	authoritative_run_metadata	Atlas build metadata.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db	1	directory	authoritative_phylogeny_run	Atlas-derived CS2 phylogeny assets.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/phylogeny_metadata.json	1	json	authoritative_phylogeny_metadata	Partition manifest and support metric.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/i_ii_iii_cs2.fasttree.nwk	1	newick	authoritative_tree_partition	Division 1 tree.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/iv_cs2.fasttree.nwk	1	newick	authoritative_tree_partition	Division 2 IV tree.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/v_vii_cs2.fasttree.nwk	1	newick	authoritative_tree_partition	Division 2 V/VII tree.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/v_vii_like_cs2.fasttree.nwk	1	newick	authoritative_tree_partition	Division 2 V/VII-like tree.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/trees/vi_cs2.fasttree.nwk	1	newick	authoritative_tree_partition	Division 3 tree.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/i_ii_iii_cs2.tip_metadata.tsv	1	tsv	authoritative_tip_metadata	Division 1 tip metadata.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/iv_cs2.tip_metadata.tsv	1	tsv	authoritative_tip_metadata	Division 2 IV tip metadata.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/v_vii_cs2.tip_metadata.tsv	1	tsv	authoritative_tip_metadata	Division 2 V/VII tip metadata.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/v_vii_like_cs2.tip_metadata.tsv	1	tsv	authoritative_tip_metadata	Division 2 V/VII-like tip metadata.
+/tmp/chs_atlas_build_hmm_v6_final/atlas_phylogeny_run_20260309T150144Z_5c0319db/tip_metadata/vi_cs2.tip_metadata.tsv	1	tsv	authoritative_tip_metadata	Division 3 tip metadata.
+/tmp/chs_atlas_build_hmm_v6_final/species_exports/synchytrium_endobioticum_all_candidates.fasta	1	fasta	authoritative_species_export	Authoritative species FASTA export.
+/tmp/chs_atlas_build_hmm_v6_final/species_exports/synchytrium_endobioticum_motor_linked.fasta	1	fasta	authoritative_species_export	Authoritative motor-linked FASTA export.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/assets/GCA_006535955.1_ASM653595v1_genomic.fna.gz	1	fna.gz	non_authoritative_gap_recovery_input	Local Synchytrium endobioticum FNA used only because the authoritative atlas has zero ipg_mappings rows.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/assets/GCA_006535955.1_ASM653595v1_genomic.gff.gz	1	gff.gz	non_authoritative_gap_recovery_input	Local Synchytrium endobioticum GFF used only because the authoritative atlas has zero ipg_mappings rows.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/assets/GCA_006536045.1_ASM653604v1_genomic.fna.gz	1	fna.gz	non_authoritative_gap_recovery_input	Local Synchytrium endobioticum FNA used only because the authoritative atlas has zero ipg_mappings rows.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/assets/GCA_006536045.1_ASM653604v1_genomic.gff.gz	1	gff.gz	non_authoritative_gap_recovery_input	Local Synchytrium endobioticum GFF used only because the authoritative atlas has zero ipg_mappings rows.

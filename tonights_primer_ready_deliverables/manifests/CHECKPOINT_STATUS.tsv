@@ -1,0 +1,6 @@
+checkpoint_id	checkpoint_name	status	summary	key_blocker
+checkpoint1	Three class-resolved CS2 division trees	PASS	Three division figures rendered; Division 3 absence handled explicitly.	
+checkpoint2	Complete target-species domain and class profile	PASS	All 16 candidates profiled from the authoritative atlas.	
+checkpoint3	CS2 coordinate mapping and genomic context	PARTIAL	16 candidates mapped using non-authoritative local Synchytrium genome/GFF assets because the authoritative atlas lacked coordinate rows.	Authoritative atlas ipg_mappings table contained zero rows.
+checkpoint4	Genomic structure analysis	PARTIAL	Annotation-backed gene structures recovered from non-authoritative local GFF assets.	Gene structure evidence depends on fallback local genomes, not atlas-native coordinate assets.
+checkpoint5	Primer design and computational validation	PARTIAL	0 order-ready pair(s); 16 provisional/blocked entries.	Specificity validation is exact-match only; BLAST/primer3 backends were unavailable locally.

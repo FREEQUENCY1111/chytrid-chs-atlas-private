@@ -1,0 +1,49 @@
+sequence_id	species	chs_class	domain_architecture	target_interest_score	class_call_confidence	motor_linked_candidate	mmd_positive	cytb5_positive	dek_positive	cs2_start	cs2_end	cs2_length
+EGF82539.1	Batrachochytrium dendrobatidis JAM81	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1381	1535	155
+KAH6569509.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1360	1556	197
+KAH6570755.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1258	1788	531
+KAH6570883.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1153	1308	156
+KAH6590364.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1292	1800	509
+KAH9255006.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1292	1822	531
+KAH9273155.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1301	1831	531
+KAI8594168.1	Geranomyces variabilis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1090	1594	505
+KAI8824195.1	Fimicolochytrium jonesii	V/VII-like	MMD + CS2 + DEK	87	supported	1	1	0	1	1135	1665	531
+KAI8850834.1	Chytridium lagenaria	V/VII-like	MMD + CS2 + DEK	74	supported	1	1	0	1	1570	1904	335
+KAI9001677.1	Gaertneriomyces semiglobifer	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1067	1550	484
+KAI9353602.1	Obelidium mucronatum	V/VII-like	MMD + Cyt-b5 + CS2	92	supported	1	1	1	0	1179	1712	534
+KAJ1343907.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	74	supported	1	1	1	0	901	1259	359
+KAJ1344648.1	Batrachochytrium salamandrivorans	V/VII-like	MMD + Cyt-b5 + CS2	74	supported	1	1	1	0	1232	1561	330
+KAJ1546025.1	Cladochytrium tenue	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1028	1275	248
+KAJ1548666.1	Cladochytrium tenue	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1250	1785	536
+KAJ1555209.1	Nowakowskiella sp. JEL0078	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1204	1451	248
+KAJ1562713.1	Nowakowskiella sp. JEL0078	V/VII-like	MMD + Cyt-b5 + CS2	75	supported	1	1	1	0	1336	1771	436
+KAJ1567064.1	Cladochytrium tenue	V/VII-like	MMD + Cyt-b5 + CS2	72	supported	1	1	1	0	1087	1334	248
+KAJ1569660.1	Nowakowskiella sp. JEL0078	V/VII-like	MMD + Cyt-b5 + CS2	70	supported	1	1	1	0	961	1247	287
+KAJ3020586.1	Siphonaria sp. JEL0065	V/VII-like	MMD + Cyt-b5 + CS2	92	supported	1	1	1	0	1144	1672	529
+KAJ3040965.1	Rhizophlyctis rosea	V/VII-like	MMD + Cyt-b5 + CS2	92	supported	1	1	1	0	1098	1632	535
+KAJ3060560.1	Podochytrium sp. JEL0797	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1017	1266	250
+KAJ3066433.1	Podochytrium sp. JEL0797	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1102	1627	526
+KAJ3111592.1	Physocladia obscura	V/VII-like	MMD + CS2 + DEK	87	supported	1	1	0	1	1154	1683	530
+KAJ3216271.1	Dinochytrium kinnereticum	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	926	1279	354
+KAJ3238571.1	Chytriomyces hyalinus	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	998	1520	523
+KAJ3263937.1	Chytriomyces hyalinus	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	998	1520	523
+KAJ3328082.1	Blyttiomyces sp. JEL0837	V/VII-like	MMD + Cyt-b5 + CS2	92	supported	1	1	1	0	1196	1731	536
+KAJ3353007.1	Entophlyctis luteolus	V/VII-like	MMD + Cyt-b5 + CS2	70	supported	1	1	1	0	1114	1412	299
+KAJ3370280.1	Kappamyces sp. JEL0680	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1004	1156	153
+KAJ3402743.1	Chytridiales sp. JEL 0842	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	774	842	69
+KAJ3405270.1	Chytriomyces hyalinus	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	927	1449	523
+KAJ8327923.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1381	1916	536
+KAJ8327989.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1298	1829	532
+KAL5035310.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1381	1916	536
+KAL5035311.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1360	1895	536
+KAL5035368.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1298	1829	532
+OAJ39425.1	Batrachochytrium dendrobatidis JEL423	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1381	1916	536
+OAJ39498.1	Batrachochytrium dendrobatidis JEL423	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1298	1829	532
+TPX46496.1	Synchytrium endobioticum	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1121	1649	529
+TPX46809.1	Synchytrium endobioticum	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1121	1649	529
+TPX66325.1	Chytriomyces confervae	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1000	1524	525
+XJO74442.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1381	1916	536
+XJO74443.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1360	1895	536
+XJO74497.1	Batrachochytrium dendrobatidis	V/VII-like	MMD + Cyt-b5 + CS2	87	supported	1	1	1	0	1298	1829	532
+XP_006676709.1	Batrachochytrium dendrobatidis JAM81	V/VII-like	MMD + Cyt-b5 + CS2	67	supported	1	1	1	0	1381	1535	155
+XP_052928081.1	Fimicolochytrium jonesii	V/VII-like	MMD + CS2 + DEK	87	supported	1	1	0	1	1135	1665	531

@@ -1,0 +1,195 @@
+candidate_id	region_id	genomic_or_cds_space	start	end	length	safe_for_primers_flag	reason	notes
+TPX47488.1	TPX47488.1_exon1	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAN01000115.1:6667-6686 (-).
+TPX47488.1	TPX47488.1_exon2	genomic	6758	6787	30	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAN01000115.1:6743-6802 (-).
+TPX47488.1	TPX47488.1_exon3	genomic	6897	7182	286	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000115.1:6872-7207 (-).
+TPX47488.1	TPX47488.1_exon4	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAN01000115.1:7280-7303 (-).
+TPX47488.1	TPX47488.1_exon5	genomic	7413	7453	41	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAN01000115.1:7398-7468 (-).
+TPX47488.1	TPX47488.1_exon6	genomic	7583	7695	113	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAN01000115.1:7558-7720 (-).
+TPX47488.1	TPX47488.1_exon7	genomic	7815	7857	43	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAN01000115.1:7800-7872 (-).
+TPX47488.1	TPX47488.1_exon8	genomic	7967	8263	297	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAN01000115.1:7942-8288 (-).
+TPX47488.1	TPX47488.1_exon9	genomic	8381	8579	199	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAN01000115.1:8356-8604 (-).
+TPX47488.1	TPX47488.1_exon10	genomic	8678	8715	38	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 10 on QEAN01000115.1:8663-8730 (-).
+TPX47488.1	TPX47488.1_exon11	genomic	8828	9220	393	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAN01000115.1:8803-9245 (-).
+TPX47488.1	TPX47488.1_exon12	genomic	9328	9482	155	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 12 on QEAN01000115.1:9303-9507 (-).
+TPX47488.1	TPX47488.1_exon13	genomic	9607	9953	347	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 13 on QEAN01000115.1:9582-9978 (-).
+TPX47488.1	TPX47488.1_exon14	genomic	10106	10599	494	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 14 on QEAN01000115.1:10081-10624 (-).
+TPX47489.1	TPX47489.1_exon1	genomic	11411	11470	60	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAN01000115.1:11396-11485 (-).
+TPX47489.1	TPX47489.1_exon2	genomic	11571	11652	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAN01000115.1:11556-11667 (-).
+TPX47489.1	TPX47489.1_exon3	genomic	11762	11944	183	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000115.1:11737-11969 (-).
+TPX47489.1	TPX47489.1_exon4	genomic	12050	12094	45	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAN01000115.1:12035-12109 (-).
+TPX47489.1	TPX47489.1_exon5	genomic	12200	12404	205	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAN01000115.1:12175-12429 (-).
+TPX47489.1	TPX47489.1_exon6	genomic	12542	12655	114	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAN01000115.1:12527-12670 (-).
+TPX47489.1	TPX47489.1_exon7	genomic	12757	12912	156	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAN01000115.1:12732-12937 (-).
+TPX47489.1	TPX47489.1_exon8	genomic	13029	13200	172	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAN01000115.1:13004-13225 (-).
+TPX47489.1	TPX47489.1_exon9	genomic	13310	13767	458	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAN01000115.1:13285-13792 (-).
+TPX47489.1	TPX47489.1_exon10	genomic	13873	14626	754	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAN01000115.1:13848-14651 (-).
+TPX47489.1	TPX47489.1_exon11	genomic	14864	15035	172	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAN01000115.1:14839-15060 (-).
+TPX47919.1	TPX47919.1_exon1	genomic	45798	45873	76	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAM01000065.1:45783-45888 (+).
+TPX47919.1	TPX47919.1_exon2	genomic	45979	47517	1539	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAM01000065.1:45954-47542 (+).
+TPX47919.1	TPX47919.1_exon3	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 3 on QEAM01000065.1:47613-47626 (+).
+TPX47919.1	TPX47919.1_exon4	genomic	47715	47747	33	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAM01000065.1:47700-47762 (+).
+TPX47919.1	TPX47919.1_exon5	genomic	47842	47937	96	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAM01000065.1:47827-47952 (+).
+TPX47919.1	TPX47919.1_exon6	genomic	48056	48198	143	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 6 on QEAM01000065.1:48031-48223 (+).
+TPX47919.1	TPX47919.1_exon7	genomic	48304	48372	69	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAM01000065.1:48289-48387 (+).
+TPX47919.1	TPX47919.1_exon8	genomic	48478	48839	362	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAM01000065.1:48453-48864 (+).
+TPX47919.1	TPX47919.1_exon9	genomic	48944	48968	25	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 9 on QEAM01000065.1:48929-48983 (+).
+TPX47919.1	TPX47919.1_exon10	genomic	49069	49325	257	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAM01000065.1:49044-49350 (+).
+TPX47919.1	TPX47919.1_exon11	genomic	49429	49579	151	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAM01000065.1:49404-49604 (+).
+TPX49293.1	TPX49293.1_exon1	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAM01000036.1:39415-39434 (-).
+TPX49293.1	TPX49293.1_exon2	genomic	39506	39535	30	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAM01000036.1:39491-39550 (-).
+TPX49293.1	TPX49293.1_exon3	genomic	39645	39930	286	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000036.1:39620-39955 (-).
+TPX49293.1	TPX49293.1_exon4	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAM01000036.1:40028-40051 (-).
+TPX49293.1	TPX49293.1_exon5	genomic	40161	40201	41	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAM01000036.1:40146-40216 (-).
+TPX49293.1	TPX49293.1_exon6	genomic	40331	40443	113	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAM01000036.1:40306-40468 (-).
+TPX49293.1	TPX49293.1_exon7	genomic	40563	40605	43	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAM01000036.1:40548-40620 (-).
+TPX49293.1	TPX49293.1_exon8	genomic	40715	41011	297	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAM01000036.1:40690-41036 (-).
+TPX49293.1	TPX49293.1_exon9	genomic	41129	41327	199	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAM01000036.1:41104-41352 (-).
+TPX49293.1	TPX49293.1_exon10	genomic	41426	41463	38	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 10 on QEAM01000036.1:41411-41478 (-).
+TPX49293.1	TPX49293.1_exon11	genomic	41576	41968	393	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAM01000036.1:41551-41993 (-).
+TPX49293.1	TPX49293.1_exon12	genomic	42076	42230	155	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 12 on QEAM01000036.1:42051-42255 (-).
+TPX49293.1	TPX49293.1_exon13	genomic	42355	42701	347	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 13 on QEAM01000036.1:42330-42726 (-).
+TPX49293.1	TPX49293.1_exon14	genomic	42854	43347	494	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 14 on QEAM01000036.1:42829-43372 (-).
+TPX49294.1	TPX49294.1_exon1	genomic	44159	44218	60	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAM01000036.1:44144-44233 (-).
+TPX49294.1	TPX49294.1_exon2	genomic	44319	44400	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAM01000036.1:44304-44415 (-).
+TPX49294.1	TPX49294.1_exon3	genomic	44510	44692	183	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000036.1:44485-44717 (-).
+TPX49294.1	TPX49294.1_exon4	genomic	44798	44842	45	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAM01000036.1:44783-44857 (-).
+TPX49294.1	TPX49294.1_exon5	genomic	44948	45152	205	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAM01000036.1:44923-45177 (-).
+TPX49294.1	TPX49294.1_exon6	genomic	45290	45403	114	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAM01000036.1:45275-45418 (-).
+TPX49294.1	TPX49294.1_exon7	genomic	45505	45660	156	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAM01000036.1:45480-45685 (-).
+TPX49294.1	TPX49294.1_exon8	genomic	45777	45948	172	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAM01000036.1:45752-45973 (-).
+TPX49294.1	TPX49294.1_exon9	genomic	46058	46515	458	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAM01000036.1:46033-46540 (-).
+TPX49294.1	TPX49294.1_exon10	genomic	46621	47374	754	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAM01000036.1:46596-47399 (-).
+TPX49294.1	TPX49294.1_exon11	genomic	47612	47783	172	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAM01000036.1:47587-47808 (-).
+TPX36409.1	TPX36409.1_exon1	genomic	4326	4978	653	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAN01000456.1:4301-5003 (-).
+TPX36409.1	TPX36409.1_exon2	genomic	5090	5407	318	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAN01000456.1:5065-5432 (-).
+TPX36409.1	TPX36409.1_exon3	genomic	5515	5634	120	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000456.1:5500-5649 (-).
+TPX36409.1	TPX36409.1_exon4	genomic	5756	6386	631	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAN01000456.1:5731-6411 (-).
+TPX36409.1	TPX36409.1_exon5	genomic	6501	6731	231	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAN01000456.1:6476-6756 (-).
+TPX36409.1	TPX36409.1_exon6	genomic	6857	7231	375	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 6 on QEAN01000456.1:6832-7256 (-).
+TPX36409.1	TPX36409.1_exon7	genomic	7336	7424	89	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAN01000456.1:7321-7439 (-).
+TPX36409.1	TPX36409.1_exon8	genomic	7576	7840	265	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAN01000456.1:7551-7865 (-).
+TPX36409.1	TPX36409.1_exon9	genomic	7952	8171	220	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAN01000456.1:7927-8196 (-).
+TPX36409.1	TPX36409.1_exon10	genomic	8319	8478	160	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAN01000456.1:8294-8503 (-).
+TPX39855.1	TPX39855.1_exon1	genomic	18793	18980	188	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAN01000336.1:18768-19005 (+).
+TPX39855.1	TPX39855.1_exon2	genomic	19185	19968	784	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAN01000336.1:19160-19993 (+).
+TPX39855.1	TPX39855.1_exon3	genomic	20082	21677	1596	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000336.1:20057-21702 (+).
+TPX39855.1	TPX39855.1_exon4	genomic	21827	22211	385	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAN01000336.1:21802-22236 (+).
+TPX39855.1	TPX39855.1_exon5	genomic	22324	22705	382	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAN01000336.1:22299-22730 (+).
+TPX41830.1	TPX41830.1_exon1	genomic	25818	25844	27	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAN01000255.1:25803-25859 (+).
+TPX41830.1	TPX41830.1_exon2	genomic	25958	28305	2348	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAN01000255.1:25933-28330 (+).
+TPX41830.1	TPX41830.1_exon3	genomic	28418	29571	1154	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000255.1:28393-29596 (+).
+TPX41830.1	TPX41830.1_exon4	genomic	29686	30734	1049	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAN01000255.1:29661-30759 (+).
+TPX46105.1	TPX46105.1_exon1	genomic	41722	41881	160	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAM01000114.1:41697-41906 (+).
+TPX46105.1	TPX46105.1_exon2	genomic	42029	42248	220	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAM01000114.1:42004-42273 (+).
+TPX46105.1	TPX46105.1_exon3	genomic	42360	42624	265	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000114.1:42335-42649 (+).
+TPX46105.1	TPX46105.1_exon4	genomic	42776	42864	89	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAM01000114.1:42761-42879 (+).
+TPX46105.1	TPX46105.1_exon5	genomic	42969	43699	731	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAM01000114.1:42944-43724 (+).
+TPX46105.1	TPX46105.1_exon6	genomic	43814	44444	631	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 6 on QEAM01000114.1:43789-44469 (+).
+TPX46105.1	TPX46105.1_exon7	genomic	44566	44685	120	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAM01000114.1:44551-44700 (+).
+TPX46105.1	TPX46105.1_exon8	genomic	44793	45110	318	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAM01000114.1:44768-45135 (+).
+TPX46105.1	TPX46105.1_exon9	genomic	45222	45874	653	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAM01000114.1:45197-45899 (+).
+TPX51047.1	TPX51047.1_exon1	genomic	7264	7645	382	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAM01000009.1:7239-7670 (-).
+TPX51047.1	TPX51047.1_exon2	genomic	7758	8142	385	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAM01000009.1:7733-8167 (-).
+TPX51047.1	TPX51047.1_exon3	genomic	8262	9857	1596	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000009.1:8237-9882 (-).
+TPX51047.1	TPX51047.1_exon4	genomic	9971	10754	784	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAM01000009.1:9946-10779 (-).
+TPX51047.1	TPX51047.1_exon5	genomic	10959	11146	188	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAM01000009.1:10934-11171 (-).
+TPX51448.1	TPX51448.1_exon1	genomic	150062	150191	130	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAM01000004.1:150037-150216 (-).
+TPX51448.1	TPX51448.1_exon2	genomic	150345	150534	190	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAM01000004.1:150320-150559 (-).
+TPX51448.1	TPX51448.1_exon3	genomic	150656	150775	120	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000004.1:150641-150790 (-).
+TPX51448.1	TPX51448.1_exon4	genomic	150883	151398	516	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAM01000004.1:150858-151423 (-).
+TPX51448.1	TPX51448.1_exon5	genomic	151505	151586	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAM01000004.1:151490-151601 (-).
+TPX51448.1	TPX51448.1_exon6	genomic	151701	152045	345	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 6 on QEAM01000004.1:151676-152070 (-).
+TPX51448.1	TPX51448.1_exon7	genomic	152156	152477	322	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAM01000004.1:152131-152502 (-).
+TPX51448.1	TPX51448.1_exon8	genomic	152592	153514	923	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAM01000004.1:152567-153539 (-).
+TPX53428.1	TPX53428.1_exon1	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 1 on QEAN01000017.1:6377-6398 (+).
+TPX53428.1	TPX53428.1_exon2	genomic	6477	6722	246	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 2 on QEAN01000017.1:6452-6747 (+).
+TPX53428.1	TPX53428.1_exon3	genomic	6836	6984	149	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000017.1:6811-7009 (+).
+TPX53428.1	TPX53428.1_exon4	genomic	7099	7420	322	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAN01000017.1:7074-7445 (+).
+TPX53428.1	TPX53428.1_exon5	genomic	7531	7875	345	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAN01000017.1:7506-7900 (+).
+TPX53428.1	TPX53428.1_exon6	genomic	7990	8071	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAN01000017.1:7975-8086 (+).
+TPX53428.1	TPX53428.1_exon7	genomic	8178	8693	516	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAN01000017.1:8153-8718 (+).
+TPX53428.1	TPX53428.1_exon8	genomic	8801	8920	120	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAN01000017.1:8786-8935 (+).
+TPX53428.1	TPX53428.1_exon9	genomic	9042	9231	190	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAN01000017.1:9017-9256 (+).
+TPX53428.1	TPX53428.1_exon10	genomic	9385	9514	130	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAN01000017.1:9360-9539 (+).
+TPX48765.1	TPX48765.1_exon1	genomic	40627	41178	552	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAM01000046.1:40602-41203 (-).
+TPX48765.1	TPX48765.1_exon2	genomic	41283	41379	97	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAM01000046.1:41268-41394 (-).
+TPX48765.1	TPX48765.1_exon3	genomic	41485	41525	41	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 3 on QEAM01000046.1:41470-41540 (-).
+TPX48765.1	TPX48765.1_exon4	genomic	41632	41783	152	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAM01000046.1:41607-41808 (-).
+TPX48765.1	TPX48765.1_exon5	genomic	41888	41995	108	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAM01000046.1:41873-42010 (-).
+TPX48765.1	TPX48765.1_exon6	genomic	42095	42111	17	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAM01000046.1:42080-42126 (-).
+TPX48765.1	TPX48765.1_exon7	genomic	42218	42266	49	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAM01000046.1:42203-42281 (-).
+TPX48765.1	TPX48765.1_exon8	genomic	42354	42444	91	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 8 on QEAM01000046.1:42339-42459 (-).
+TPX48765.1	TPX48765.1_exon9	genomic	42546	42615	70	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 9 on QEAM01000046.1:42531-42630 (-).
+TPX48765.1	TPX48765.1_exon10	genomic	42718	42746	29	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 10 on QEAM01000046.1:42703-42761 (-).
+TPX48765.1	TPX48765.1_exon11	genomic	42875	43293	419	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAM01000046.1:42850-43318 (-).
+TPX48765.1	TPX48765.1_exon12	genomic	43398	43493	96	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 12 on QEAM01000046.1:43383-43508 (-).
+TPX48765.1	TPX48765.1_exon13	genomic	43600	43609	10	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 13 on QEAM01000046.1:43585-43624 (-).
+TPX48765.1	TPX48765.1_exon14	genomic	43722	43944	223	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 14 on QEAM01000046.1:43697-43969 (-).
+TPX48765.1	TPX48765.1_exon15	genomic	44060	44282	223	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 15 on QEAM01000046.1:44035-44307 (-).
+TPX48765.1	TPX48765.1_exon16	genomic	44401	44593	193	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 16 on QEAM01000046.1:44376-44618 (-).
+TPX48765.1	TPX48765.1_exon17	genomic	44708	45272	565	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 17 on QEAM01000046.1:44683-45297 (-).
+TPX48765.1	TPX48765.1_exon18	genomic	45421	46213	793	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 18 on QEAM01000046.1:45396-46238 (-).
+TPX48765.1	TPX48765.1_exon19	genomic	46332	46915	584	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 19 on QEAM01000046.1:46307-46940 (-).
+TPX48765.1	TPX48765.1_exon20	genomic	47026	47153	128	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 20 on QEAM01000046.1:47011-47168 (-).
+TPX48765.1	TPX48765.1_exon21	genomic	47288	47408	121	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 21 on QEAM01000046.1:47263-47433 (-).
+TPX54351.1	TPX54351.1_exon1	genomic	93875	94426	552	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAN01000006.1:93850-94451 (-).
+TPX54351.1	TPX54351.1_exon2	genomic	94531	94627	97	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAN01000006.1:94516-94642 (-).
+TPX54351.1	TPX54351.1_exon3	genomic	94733	94773	41	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 3 on QEAN01000006.1:94718-94788 (-).
+TPX54351.1	TPX54351.1_exon4	genomic	94880	95031	152	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAN01000006.1:94855-95056 (-).
+TPX54351.1	TPX54351.1_exon5	genomic	95136	95243	108	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAN01000006.1:95121-95258 (-).
+TPX54351.1	TPX54351.1_exon6	genomic	95343	95359	17	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAN01000006.1:95328-95374 (-).
+TPX54351.1	TPX54351.1_exon7	genomic	95466	95514	49	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAN01000006.1:95451-95529 (-).
+TPX54351.1	TPX54351.1_exon8	genomic	95602	95692	91	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 8 on QEAN01000006.1:95587-95707 (-).
+TPX54351.1	TPX54351.1_exon9	genomic	95794	95863	70	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 9 on QEAN01000006.1:95779-95878 (-).
+TPX54351.1	TPX54351.1_exon10	genomic	95966	95994	29	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 10 on QEAN01000006.1:95951-96009 (-).
+TPX54351.1	TPX54351.1_exon11	genomic	96123	96541	419	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAN01000006.1:96098-96566 (-).
+TPX54351.1	TPX54351.1_exon12	genomic	96646	96741	96	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 12 on QEAN01000006.1:96631-96756 (-).
+TPX54351.1	TPX54351.1_exon13	genomic	96848	96857	10	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 13 on QEAN01000006.1:96833-96872 (-).
+TPX54351.1	TPX54351.1_exon14	genomic	96970	97192	223	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 14 on QEAN01000006.1:96945-97217 (-).
+TPX54351.1	TPX54351.1_exon15	genomic	97308	97530	223	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 15 on QEAN01000006.1:97283-97555 (-).
+TPX54351.1	TPX54351.1_exon16	genomic	97649	97841	193	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 16 on QEAN01000006.1:97624-97866 (-).
+TPX54351.1	TPX54351.1_exon17	genomic	97956	98520	565	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 17 on QEAN01000006.1:97931-98545 (-).
+TPX54351.1	TPX54351.1_exon18	genomic	98669	99461	793	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 18 on QEAN01000006.1:98644-99486 (-).
+TPX54351.1	TPX54351.1_exon19	genomic	99580	100163	584	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 19 on QEAN01000006.1:99555-100188 (-).
+TPX54351.1	TPX54351.1_exon20	genomic	100274	100401	128	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 20 on QEAN01000006.1:100259-100416 (-).
+TPX54351.1	TPX54351.1_exon21	genomic	100536	100656	121	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 21 on QEAN01000006.1:100511-100681 (-).
+TPX46496.1	TPX46496.1_exon1	genomic	10019	10175	157	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAN01000134.1:9994-10200 (-).
+TPX46496.1	TPX46496.1_exon2	genomic	10273	10309	37	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAN01000134.1:10258-10324 (-).
+TPX46496.1	TPX46496.1_exon3	genomic	10405	10712	308	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAN01000134.1:10380-10737 (-).
+TPX46496.1	TPX46496.1_exon4	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 4 on QEAN01000134.1:10808-10832 (-).
+TPX46496.1	TPX46496.1_exon5	genomic	10908	10961	54	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 5 on QEAN01000134.1:10893-10976 (-).
+TPX46496.1	TPX46496.1_exon6	genomic	11052	11142	91	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 6 on QEAN01000134.1:11037-11157 (-).
+TPX46496.1	TPX46496.1_exon7	genomic	11245	11351	107	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 7 on QEAN01000134.1:11230-11366 (-).
+TPX46496.1	TPX46496.1_exon8	genomic	11445	11572	128	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 8 on QEAN01000134.1:11430-11587 (-).
+TPX46496.1	TPX46496.1_exon9	genomic	11676	11737	62	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 9 on QEAN01000134.1:11661-11752 (-).
+TPX46496.1	TPX46496.1_exon10	genomic	11853	12207	355	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 10 on QEAN01000134.1:11828-12232 (-).
+TPX46496.1	TPX46496.1_exon11	genomic	12349	12401	53	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 11 on QEAN01000134.1:12334-12416 (-).
+TPX46496.1	TPX46496.1_exon12	genomic	12497	12825	329	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 12 on QEAN01000134.1:12472-12850 (-).
+TPX46496.1	TPX46496.1_exon13	genomic	12935	13016	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 13 on QEAN01000134.1:12920-13031 (-).
+TPX46496.1	TPX46496.1_exon14	genomic	13116	13333	218	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 14 on QEAN01000134.1:13091-13358 (-).
+TPX46496.1	TPX46496.1_exon15	genomic	13466	13768	303	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 15 on QEAN01000134.1:13441-13793 (-).
+TPX46496.1	TPX46496.1_exon16	genomic	13885	14699	815	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 16 on QEAN01000134.1:13860-14724 (-).
+TPX46496.1	TPX46496.1_exon17	genomic	14823	15469	647	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 17 on QEAN01000134.1:14798-15494 (-).
+TPX46496.1	TPX46496.1_exon18	genomic	15590	15746	157	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 18 on QEAN01000134.1:15565-15771 (-).
+TPX46496.1	TPX46496.1_exon19	genomic	15861	15869	9	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 19 on QEAN01000134.1:15846-15884 (-).
+TPX46496.1	TPX46496.1_exon20	genomic	15993	16349	357	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 20 on QEAN01000134.1:15968-16374 (-).
+TPX46809.1	TPX46809.1_exon1	genomic	40869	41225	357	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 1 on QEAM01000093.1:40844-41250 (+).
+TPX46809.1	TPX46809.1_exon2	genomic	41349	41357	9	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 2 on QEAM01000093.1:41334-41372 (+).
+TPX46809.1	TPX46809.1_exon3	genomic	41472	41628	157	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 3 on QEAM01000093.1:41447-41653 (+).
+TPX46809.1	TPX46809.1_exon4	genomic	41749	42395	647	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 4 on QEAM01000093.1:41724-42420 (+).
+TPX46809.1	TPX46809.1_exon5	genomic	42519	43333	815	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 5 on QEAM01000093.1:42494-43358 (+).
+TPX46809.1	TPX46809.1_exon6	genomic	43450	43752	303	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 6 on QEAM01000093.1:43425-43777 (+).
+TPX46809.1	TPX46809.1_exon7	genomic	43885	44102	218	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 7 on QEAM01000093.1:43860-44127 (+).
+TPX46809.1	TPX46809.1_exon8	genomic	44202	44283	82	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 8 on QEAM01000093.1:44187-44298 (+).
+TPX46809.1	TPX46809.1_exon9	genomic	44393	44721	329	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 9 on QEAM01000093.1:44368-44746 (+).
+TPX46809.1	TPX46809.1_exon10	genomic	44817	44869	53	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 10 on QEAM01000093.1:44802-44884 (+).
+TPX46809.1	TPX46809.1_exon11	genomic	45011	45365	355	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 11 on QEAM01000093.1:44986-45390 (+).
+TPX46809.1	TPX46809.1_exon12	genomic	45481	45542	62	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 12 on QEAM01000093.1:45466-45557 (+).
+TPX46809.1	TPX46809.1_exon13	genomic	45646	45773	128	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 13 on QEAM01000093.1:45631-45788 (+).
+TPX46809.1	TPX46809.1_exon14	genomic	45867	45973	107	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 14 on QEAM01000093.1:45852-45988 (+).
+TPX46809.1	TPX46809.1_exon15	genomic	46076	46166	91	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 15 on QEAM01000093.1:46061-46181 (+).
+TPX46809.1	TPX46809.1_exon16	genomic	46257	46310	54	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 16 on QEAM01000093.1:46242-46325 (+).
+TPX46809.1	TPX46809.1_exon17	genomic			0	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 17 on QEAM01000093.1:46386-46410 (+).
+TPX46809.1	TPX46809.1_exon18	genomic	46506	46813	308	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 18 on QEAM01000093.1:46481-46838 (+).
+TPX46809.1	TPX46809.1_exon19	genomic	46909	46945	37	0	Trimmed exon is too short for conservative splice-avoiding primer design.	Exon 19 on QEAM01000093.1:46894-46960 (+).
+TPX46809.1	TPX46809.1_exon20	genomic	47043	47199	157	1	CDS exon trimmed 25 nt from both splice-adjacent edges; remaining region supports conservative same-exon PCR.	Exon 20 on QEAM01000093.1:47018-47224 (+).

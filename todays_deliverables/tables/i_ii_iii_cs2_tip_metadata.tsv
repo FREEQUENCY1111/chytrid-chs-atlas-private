@@ -1,0 +1,494 @@
+sequence_id	species	chs_class	domain_architecture	target_interest_score	class_call_confidence	motor_linked_candidate	mmd_positive	cytb5_positive	dek_positive	cs2_start	cs2_end	cs2_length
+EGF76797.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	656	441
+EGF76829.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	238	671	434
+EGF80647.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	550	329
+KAG4086311.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	419	855	437
+KAG4094722.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	344	662	319
+KAG4104029.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	440	761	322
+KAG4105961.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	116	607	492
+KAG4106182.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	272	591	320
+KAG4106916.1	Neocallimastix lanati (nom. inval.)	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	225	544	320
+KAH6559840.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	348	795	448
+KAH6562696.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	486	922	437
+KAH6568587.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	477	976	500
+KAH6574470.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	347	794	448
+KAH6575202.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	356	855	500
+KAH6581131.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	444	869	426
+KAH6585105.1	Batrachochytrium salamandrivorans	I/II/III	CS1N + CS1 + CS2	34	supported	0	0	0	0	433	932	500
+KAH6585608.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	477	975	499
+KAH6588915.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	191	638	448
+KAH6589773.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	825	448
+KAH6589793.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	181	628	448
+KAH6594845.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	825	448
+KAH6595034.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	181	629	449
+KAH6599494.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	482	918	437
+KAH6601363.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	669	448
+KAH9247196.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	825	448
+KAH9247443.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	482	918	437
+KAH9251200.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	669	448
+KAH9252860.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	477	976	500
+KAH9264370.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	1483	1929	447
+KAH9267095.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	702	325
+KAH9267755.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	486	922	437
+KAH9271322.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	477	975	499
+KAH9276797.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	825	448
+KAH9276996.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	482	918	437
+KAI8586797.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	505	955	451
+KAI8586859.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	221	656	436
+KAI8589403.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	364	684	321
+KAI8590851.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	231	544	314
+KAI8592703.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	219	545	327
+KAI8592871.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	333	665	333
+KAI8607663.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	347	680	334
+KAI8620197.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	262	590	329
+KAI8620198.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	203	522	320
+KAI8620208.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	490	939	450
+KAI8621113.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	357	682	326
+KAI8621114.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	280	532	253
+KAI8621910.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	196	511	316
+KAI8621911.1	Chytriomyces sp. MP71	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	344	803	460
+KAI8799273.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	234	670	437
+KAI8801338.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	181	619	439
+KAI8801342.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	220	539	320
+KAI8803323.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	210	642	433
+KAI8805381.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	273	594	322
+KAI8806197.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	331	770	440
+KAI8808100.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	407	854	448
+KAI8810960.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	404	853	450
+KAI8811470.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	224	656	433
+KAI8811936.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	225	652	428
+KAI8814166.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	292	573	282
+KAI8815322.1	Cladochytrium replicatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	251	687	437
+KAI8816432.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	357	687	331
+KAI8818729.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	430	864	435
+KAI8819656.1	Fimicolochytrium jonesii	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	80	656	577
+KAI8820835.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	444	881	438
+KAI8822489.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	659	444
+KAI8822864.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	458	891	434
+KAI8825096.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	317	812	496
+KAI8827377.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	269	605	337
+KAI8828653.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	283	642	360
+KAI8829101.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	278	680	403
+KAI8834321.1	Chytridium lagenaria	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	288	678	391
+KAI8842689.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	334	661	328
+KAI8842690.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	320	778	459
+KAI8843535.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	278	677	400
+KAI8843980.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	254	579	326
+KAI8843981.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	231	552	322
+KAI8843989.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	655	980	326
+KAI8845156.1	Chytriomyces cf. hyalinus JEL632	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	249	560	312
+KAI8846874.1	Chytridium lagenaria	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	160	636	477
+KAI8847541.1	Chytridium lagenaria	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	293	603	311
+KAI8847542.1	Chytridium lagenaria	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	351	678	328
+KAI8894022.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	232	682	451
+KAI8894023.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	237	547	311
+KAI8898413.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	537	322
+KAI8899173.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	243	682	440
+KAI8901033.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	213	651	439
+KAI8902281.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	320	637	318
+KAI8902971.1	Globomyces pollinis-pini	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	211	670	460
+KAI8904640.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	498	945	448
+KAI8905003.1	Gorgonomyces haynaldii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	243	710	468
+KAI8907300.1	Gorgonomyces haynaldii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	317	785	469
+KAI8909522.1	Gorgonomyces haynaldii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	203	666	464
+KAI8909524.1	Gorgonomyces haynaldii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	683	468
+KAI8911759.1	Gorgonomyces haynaldii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	319	752	434
+KAI8914752.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	218	531	314
+KAI8916672.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	415	846	432
+KAI8918364.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	294	618	325
+KAI8918814.1	Entophlyctis helioformis	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	94	561	468
+KAI8921867.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	288	727	440
+KAI8922159.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	232	544	313
+KAI8923456.1	Entophlyctis helioformis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	214	657	444
+KAI8929496.1	Entophlyctis helioformis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	391	834	444
+KAI8930059.1	Entophlyctis helioformis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	419	910	492
+KAI8997956.1	Gaertneriomyces semiglobifer	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	357	792	436
+KAI8999367.1	Gaertneriomyces semiglobifer	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	258	574	317
+KAI9009731.1	Gaertneriomyces semiglobifer	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	218	657	440
+KAI9009778.1	Gaertneriomyces semiglobifer	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	306	612	307
+KAI9021334.1	Hyaloraphidium curvatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	121	573	453
+KAI9030244.1	Hyaloraphidium curvatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	132	576	445
+KAI9031195.1	Hyaloraphidium curvatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	283	738	456
+KAI9091744.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	580	999	420
+KAI9093812.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	334	769	436
+KAI9097307.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	240	576	337
+KAI9101724.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	210	630	421
+KAI9103333.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	236	558	323
+KAI9105900.1	Phlyctochytrium arcticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	510	943	434
+KAI9192963.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	207	642	436
+KAI9193556.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	257	692	436
+KAI9204452.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	30	supported	0	0	0	0	258	702	445
+KAI9204457.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	235	573	339
+KAI9204458.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	356	819	464
+KAI9206504.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	303	618	316
+KAI9208366.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	219	581	363
+KAI9209850.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	255	572	318
+KAI9327092.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	707	1148	442
+KAI9330177.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	144	470	327
+KAI9330178.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	324	656	333
+KAI9330184.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	205	538	334
+KAI9330185.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	202	659	458
+KAI9331872.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	280	749	470
+KAI9331873.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	362	687	326
+KAI9334396.1	Obelidium mucronatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	210	531	322
+KAI9336630.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	344	667	324
+KAI9339200.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	293	624	332
+KAI9346756.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	212	529	318
+KAI9348299.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	197	522	326
+KAI9355312.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	207	678	472
+KAI9356488.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	198	649	452
+KAI9361230.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	280	797	518
+KAI9364387.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	220	539	320
+KAI9366030.1	Zopfochytrium polystomum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	196	535	340
+KAJ1344265.1	Batrachochytrium salamandrivorans	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	350	657	308
+KAJ1535719.1	Nowakowskiella sp. JEL0078	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	311	761	451
+KAJ1552827.1	Cladochytrium tenue	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	343	651	309
+KAJ1554890.1	Cladochytrium tenue	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	446	762	317
+KAJ1560075.1	Cladochytrium tenue	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	365	818	454
+KAJ1565710.1	Nowakowskiella sp. JEL0078	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	271	600	330
+KAJ1565946.1	Nowakowskiella sp. JEL0078	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	540	893	354
+KAJ1570044.1	Nowakowskiella sp. JEL0078	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	385	828	444
+KAJ2992111.1	Globomyces sp. JEL0801	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	665	450
+KAJ2992112.1	Globomyces sp. JEL0801	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	240	461	222
+KAJ2994869.1	Globomyces sp. JEL0801	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	625	1063	439
+KAJ2996769.1	Globomyces sp. JEL0801	I/II/III	CS1N + CS1 + CS2	47	supported	0	0	0	0	764	1158	395
+KAJ2997538.1	Globomyces sp. JEL0801	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	231	560	330
+KAJ2998709.1	Globomyces sp. JEL0801	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	236	685	450
+KAJ3006441.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	242	568	327
+KAJ3006591.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	352	783	432
+KAJ3009178.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	233	555	323
+KAJ3011050.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	401	722	322
+KAJ3011424.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	263	587	325
+KAJ3013809.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	382	814	433
+KAJ3014150.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	223	541	319
+KAJ3014911.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	350	676	327
+KAJ3018777.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	279	607	329
+KAJ3018993.1	Thoreauomyces humboldtii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	353	791	439
+KAJ3021627.1	Thoreauomyces humboldtii	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	80	540	461
+KAJ3026896.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	323	656	334
+KAJ3027338.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	553	871	319
+KAJ3028889.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	910	1364	455
+KAJ3029489.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	385	865	481
+KAJ3029787.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	206	519	314
+KAJ3030197.1	Siphonaria sp. JEL0065	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	665	1104	440
+KAJ3033368.1	Rhizophlyctis rosea	I/II/III	CS1N + CS1 + CS2	47	supported	0	0	0	0	191	526	336
+KAJ3034429.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	318	753	436
+KAJ3037428.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	320	645	326
+KAJ3042124.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	427	859	433
+KAJ3042656.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	332	651	320
+KAJ3043599.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	265	714	450
+KAJ3051351.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	352	790	439
+KAJ3054816.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	338	695	358
+KAJ3056048.1	Rhizophlyctis rosea	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	224	541	318
+KAJ3064834.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	397	745	349
+KAJ3065039.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	230	551	322
+KAJ3065064.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	246	572	327
+KAJ3067482.1	Quaeritorhiza haematococci	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	260	688	429
+KAJ3068560.1	Quaeritorhiza haematococci	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	475	254
+KAJ3068581.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	30	supported	0	0	0	0	573	733	161
+KAJ3070575.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	296	632	337
+KAJ3071142.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	362	696	335
+KAJ3071725.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	342	779	438
+KAJ3071793.1	Quaeritorhiza haematococci	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	218	611	394
+KAJ3071846.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	304	760	457
+KAJ3071847.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	373	831	459
+KAJ3072201.1	Podochytrium sp. JEL0797	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	299	753	455
+KAJ3078463.1	Quaeritorhiza haematococci	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	371	791	421
+KAJ3080204.1	Rhizoclosmatium hyalinum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	182	508	327
+KAJ3080250.1	Rhizoclosmatium hyalinum	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	228	552	325
+KAJ3081062.1	Rhizoclosmatium hyalinum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	624	1054	431
+KAJ3087101.1	Physocladia obscura	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	295	782	488
+KAJ3089949.1	Physocladia obscura	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	204	525	322
+KAJ3092055.1	Physocladia obscura	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	516	828	313
+KAJ3097499.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	467	932	466
+KAJ3099254.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	322	655	334
+KAJ3100299.1	Phlyctochytrium bullatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	328	665	338
+KAJ3100658.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	277	599	323
+KAJ3101255.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	226	690	465
+KAJ3108971.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	355	660	306
+KAJ3108972.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	340	661	322
+KAJ3109173.1	Phlyctochytrium planicorne	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	350	672	323
+KAJ3112603.1	Phlyctochytrium bullatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	331	825	495
+KAJ3113391.1	Phlyctochytrium bullatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	350	677	328
+KAJ3113392.1	Phlyctochytrium bullatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	677	882	206
+KAJ3113394.1	Phlyctochytrium bullatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	235	561	327
+KAJ3113796.1	Physocladia obscura	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	330	655	326
+KAJ3116646.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	134	567	434
+KAJ3119405.1	Physocladia obscura	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	323	784	462
+KAJ3123176.1	Physocladia obscura	I/II/III	CS2 + CS1 + CS1N	30	supported	0	0	0	0	409	702	294
+KAJ3124589.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	238	674	437
+KAJ3126303.1	Nowakowskiella sp. JEL0407	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	258	844	587
+KAJ3126997.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	27	supported	0	0	0	0	234	675	442
+KAJ3128061.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	354	808	455
+KAJ3128424.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	341	797	457
+KAJ3130294.1	Nowakowskiella sp. JEL0407	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	296	617	322
+KAJ3132430.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	413	844	432
+KAJ3132584.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	505	955	451
+KAJ3133279.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	308	753	446
+KAJ3134790.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	231	544	314
+KAJ3139081.1	Physocladia obscura	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	285	545	261
+KAJ3139142.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	417	743	327
+KAJ3139600.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	333	665	333
+KAJ3140639.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	364	684	321
+KAJ3145291.1	Geranomyces michiganensis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	416	848	433
+KAJ3145546.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	502	952	451
+KAJ3147373.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	411	841	431
+KAJ3148053.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	370	862	493
+KAJ3153886.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	364	688	325
+KAJ3154286.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	219	533	315
+KAJ3155103.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	332	664	333
+KAJ3155504.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	231	665	435
+KAJ3158680.1	Geranomyces michiganensis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	489	930	442
+KAJ3159286.1	Geranomyces michiganensis	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	84	543	460
+KAJ3160371.1	Geranomyces michiganensis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	335	665	331
+KAJ3160813.1	Geranomyces michiganensis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	384	701	318
+KAJ3162774.1	Geranomyces michiganensis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	217	528	312
+KAJ3164880.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	345	666	322
+KAJ3165170.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	320	772	453
+KAJ3168043.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	381	812	432
+KAJ3168620.1	Geranomyces variabilis	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	85	663	579
+KAJ3169019.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	331	664	334
+KAJ3169943.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	502	952	451
+KAJ3170386.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	238	669	432
+KAJ3172107.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	364	684	321
+KAJ3173246.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	416	742	327
+KAJ3173370.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	370	690	321
+KAJ3174212.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	332	664	333
+KAJ3176286.1	Geranomyces variabilis	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	86	656	571
+KAJ3177732.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	424	861	438
+KAJ3179067.1	Gaertneriomyces sp. JEL0708	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	304	620	317
+KAJ3182342.1	Geranomyces variabilis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	501	947	447
+KAJ3187222.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	297	637	341
+KAJ3187344.1	Gaertneriomyces sp. JEL0708	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	358	793	436
+KAJ3188412.1	Gaertneriomyces sp. JEL0708	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	430	870	441
+KAJ3188450.1	Gaertneriomyces sp. JEL0708	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	369	674	306
+KAJ3196839.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	337	790	454
+KAJ3196842.1	Irineochytrium annulatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	293	746	454
+KAJ3201070.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	356	647	292
+KAJ3201071.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	806	1078	273
+KAJ3202869.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	376	812	437
+KAJ3206463.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	376	754	379
+KAJ3207923.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	324	648	325
+KAJ3208139.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	1298	1625	328
+KAJ3208468.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	256	569	314
+KAJ3213190.1	Clydaea vesicula	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	349	789	441
+KAJ3213221.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	851	1254	404
+KAJ3218647.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	344	833	490
+KAJ3219414.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	343	804	462
+KAJ3219415.1	Dinochytrium kinnereticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	203	535	333
+KAJ3220523.1	Clydaea vesicula	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	339	718	380
+KAJ3225508.1	Clydaea vesicula	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	861	1198	338
+KAJ3228628.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	656	1097	442
+KAJ3230763.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	282	642	361
+KAJ3231575.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	380	781	402
+KAJ3232589.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	329	661	333
+KAJ3234570.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	255	589	335
+KAJ3234571.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	337	660	324
+KAJ3239052.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	350	675	326
+KAJ3239501.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	281	609	329
+KAJ3241689.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	202	535	334
+KAJ3241690.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	325	783	459
+KAJ3241948.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	359	684	326
+KAJ3244018.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	660	1099	440
+KAJ3245188.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	282	637	356
+KAJ3249099.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	325	656	332
+KAJ3249100.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	322	780	459
+KAJ3249930.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	557	882	326
+KAJ3252366.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	429	830	402
+KAJ3257285.1	Boothiomyces macroporosus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	317	766	450
+KAJ3258048.1	Boothiomyces macroporosus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	327	771	445
+KAJ3258871.1	Boothiomyces macroporosus	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	98	704	607
+KAJ3263156.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	330	659	330
+KAJ3265172.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	386	737	352
+KAJ3266769.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	337	660	324
+KAJ3266770.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	255	585	331
+KAJ3267246.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	325	656	332
+KAJ3267247.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	265	723	459
+KAJ3271890.1	Terramyces sp. JEL0728	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	228	560	333
+KAJ3274342.1	Terramyces sp. JEL0728	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	278	733	456
+KAJ3275492.1	Terramyces sp. JEL0728	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	322	642	321
+KAJ3276121.1	Terramyces sp. JEL0728	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	267	587	321
+KAJ3282861.1	Borealophlyctis nickersoniae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	348	673	326
+KAJ3284170.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	378	721	344
+KAJ3284271.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	205	531	327
+KAJ3284274.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1N + CS1 + CS2	47	supported	0	0	0	0	370	620	251
+KAJ3287240.1	Borealophlyctis nickersoniae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	326	753	428
+KAJ3287959.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	205	652	448
+KAJ3287960.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	349	679	331
+KAJ3287961.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	280	728	449
+KAJ3287962.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	524	865	342
+KAJ3287963.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	348	687	340
+KAJ3287964.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	280	729	450
+KAJ3287965.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	525	963	439
+KAJ3288999.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	604	1029	426
+KAJ3293280.1	Borealophlyctis nickersoniae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	228	549	322
+KAJ3293691.1	Borealophlyctis nickersoniae	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	91	567	477
+KAJ3295171.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	228	552	325
+KAJ3295172.1	Rhizoclosmatium sp. JEL0117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	388	727	340
+KAJ3303799.1	Kappamyces sp. JEL0829	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	220	690	471
+KAJ3304147.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	164	497	334
+KAJ3306134.1	Kappamyces sp. JEL0829	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	301	617	317
+KAJ3307225.1	Kappamyces sp. JEL0829	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	69	558	490
+KAJ3307394.1	Kappamyces sp. JEL0829	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	238	564	327
+KAJ3310912.1	Boothiomyces sp. JEL0838	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	324	455	132
+KAJ3310915.1	Boothiomyces sp. JEL0838	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	258	571	314
+KAJ3311980.1	Boothiomyces sp. JEL0838	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	267	559	293
+KAJ3312946.1	Boothiomyces sp. JEL0838	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	103	706	604
+KAJ3314852.1	Boothiomyces sp. JEL0838	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	322	771	450
+KAJ3315378.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	262	651	390
+KAJ3320875.1	Boothiomyces sp. JEL0866	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	322	771	450
+KAJ3322665.1	Boothiomyces sp. JEL0866	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	328	649	322
+KAJ3322669.1	Boothiomyces sp. JEL0866	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	341	660	320
+KAJ3323495.1	Boothiomyces sp. JEL0866	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	274	730	457
+KAJ3325035.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	160	646	487
+KAJ3327799.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	359	629	271
+KAJ3329318.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	519	929	411
+KAJ3330610.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	334	659	326
+KAJ3332865.1	Blyttiomyces sp. JEL0837	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	459	885	427
+KAJ3338558.1	Gonapodya sp. JEL0774	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	258	516	259
+KAJ3346606.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	376	726	351
+KAJ3346653.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	327	651	325
+KAJ3351169.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	329	657	329
+KAJ3351170.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	350	623	274
+KAJ3351764.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	373	711	339
+KAJ3351831.1	Entophlyctis luteolus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	217	536	320
+KAJ3367563.1	Kappamyces sp. JEL0680	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	1035	1366	332
+KAJ3381455.1	Lobulomyces angularis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	339	762	424
+KAJ3381885.1	Lobulomyces angularis	I/II/III	CS1N + CS1 + CS2	47	supported	0	0	0	0	310	736	427
+KAJ3384781.1	Lobulomyces angularis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	273	595	323
+KAJ3385127.1	Entophlyctis sp. JEL0112	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	373	853	481
+KAJ3385862.1	Entophlyctis sp. JEL0112	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	327	651	325
+KAJ3389495.1	Lobulomyces angularis	I/II/III	CS1 + CS1N + CS2	27	supported	0	0	0	0	833	881	49
+KAJ3389592.1	Entophlyctis sp. JEL0112	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	341	614	274
+KAJ3389593.1	Entophlyctis sp. JEL0112	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	326	654	329
+KAJ3389690.1	Entophlyctis sp. JEL0112	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	373	710	338
+KAJ3393151.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	662	1099	438
+KAJ3396814.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	359	684	326
+KAJ3397553.1	Lobulomyces angularis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	377	822	446
+KAJ3401775.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	255	580	326
+KAJ3401776.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	258	579	322
+KAJ3408230.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	285	612	328
+KAJ3408231.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	267	725	459
+KAJ3409910.1	Chytriomyces hyalinus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	386	737	352
+KAJ3412989.1	Chytridiales sp. JEL 0842	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	419	976	558
+KAJ3413167.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	245	684	440
+KAJ3414646.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	365	683	319
+KAJ3414663.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	268	565	298
+KAJ3415247.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	274	734	461
+KAJ3415249.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	550	996	447
+KAJ3417009.1	Chytridiales sp. JEL 0842	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	796	481
+KAJ8328761.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	550	329
+KAJ8329389.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	467	910	444
+KAJ8329390.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	467	910	444
+KAJ8331048.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	343	789	447
+KAL2912427.1	Polyrhizophydium stewartii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	1400	1851	452
+KAL2913526.1	Polyrhizophydium stewartii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	513	839	327
+KAL2914904.1	Polyrhizophydium stewartii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	672	451
+KAL2915926.1	Polyrhizophydium stewartii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	215	656	442
+KAL2918753.1	Polyrhizophydium stewartii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	632	944	313
+KAL5039483.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	336	782	447
+KAL5039765.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	466	910	445
+KAL5040364.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	550	329
+KNC96957.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	623	308
+KNC97222.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	807	492
+KNC99190.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	374	785	412
+KNC99359.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	428	878	451
+KNC99360.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	428	878	451
+KND00536.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	311	747	437
+KND00799.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	82	558	477
+KXS12982.1	Gonapodya prolifera JEL478	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	333	798	466
+KXS14698.1	Gonapodya prolifera JEL478	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	336	802	467
+KXS16007.1	Gonapodya prolifera JEL478	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	241	709	469
+KXS18396.1	Gonapodya prolifera JEL478	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	305	732	428
+OAJ41623.1	Batrachochytrium dendrobatidis JEL423	I/II/III	CS1N + CS1 + CS2	47	supported	0	0	0	0	178	506	329
+OAJ45064.1	Batrachochytrium dendrobatidis JEL423	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	336	782	447
+OAJ45205.1	Batrachochytrium dendrobatidis JEL423	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	466	910	445
+ORX46000.1	Piromyces finnis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	308	623	316
+ORX48099.1	Piromyces finnis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	411	727	317
+ORX48617.1	Piromyces finnis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	414	720	307
+ORX82831.1	Anaeromyces robustus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	789	1108	320
+ORX83042.1	Anaeromyces robustus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	640	419
+ORX87311.1	Anaeromyces robustus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	256	570	315
+ORY24829.1	Neocallimastix californiae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	202	636	435
+ORY43398.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	321	638	318
+ORY46292.1	Neocallimastix californiae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	305	624	320
+ORY46998.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	422	749	328
+ORY48844.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	466	724	259
+ORY48846.1	Rhizoclosmatium globosum	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	288	641	354
+ORY48847.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	205	520	316
+ORY48848.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	372	696	325
+ORY48850.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	317	646	330
+ORY48853.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	343	667	325
+ORY48890.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	499	916	418
+ORY52914.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	276	620	345
+ORY52915.1	Rhizoclosmatium globosum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	353	677	325
+ORY73503.1	Neocallimastix californiae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	440	761	322
+ORY74425.1	Neocallimastix californiae	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	80	568	489
+ORY76817.1	Neocallimastix californiae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	226	646	421
+OUM67366.1	Piromyces sp. E2	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	211	525	315
+OUM68694.1	Piromyces sp. E2	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	371	775	405
+RKP01104.1	Caulochytrium protostelioides	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	215	644	430
+RKP02920.1	Caulochytrium protostelioides	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	212	626	415
+TPX34360.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	504	942	439
+TPX35933.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	267	411	145
+TPX37505.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	30	supported	0	0	0	0	939	1183	245
+TPX37513.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	431	739	309
+TPX37514.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	409	740	332
+TPX47488.1	Synchytrium endobioticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	463	793	331
+TPX47489.1	Synchytrium endobioticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	426	860	435
+TPX47919.1	Synchytrium endobioticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	494	813	320
+TPX49293.1	Synchytrium endobioticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	463	793	331
+TPX49294.1	Synchytrium endobioticum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	426	860	435
+TPX56503.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	482	929	448
+TPX56765.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	415	846	432
+TPX58528.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	476	783	308
+TPX59306.1	Spizellomyces sp. 'palustris'	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	648	333
+TPX60588.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	232	671	440
+TPX61327.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	363	687	325
+TPX61871.1	Powellomyces hirtus	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	361	674	314
+TPX64675.1	Spizellomyces sp. 'palustris'	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	427	854	428
+TPX66804.1	Spizellomyces sp. 'palustris'	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	408	715	308
+TPX66961.1	Spizellomyces sp. 'palustris'	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	384	769	386
+TPX71240.1	Spizellomyces sp. 'palustris'	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	141	685	545
+TPX72193.1	Spizellomyces sp. 'palustris'	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	232	671	440
+TPX73792.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	359	684	326
+TPX74140.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	330	669	340
+TPX75048.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	326	654	329
+TPX75049.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	328	655	328
+TPX75809.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	252	576	325
+TPX75810.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	337	660	324
+TPX75821.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	662	1099	438
+TPX77563.1	Chytriomyces confervae	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	418	897	480
+XJO75938.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	550	329
+XJO78496.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	343	789	447
+XJO78799.1	Batrachochytrium dendrobatidis	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	466	910	445
+XP_006678378.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	222	550	329
+XP_006682353.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	238	671	434
+XP_006682576.1	Batrachochytrium dendrobatidis JAM81	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	656	441
+XP_016604997.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	623	308
+XP_016605262.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	316	807	492
+XP_016607230.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	374	785	412
+XP_016607399.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	428	878	451
+XP_016607400.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	428	878	451
+XP_016608575.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	311	747	437
+XP_016608838.1	Spizellomyces punctatus DAOM BR117	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	82	558	477
+XP_031025124.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	504	942	439
+XP_031026318.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	34	supported	0	0	0	0	267	411	145
+XP_031027416.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	30	supported	0	0	0	0	939	1183	245
+XP_031027424.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	431	739	309
+XP_031027425.1	Synchytrium microbalum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	409	740	332
+XP_052921401.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	357	687	331
+XP_052923677.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	430	864	435
+XP_052924514.1	Fimicolochytrium jonesii	I/II/III	CS2 + CS1 + CS1N	47	supported	0	0	0	0	80	656	577
+XP_052925524.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	444	881	438
+XP_052926797.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	216	659	444
+XP_052927046.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	458	891	434
+XP_052928799.1	Fimicolochytrium jonesii	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	317	812	496
+XP_052961901.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	207	642	436
+XP_052962494.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	257	692	436
+XP_052966532.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	30	supported	0	0	0	0	258	702	445
+XP_052966537.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	235	573	339
+XP_052966538.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	356	819	464
+XP_052968584.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	303	618	316
+XP_052970446.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	219	581	363
+XP_052971930.1	Polychytrium aggregatum	I/II/III	CS1 + CS1N + CS2	47	supported	0	0	0	0	255	572	318

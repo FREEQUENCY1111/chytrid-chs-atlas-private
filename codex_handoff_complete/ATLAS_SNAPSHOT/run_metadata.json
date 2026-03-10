@@ -1,0 +1,139 @@
+{
+  "asset_manifest": {
+    "CS1": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm",
+      "canonical_filename": "pfam01644.hmm",
+      "domain_name": "CS1",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "pfam01644.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "pfam01644_seed_aligned",
+      "model_source": "LOCAL_CUSTOM",
+      "pfam_id": "PF01644",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm",
+      "resolved_filename": "pfam01644.hmm"
+    },
+    "CS1N": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam08407.hmm",
+      "canonical_filename": "pfam08407.hmm",
+      "domain_name": "CS1N",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "cs1n_chytrid.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "cs1n_aligned",
+      "model_source": "LOCAL_CHYTRID_PROFILE",
+      "pfam_id": "PF08407",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/chs_classifier/reference/cs1n_chytrid.hmm",
+      "resolved_filename": "pfam08407.hmm"
+    },
+    "CS2": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam03142.hmm",
+      "canonical_filename": "pfam03142.hmm",
+      "domain_name": "CS2",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "cs2_chytrid.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "aligned_cs2",
+      "model_source": "LOCAL_CHYTRID_PROFILE",
+      "pfam_id": "PF03142",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/cs2_chytrid.hmm",
+      "resolved_filename": "pfam03142.hmm"
+    },
+    "Cyt-b5": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam00173.hmm",
+      "canonical_filename": "pfam00173.hmm",
+      "domain_name": "Cyt-b5",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "cytb5_chytrid.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "cytb5_aligned",
+      "model_source": "LOCAL_CHYTRID_PROFILE",
+      "pfam_id": "PF00173",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/cytb5_chytrid.hmm",
+      "resolved_filename": "pfam00173.hmm"
+    },
+    "DEK": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam08766.hmm",
+      "canonical_filename": "pfam08766.hmm",
+      "domain_name": "DEK",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "dek_chytrid.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "dek_aligned",
+      "model_source": "LOCAL_CHYTRID_PROFILE",
+      "pfam_id": "PF08766",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/dek_chytrid.hmm",
+      "resolved_filename": "pfam08766.hmm"
+    },
+    "MMD": {
+      "asset_path": "/Users/romanjavorek/chytrid_chs/pfam_hmms/pfam00063.hmm",
+      "canonical_filename": "pfam00063.hmm",
+      "domain_name": "MMD",
+      "ga_threshold": null,
+      "model_accession": null,
+      "model_filename": "mmd_chytrid.hmm",
+      "model_is_official_pfam": false,
+      "model_name": "mmd_aligned",
+      "model_source": "LOCAL_CHYTRID_PROFILE",
+      "pfam_id": "PF00063",
+      "resolved_asset_path": "/Users/romanjavorek/chytrid_chs/chs_classifier/reference/mmd_chytrid.hmm",
+      "resolved_filename": "pfam00063.hmm"
+    }
+  },
+  "build_mode": "local_proteome",
+  "created_at": "2026-03-09T15:01:44.934438+00:00",
+  "git_commit": null,
+  "hmm_mode": "cli_hmmer",
+  "input_source": "/Users/romanjavorek/chytrid_chs/sequence-5.fasta",
+  "pfam_version": null,
+  "pipeline_version": "0.5.0",
+  "run_id": "run_20260309T150144Z_5c0319db",
+  "threshold_mode": "evalue<=1e-05",
+  "tool_versions": {
+    "FastTree": {
+      "path": "/opt/anaconda3/pkgs/fasttree-2.2.0-h5c2640d_1/bin/FastTree",
+      "version": "FastTree Version 2.2.0 Double precision"
+    },
+    "dataformat": {
+      "path": null,
+      "version": null
+    },
+    "datasets": {
+      "path": null,
+      "version": null
+    },
+    "hmmbuild": {
+      "path": "/opt/anaconda3/pkgs/hmmer-3.4-h5eaf441_3/bin/hmmbuild",
+      "version": "# hmmbuild :: profile HMM construction from multiple sequence alignments"
+    },
+    "hmmfetch": {
+      "path": "/Users/romanjavorek/chytrid_chs/hmmer_bin/hmmfetch",
+      "version": "# hmmfetch :: retrieve profile HMM(s) from a file"
+    },
+    "hmmscan": {
+      "path": "/Users/romanjavorek/chytrid_chs/hmmer_bin/hmmscan",
+      "version": "# hmmscan :: search sequence(s) against a profile database"
+    },
+    "hmmsearch": {
+      "path": "/Users/romanjavorek/chytrid_chs/hmmer_bin/hmmsearch",
+      "version": "# hmmsearch :: search profile(s) against a sequence database"
+    },
+    "mafft": {
+      "path": "/opt/anaconda3/pkgs/mafft-7.526-hfdf4475_0/bin/mafft",
+      "version": "v7.526 (2024/Apr/26)"
+    },
+    "pyhmmer": {
+      "path": null,
+      "version": null
+    },
+    "python": {
+      "path": "/opt/anaconda3/bin/python",
+      "version": "3.12.7"
+    }
+  }
+}
