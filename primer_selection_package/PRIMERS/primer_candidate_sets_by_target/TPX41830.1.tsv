@@ -1,0 +1,2 @@
+target_id	target_mode	primer_set_id	forward_primer	reverse_primer	amplicon_start	amplicon_end	amplicon_size	target_space	exon_context	uniqueness_status	specificity_note	readiness_status	notes
+TPX41830.1	unique_locus	TPX41830.1_blocked								LOW_CONFIDENCE_FOR_UNIQUE_ASSAY	Sequence-distinct within the 16-gene panel, but the substrate remains low-confidence because the fallback translated CDS does not exactly match the authoritative atlas protein.	BLOCKED_LOW_CONFIDENCE_SUBSTRATE	Non-authoritative local genome/GFF fallback; translated CDS differs from authoritative protein.

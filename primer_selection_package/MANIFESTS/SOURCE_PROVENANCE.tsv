@@ -1,0 +1,8 @@
+source_path	exists	type	role	authoritative_or_fallback	reason_included
+/Users/romanjavorek/chytrid_chs/morning_review_package	1	package_dir	primary_authoritative_context	authoritative_project_output	Current post-refactor master tables, representatives, and CDS alignment context.
+/Users/romanjavorek/chytrid_chs/figures_clean	1	figure_dir	tree_context_reference	authoritative_project_output	Used only for current tree-linked context; no tree regeneration was performed.
+/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310	1	validation_dir	post_refactor_classifier_context	authoritative_project_output	Current class/state interpretations and confidence logic.
+/Users/romanjavorek/chytrid_chs/codex_handoff_complete	1	handoff_dir	compact_authoritative_context	authoritative_project_output	Cross-check for master tables and prior supervisor-facing context.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables	1	deliverables_dir	mapping_gene_structure_substrate	fallback_local_genome_assets_prevalidated	Validated annotation-backed CDS, genomic targets, and exon structures.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/cds_targets.fasta	1	fasta	cds_substrate	fallback_local_genome_assets_prevalidated	Real extracted CDS sequences for all 16 loci.
+/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/genomic_targets.fasta	1	fasta	genomic_substrate	fallback_local_genome_assets_prevalidated	Real extracted genomic gene-spanning targets for all 16 loci.

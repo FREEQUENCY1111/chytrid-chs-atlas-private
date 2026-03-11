@@ -1,0 +1,9 @@
+gene_name	why_commonly_considered	why_validation_is_still_required_here	proposed_validation_priority
+TEF1 / EF1-alpha	Common fungal translation elongation factor target with strong prior use in pathogen RT-qPCR panels.	Still needs isolate- and infection-stage stability testing in Synchytrium endobioticum.	HIGH
+RPL13 or closely related 60S ribosomal protein	Ribosomal proteins are frequently stable in fungal expression studies and usually amplify cleanly.	Ribosome-associated genes can still shift with growth phase, so validation is mandatory.	HIGH
+RPS18 or closely related 40S ribosomal protein	Small-subunit ribosomal proteins are a standard parallel option when TEF1 is unstable.	Needs direct Ct stability testing against infection stage and host background.	HIGH
+Beta-tubulin	Widely used structural candidate with many validated fungal assays in the literature.	Cytoskeletal remodeling can alter expression, so do not assume stability without testing.	MEDIUM
+Ubiquitin-conjugating / ubiquitin-related gene	Often compact and assay-friendly, with moderate stability in many fungi.	Stress and protein-turnover responses can move ubiquitin-related transcripts.	MEDIUM
+Alpha-tubulin	Useful backup structural reference if beta-tubulin performs poorly.	Tubulin family members can be stage regulated; must be validated as a backup, not assumed.	MEDIUM
+Actin	Classic candidate that remains worth screening because assays are easy to build.	Actin is frequently unstable during morphogenesis or host interaction, so treat as a low-priority candidate only.	LOW
+GAPDH	Common housekeeping candidate and easy to assay if transcriptome data are available later.	Central carbon metabolism can shift strongly in infection assays; keep as exploratory only.	LOW
