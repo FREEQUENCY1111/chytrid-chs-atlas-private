@@ -2,6 +2,115 @@
 
 Date: 2026-03-09
 
+## 2026-03-10 Tree Support Commands
+
+Authoritative alignment preparation and IQ-TREE rerun helpers:
+
+```bash
+chmod +x /Users/romanjavorek/chytrid_chs/scripts/rebuild_iqtree_chs_trees.sh
+chmod +x /Users/romanjavorek/chytrid_chs/scripts/prepare_iqtree_start_tree.R
+chmod +x /Users/romanjavorek/chytrid_chs/scripts/render_iqtree_chs_trees.R
+```
+
+Validated direct IQ-TREE command pattern used in this pass:
+
+```bash
+conda run -n bioinfo iqtree \
+  -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/<partition>.aligned.fasta \
+  -t /Users/romanjavorek/chytrid_chs/trees_qc/<partition>_iqtree.treefile \
+  --seqtype AA \
+  -m <best_model> \
+  --ninit 10 \
+  --ntop 5 \
+  --nstop 20 \
+  --nmax 60 \
+  -alrt 1000 \
+  -B 1000 \
+  -bnni \
+  -T <threads> \
+  --seed 20260310 \
+  --prefix /Users/romanjavorek/chytrid_chs/trees_qc/<partition>_iqtree \
+  --redo
+```
+
+Completed examples:
+
+```bash
+conda run -n bioinfo iqtree \
+  -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/endobioticum_only.aligned.fasta \
+  --seqtype AA \
+  -m MFP \
+  -mset LG,WAG,JTT,VT,Blosum62,Dayhoff \
+  -mrate G4,I+G4,R4 \
+  --ninit 20 \
+  --ntop 10 \
+  --nstop 50 \
+  -alrt 1000 \
+  -B 1000 \
+  -bnni \
+  -T 1 \
+  --seed 20260310 \
+  --prefix /Users/romanjavorek/chytrid_chs/trees_qc/endobioticum_only_iqtree \
+  --redo
+
+conda run -n bioinfo iqtree \
+  -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/division3.aligned.fasta \
+  -t /Users/romanjavorek/chytrid_chs/trees_qc/division3_iqtree.treefile \
+  --seqtype AA \
+  -m LG+G4 \
+  --ninit 10 \
+  --ntop 5 \
+  --nstop 20 \
+  --nmax 60 \
+  -alrt 1000 \
+  -B 1000 \
+  -bnni \
+  -T 1 \
+  --seed 20260310 \
+  --prefix /Users/romanjavorek/chytrid_chs/trees_qc/division3_iqtree \
+  --redo
+
+conda run -n bioinfo iqtree \
+  -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/division1.aligned.fasta \
+  -t /Users/romanjavorek/chytrid_chs/trees_qc/division1_iqtree.treefile \
+  --seqtype AA \
+  -m LG+R4 \
+  --ninit 10 \
+  --ntop 5 \
+  --nstop 20 \
+  --nmax 60 \
+  -alrt 1000 \
+  -B 1000 \
+  -bnni \
+  -T 4 \
+  --seed 20260310 \
+  --prefix /Users/romanjavorek/chytrid_chs/trees_qc/division1_iqtree \
+  --redo
+
+conda run -n bioinfo iqtree \
+  -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/division2.aligned.fasta \
+  -t /Users/romanjavorek/chytrid_chs/trees_qc/division2_iqtree.treefile \
+  --seqtype AA \
+  -m LG+R4 \
+  --ninit 10 \
+  --ntop 5 \
+  --nstop 20 \
+  --nmax 60 \
+  -alrt 1000 \
+  -B 1000 \
+  -bnni \
+  -T 4 \
+  --seed 20260310 \
+  --prefix /Users/romanjavorek/chytrid_chs/trees_qc/division2_iqtree \
+  --redo
+```
+
+Final figure and audit render from the completed IQ-TREE outputs:
+
+```bash
+Rscript /Users/romanjavorek/chytrid_chs/scripts/render_iqtree_chs_trees.R
+```
+
 ## Commands Executed In This Pass
 
 Environment and discovery:
@@ -118,11 +227,96 @@ python /Users/romanjavorek/chytrid_chs/chs_atlas.py phylogeny \
 
 If a local `Pfam-A.hmm` becomes available later, extract `PF01644` with:
 
+## 2026-03-10 Morning Review Package
+
+This morning package reused the validated atlas, the post-refactor classifier
+rerun, and the existing tree topologies. It did not rebuild the atlas or rerun
+the broad phylogeny.
+
+```bash
+/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/generate_morning_review_package.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/START_HERE.md`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/REVIEW_SUMMARY.md`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/SUPERVISOR_TALK_TRACK.md`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/*.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/*.png`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/*.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/ALIGNMENTS/*.fasta`
+
+## 2026-03-10 Tree Refinement Pass
+
+This pass refined the existing morning-package tree figures, support renders,
+and long-branch audit tables without rebuilding the atlas.
+
+```bash
+/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/refine_morning_review_trees.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division1_support_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division2_support_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division3_support_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/endobioticum_only_support_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division1_clean_full.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division2_clean_full.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division3_clean_full.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division2_clean_pruned.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES/division3_clean_pruned.pdf`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/long_branch_audit.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/long_branch_decisions.tsv`
+
+## 2026-03-10 RT-qPCR Planning Package
+
+This pass reused the post-refactor morning review package, current representative
+set, and annotation-backed CDS extraction to create a conservative RT-qPCR
+design-review package.
+
+```bash
+/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/generate_primer_design_review.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/ASSAY_STRATEGY.md`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/REPRESENTATIVE_TARGETS.md`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/CLASS_STATE_MARKER_REVIEW.md`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/REFERENCE_GENE_PLAN.md`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/TABLES/*.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/PRIMER_DRAFTS/*.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_design_review/ALIGNMENTS/*`
+
 ```bash
 hmmfetch -o /Users/romanjavorek/chytrid_chs/pfam_hmms/pfam01644.hmm /path/to/Pfam-A.hmm PF01644
 ```
 
 Then rebuild the atlas and phylogeny from scratch.
+
+## 2026-03-10 Conventional PCR Primer-Selection Package
+
+This pass reused the morning review package, the post-refactor classifier
+state, and the validated fallback genome mappings to create the broader
+conventional-PCR planning package for the 16 endobioticum CHS loci.
+
+```bash
+/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/generate_primer_selection_package.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/START_HERE.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/PRIMER_SELECTION_SUMMARY.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/UNIQUE_LOCUS_STRATEGY.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/TABLES/*.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/SEQUENCES/*.fasta`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/ALIGNMENTS/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/PRIMERS/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/QC/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/MANIFESTS/*`
 
 ## Interpretation Rules
 
@@ -130,3 +324,27 @@ Then rebuild the atlas and phylogeny from scratch.
 - Do not claim accessory-domain absence unless the relevant domain was assayed.
 - Do not describe the current v6 atlas as official Pfam-complete validation.
 - FastTree node labels in atlas-derived trees are SH-like local support values.
+
+## Validation Round 1
+
+This is a consistency pass, not a rerun:
+
+```bash
+cd /Users/romanjavorek/chytrid_chs
+python3 scripts/validate_round1.py
+```
+
+Expected outputs:
+
+- `/Users/romanjavorek/chytrid_chs/validation_round1/VALIDATION_ROUND1.md`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/ROUND1_DISCREPANCIES.tsv`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/ROUND1_FIXED_FILES.md`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/FINAL_AUTHORITY_MAP.tsv`
+
+Guardrails:
+
+- do not rerun trees
+- do not rerun classifier logic
+- do not regenerate primer outputs
+- patch only the approved compact-handoff files and the morning-package
+  `START_HERE.md`

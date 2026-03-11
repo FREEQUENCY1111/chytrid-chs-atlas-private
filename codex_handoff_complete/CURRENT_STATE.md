@@ -3,37 +3,36 @@
 ## VALIDATED
 
 - authoritative atlas root: `/tmp/chs_atlas_build_hmm_v6_final`
-- authoritative downstream checkpoint package: `/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables`
+- current endobioticum table, representative, and alignment authority: `/Users/romanjavorek/chytrid_chs/morning_review_package`
+- current tree authority: `/Users/romanjavorek/chytrid_chs/figures_clean`
+- post-refactor classifier delta context: `/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310`
 - verified target-species candidate count: `16`
-- verified class distribution: `I/II/III=5`, `IV=7`, `V/VII=2`, `V/VII-like=2`, `VI=0`
+- current endobioticum interpretation: `canonical I/II/III=5, INTERNAL_PROVISIONAL:IV-like=7, canonical V/VII=2, INTERNAL_PROVISIONAL:V/VII-like=2, Division 3/class VI in endobioticum=0`
 - motor-linked candidates: `4`
 - Division 1 target-species tips: `5`
 - Division 2 target-species tips: `11`
 - Division 3 target-species tips: `0`
-- the three highlighted division figures exist and Division 3 explicitly documents target-species absence
-- the endobioticum-only tree is present as a retained current-session subset tree
 
 ## AUTHORITATIVE BUT FALLBACK-DEPENDENT
 
-- `TABLES/CANDIDATE_TO_GENOME_MAPPING.tsv`
-- `TABLES/GENE_STRUCTURE_TABLE.tsv`
-- `TABLES/SUPERVISOR_SUMMARY.md`
-- these files are the current best downstream outputs, but they depend on fallback local `Synchytrium endobioticum` genome assets because the authoritative atlas has no coordinate rows
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_DISPLAY_TABLE.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/TABLES/unique_locus_clusters.tsv`
+- genome-backed mapping and structure context depend on validated local fallback Synchytrium genome assets because the atlas has no native coordinate rows
 
 ## PROVISIONAL
 
-- mapping/gene structure caveat candidate: `TPX41830.1`
-- `TABLES/ENDOBIOTICUM_DISPLAY_TABLE.tsv` is a compact derived convenience table, not the primary technical authority
-- the retained endobioticum-only tree is current-session and useful, but it is not part of the synced checkpoint package
+- `TPX41830.1` remains the translation-mismatch caution case
+- compact handoff figures are retained for convenience only and are superseded for tree work by `/Users/romanjavorek/chytrid_chs/figures_clean`
 
 ## NOT IN SCOPE RIGHT NOW
 
-- rerunning the atlas or large downstream analyses
-- reinterpretation of stale repo-wide legacy outputs
-- primer optimization or new ordering claims
+- broad atlas reruns
+- tree rerendering from the compact handoff package
+- primer redesign from this compact handoff package
 
 ## NEXT ACTIONS
 
-1. Work from `TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv` and `TABLES/SUPERVISOR_SUMMARY.md`, not old repo summaries.
-2. If a task depends on mapping certainty, inspect `TABLES/CANDIDATE_TO_GENOME_MAPPING.tsv` and the fallback caveats before making stronger claims.
-3. Use `FIGURES/division2_highlight_endobioticum.png` plus the master table as the main supervisor review entry point.
+1. Use `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv` for current endobioticum interpretation.
+2. Use `/Users/romanjavorek/chytrid_chs/figures_clean` for current IQ-TREE figures, support, and tree captions.
+3. Use `/Users/romanjavorek/chytrid_chs/primer_selection_package` for current uniqueness and conventional-PCR planning context.

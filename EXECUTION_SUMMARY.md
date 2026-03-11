@@ -3,6 +3,42 @@
 Date: 2026-03-09
 Repo root: `/Users/romanjavorek/chytrid_chs`
 
+## 2026-03-10 Tree Support Pass
+
+Tree-specific work added in this pass:
+
+- `/Users/romanjavorek/chytrid_chs/scripts/rebuild_iqtree_chs_trees.sh`
+- `/Users/romanjavorek/chytrid_chs/scripts/prepare_iqtree_start_tree.R`
+- `/Users/romanjavorek/chytrid_chs/scripts/render_iqtree_chs_trees.R`
+
+Validated environment additions:
+
+- `iqtree`: 3.0.1 via `/opt/anaconda3/envs/bioinfo/bin/iqtree`
+- `R packages`: `ggtree`, `treeio`, `ape`, `ggplot2`, `phangorn`
+
+Current status of the support-generation pass:
+
+- `endobioticum_only_iqtree`: completed with IQ-TREE SH-aLRT and UFBoot support
+- `division3_iqtree`: completed with IQ-TREE SH-aLRT and UFBoot support
+- `division1_iqtree`: completed with IQ-TREE SH-aLRT and UFBoot support
+- `division2_iqtree`: completed with IQ-TREE SH-aLRT and UFBoot support
+
+Important constraint discovered during this pass:
+
+- IQ-TREE UFBoot does not support `--tree-fix`, so broad-partition support could not be accelerated by a fixed-topology support-only run.
+- `ggtree` emits non-blocking warnings about deprecated internal line-size usage and ignored `label.size` parameters, but the final PDF and PNG outputs were written successfully.
+
+Validated support-render outputs from the completed pass:
+
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division1_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division2_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division3_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/endobioticum_only_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/long_branch_audit.tsv`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/long_branch_decisions.tsv`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/*.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/*.png`
+
 ## Environment and Toolchain
 
 Validated in the current environment:
@@ -118,6 +154,105 @@ The atlas now supports:
 - `chs query --clade Chytridiomycota --summary`
 - `chs list --species ...`
 - `chs special --species ...`
+
+## 2026-03-10 Morning Review Package
+
+The post-refactor morning supervisor package was generated without rerunning the
+broad atlas build or rebuilding tree topologies.
+
+Primary package:
+
+- `/Users/romanjavorek/chytrid_chs/morning_review_package`
+
+Primary inputs used in order:
+
+- `/Users/romanjavorek/chytrid_chs/codex_handoff_complete`
+- `/Users/romanjavorek/chytrid_chs/codex_export_for_new_chat`
+- `/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310`
+- `/tmp/chs_atlas_build_hmm_v6_final`
+- `/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables`
+
+Validated morning-package outcomes:
+
+- endobioticum candidates retained: `16`
+- canonical classes: `I/II/III=5`, `V/VII=2`
+- internal provisional labels: `IV-like=7`, `V/VII-like=2`
+- Division 3 endobioticum tips: `0`
+- selected endobioticum representatives: `TPX47488.1`, `TPX39855.1`,
+  `TPX48765.1`, `TPX46496.1`
+- external Division 3 comparator: `ABK35072.1`
+
+Important caution carried forward:
+
+- `TPX41830.1` remains a fallback-mapping caution because the translated CDS
+  extracted from the local genome assets differs from the authoritative atlas
+  protein.
+
+No primer design work was performed in this pass.
+
+## 2026-03-10 Tree Refinement Pass
+
+The morning review package tree figures were refined without rebuilding the
+atlas or rerunning broad phylogeny inference.
+
+Refinement command:
+
+- `/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/refine_morning_review_trees.py`
+
+Validated outputs updated in:
+
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/FIGURES`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/long_branch_audit.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/long_branch_decisions.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TREE_CONTEXT_NOTES.md`
+
+Support policy in this pass:
+
+- no local `iqtree` or `iqtree2` binary was available
+- authoritative FastTree topologies were retained
+- displayed node labels are FastTree `SH-like local support values`
+
+Presentation-only pruning was applied only to extreme non-representative
+terminal outliers that strongly compressed the x-axis:
+
+- Division 2: `KAI9333754.1`, `KAI8849537.1`, `KAJ1554255.1`
+- Division 3: `KAJ3082009.1`, `RKP02583.1`, `KAJ3028881.1`
+
+No endobioticum tips were removed. `ABK35072.1` was explicitly audited and
+retained as the external Division 3 comparator.
+
+## 2026-03-10 RT-qPCR Planning Package
+
+The repository now includes a conservative CHS RT-qPCR planning package built
+from the post-refactor morning review state without rebuilding the atlas.
+
+Primary output:
+
+- `/Users/romanjavorek/chytrid_chs/primer_design_review`
+
+Generation command:
+
+- `/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/generate_primer_design_review.py`
+
+Validated high-level outcomes:
+
+- representative targets planned: `4`
+- representative targets with candidate windows: `4 / 4`
+- representative targets with best + backup draft primer pairs: `4 / 4`
+- readiness statuses: all `PROVISIONAL_REQUIRES_MANUAL_CHECK`
+- justified shared class/state-marker assays: `0`
+
+Main biological interpretation:
+
+- representative-gene assays remain the primary safe layer
+- no shared `I/II/III`, `IV-like`, `V/VII`, or `V/VII-like` assay cleared the
+  current within-endobioticum alignment bar
+- every representative draft pair still shares exact binding sites with the
+  paired ortholog from the alternate local endobioticum assembly, so these
+  should currently be treated as representative-locus or ortholog-pair assays
+
+Reference-gene planning was added as candidate-family guidance only; no
+normalization gene was claimed as validated.
 - `chs where --species ...`
 - `chs tree --division ... --highlight-species ...`
 - `chs report --species ...`
@@ -388,3 +523,76 @@ Important scope boundary:
 - the export package intentionally de-emphasizes primer design
 - it is intended as a compact authoritative context replacement for new chats
   focused on tree/table state rather than downstream wet-lab planning
+
+## 2026-03-10 Conventional PCR Primer-Selection Package
+
+This pass reused the finished morning review package, the post-refactor
+classifier state, and the previously validated fallback genome mappings to
+build a broader conventional-PCR planning package for the full
+`Synchytrium endobioticum` CHS set.
+
+```bash
+/opt/anaconda3/bin/python /Users/romanjavorek/chytrid_chs/generate_primer_selection_package.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/START_HERE.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/PRIMER_SELECTION_SUMMARY.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/UNIQUE_LOCUS_STRATEGY.md`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/TABLES/*.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/SEQUENCES/*.fasta`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/ALIGNMENTS/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/PRIMERS/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/QC/*`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/MANIFESTS/*`
+
+Validated headline state from this package:
+
+- endobioticum CHS loci assessed: `16`
+- primer-planning units: `9`
+- `UNIQUE_LOCUS`: `1` (`TPX47919.1`)
+- `ORTHOLOG_PAIR_LIKE`: `7`
+- `LOW_CONFIDENCE_FOR_UNIQUE_ASSAY`: `1` (`TPX41830.1`)
+- candidate primer rows written: `41`
+- `CANDIDATE_FOR_MANUAL_REVIEW`: `1`
+- `PROVISIONAL_CLUSTER_LEVEL_TARGET`: `35`
+- `PROVISIONAL_MULTI_REGION_HITS`: `4`
+- `BLOCKED_LOW_CONFIDENCE_SUBSTRATE`: `1`
+
+Scope boundary preserved:
+
+- no tree rerendering or atlas rebuild was performed
+- no broad external NCBI mining was performed
+- no final qPCR or dsRNA design claim is made
+- potato off-target screening remained blocked because no local potato genome
+  FASTA was found in the searched workspace paths
+
+## 2026-03-10 Validation Round 1
+
+This pass ran a local-only consistency audit across the current authoritative
+review packages without rerunning trees, classifier logic, or primer
+generation.
+
+```bash
+python3 /Users/romanjavorek/chytrid_chs/scripts/validate_round1.py
+```
+
+Outputs:
+
+- `/Users/romanjavorek/chytrid_chs/validation_round1/VALIDATION_ROUND1.md`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/ROUND1_DISCREPANCIES.tsv`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/ROUND1_FIXED_FILES.md`
+- `/Users/romanjavorek/chytrid_chs/validation_round1/FINAL_AUTHORITY_MAP.tsv`
+
+Validated Round 1 outcomes:
+
+- endobioticum candidate count remains `16` across the current master tables
+  and current CDS packages
+- Division 3 remains explicitly `0` endobioticum tips in the current tree
+  authority
+- current representatives remain `TPX47488.1`, `TPX39855.1`, `TPX48765.1`,
+  `TPX46496.1`, and `ABK35072.1`
+- compact handoff tables were resynced to the post-refactor morning schema
+- compact handoff docs now redirect tree consumers to `figures_clean/` as the
+  current tree authority

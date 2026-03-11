@@ -5,37 +5,38 @@ Read `/Users/romanjavorek/chytrid_chs/AGENTS.md` first.
 Authoritative atlas path:
 - `/tmp/chs_atlas_build_hmm_v6_final`
 
-Authoritative downstream deliverable path:
-- `/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables`
+Authoritative downstream review paths:
+- current endobioticum tables, representatives, and alignments: `/Users/romanjavorek/chytrid_chs/morning_review_package`
+- current tree/support authority: `/Users/romanjavorek/chytrid_chs/figures_clean`
+- post-refactor classifier delta context: `/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310`
 
 Current validated target-species state:
 - species: `Synchytrium endobioticum`
 - candidate count: `16`
-- class distribution: `I/II/III=5`, `IV=7`, `V/VII=2`, `V/VII-like=2`, `VI=0`
+- current interpretation: `canonical I/II/III=5, INTERNAL_PROVISIONAL:IV-like=7, canonical V/VII=2, INTERNAL_PROVISIONAL:V/VII-like=2, Division 3/class VI in endobioticum=0`
 - motor-linked candidates: `4`
 - Division 3 target-species tips: `0`
 
-Primary figures:
-- `FIGURES/division1_highlight_endobioticum.png`
-- `FIGURES/division2_highlight_endobioticum.png`
-- `FIGURES/division3_highlight_endobioticum.png`
-- `FIGURES/endobioticum_only_tree.png`
+Primary current figures:
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division1_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division2_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division3_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/endobioticum_only_presentation.pdf`
 
-Primary tables:
-- `TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
-- `TABLES/TARGET_SPECIES_CHS_PROFILE.tsv`
-- `TABLES/CANDIDATE_TO_GENOME_MAPPING.tsv`
-- `TABLES/GENE_STRUCTURE_TABLE.tsv`
-- `TABLES/SUPERVISOR_SUMMARY.md`
+Primary current tables:
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
+- `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_REPRESENTATIVES.tsv`
+- `/Users/romanjavorek/chytrid_chs/primer_selection_package/TABLES/unique_locus_clusters.tsv`
+- `/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310/updated_endobioticum_summary.md`
 
 Known provisional areas:
-- genome mapping and gene structure depend on fallback local genome assets because `atlas.sqlite/ipg_mappings` is empty
-- translation mismatch candidate: `TPX41830.1`
-- primer work exists in the wider project state but is not the focus of this handoff package
+- genome mapping and gene structure remain fallback-derived from local Synchytrium genome assets
+- `TPX41830.1` remains the translation-mismatch caution case
+- primer-selection outputs are current only in `primer_selection_package`; this compact handoff is not the primary primer authority
 
 Read first, in order:
 1. `START_HERE.md`
 2. `CURRENT_STATE.md`
-3. `TABLES/SUPERVISOR_SUMMARY.md`
-4. `TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
-5. `FIGURES/division2_highlight_endobioticum.png`
+3. `TABLES/ENDOBIOTICUM_SUMMARY.md`
+4. `/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
+5. `/Users/romanjavorek/chytrid_chs/figures_clean/division2_presentation.pdf`

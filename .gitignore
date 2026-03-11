@@ -2,6 +2,7 @@
 .DS_Store
 .claude/
 .mplconfig/
+.Rhistory
 __pycache__/
 *.pyc
 *.pyo
@@ -17,6 +18,7 @@ __pycache__/
 
 # Large third-party/reference databases and raw search output
 cdd_database/
+hmmer_bin/
 output/
 
 # Legacy/generated analysis directories not part of the curated GitHub set
@@ -37,6 +39,9 @@ test_r_integration/
 chs_classifier/demo_output/
 chs_classifier/output/
 chs_classifier/test_*/
+chs_classifier/debug_cs1n.py
+chs_classifier/demo.sh
+chs_classifier/test_bd_sequences.fasta
 
 # Root-level scratch sequences and ad hoc temp files
 temp_*.fasta
@@ -61,6 +66,8 @@ test_*.out
 # Keep the primary input FASTA
 !/sequence-5.fasta
 !/GITHUB_FILE_INVENTORY.tsv
+!/REPO_FILE_STATUS.tsv
+!/PRE_COMMIT_DECISIONS.tsv
 
 # Repo-local supplemental extras retained only for reference
 /tonights_primer_ready_deliverables/checkpoint1_trees/*tip_metadata.tsv
@@ -70,3 +77,23 @@ test_*.out
 /tonights_primer_ready_deliverables/checkpoint3_coordinate_mapping/cds_targets.fasta
 /tonights_primer_ready_deliverables/checkpoint4_gene_structure/gene_structure_diagrams/README.md
 /tonights_primer_ready_deliverables/checkpoint4_gene_structure/gene_structure_diagrams/*_gene_structure.png
+
+# ignore legacy scratch files
+*.log
+*.tmp
+*.cache
+analysis_*
+output/
+chs_analysis_output/
+
+# IQ-TREE intermediates and local rendering proofs that are not part of the curated tree package
+trees_qc/*.bionj
+trees_qc/*.ckp.gz
+trees_qc/*.contree
+trees_qc/*.mldist
+trees_qc/*.model.gz
+trees_qc/*.splits.nex
+trees_qc/*.ufboot
+trees_qc/*.uniqueseq.phy
+trees_qc/*fixed_input.treefile
+trees_qc/endobioticum_test.pdf

@@ -1,5 +1,21 @@
 # Chytrid CHS Analysis Pipeline - Project Context for Codex
 
+## 2026-03-11 Supersession Note
+
+This file is retained as historical project context, not as the sole current
+authority source.
+
+Current local authority now lives in:
+
+- `validation_round1/VALIDATION_ROUND1.md`
+- `figures_clean/`
+- `morning_review_package/`
+- `primer_selection_package/`
+- `chytrid-chs-atlas-private/output/classifier_validation_20260310/`
+
+Use `AUTHORITY_MAP_REFRESH.md` and `CURRENT_LOCAL_AUDIT.md` first when working
+from the current local repo state.
+
 ## Repository Overview
 
 This repository contains a computational pipeline for phylogenetic analysis of chitin synthase (CHS) proteins from chytrid fungi. The pipeline processes protein sequences through quality control, domain architecture detection, CHS class assignment, phylogenetic reconstruction, and genomic coordinate integration.

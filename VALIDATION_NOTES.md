@@ -2,6 +2,40 @@
 
 Date: 2026-03-09
 
+## 2026-03-10 IQ-TREE Support Validation
+
+Additional tree-toolchain validation completed in this pass:
+
+- `iqtree` 3.0.1 is available locally in the `bioinfo` conda environment
+- `ggtree`, `treeio`, `ape`, `ggplot2`, and `phangorn` load successfully in local R
+- IQ-TREE `treefile` node labels for the completed endobioticum-only tree parse cleanly as `SH-aLRT/UFBoot`
+- Standard PDF output works in local R; `cairo_pdf` is not available in this installation
+
+Validated completed reruns:
+
+- `/Users/romanjavorek/chytrid_chs/trees_qc/endobioticum_only_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division3_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division1_iqtree.iqtree`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/division2_iqtree.iqtree`
+
+Validated figure-generation outputs from the completed support pass:
+
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division1_full_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division1_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division2_full_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division2_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division3_full_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/division3_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/endobioticum_only_full_qc.pdf`
+- `/Users/romanjavorek/chytrid_chs/figures_clean/endobioticum_only_presentation.pdf`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/long_branch_audit.tsv`
+- `/Users/romanjavorek/chytrid_chs/trees_qc/long_branch_decisions.tsv`
+
+Known limitation from IQ-TREE behavior:
+
+- UFBoot cannot be combined with a fixed-topology `--tree-fix` run, so fixed-topology support acceleration is not available for the broad partitions.
+- `ggtree` still emits non-blocking warnings about deprecated internal `size` handling and ignored `label.size` parameters, but the final figure files were written successfully.
+
 ## Current Validated Atlas State
 
 The current validated atlas output is `/tmp/chs_atlas_build_hmm_v6_final`:
@@ -118,6 +152,115 @@ Validated atlas-derived phylogeny outputs in
 Validated from the final v6 atlas:
 
 - `Synchytrium endobioticum`: `16` candidates, `4` motor-linked, `0` unresolved
+
+## 2026-03-10 Morning Review Validation
+
+Validated against the post-refactor rerun outputs in
+`/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310`
+and the morning review package in
+`/Users/romanjavorek/chytrid_chs/morning_review_package`:
+
+- `ENDOBIOTICUM_MASTER_TABLE.tsv`: `16` rows
+- `ENDOBIOTICUM_DISPLAY_TABLE.tsv`: `16` rows
+- `ENDOBIOTICUM_REPRESENTATIVES.tsv`: `5` rows
+- `CLASSIFIER_DELTA_FOR_ENDOBIOTICUM.tsv`: `16` rows
+
+Post-refactor endobioticum interpretation:
+
+- canonical `I/II/III`: `5`
+- canonical `V/VII`: `2`
+- internal provisional `IV-like`: `7`
+- internal provisional `V/VII-like`: `2`
+- canonical `VI`: `0`
+- confidence distribution: `supported=2`, `provisional=14`
+
+Figure and topology checks:
+
+- reused authoritative atlas topologies for Division 1 and Division 3
+- reused the existing authoritative combined Division 2 display topology
+- retained the current endobioticum-only subset tree without rebuilding topology
+- Division 3 figure explicitly states that `Synchytrium endobioticum` has `0`
+  tips
+
+Alignment checks:
+
+- endobioticum full-length CDS alignment written
+- class/state-specific CDS alignments written for `I/II/III`, `IV-like`,
+  `V/VII`, and `V/VII-like`
+- representative-context CDS alignments written for the four endobioticum
+  representatives plus the external VI comparator
+
+Environment note:
+
+- the morning package was generated with `/opt/anaconda3/bin/python` because
+  the system `/usr/bin/python3` in this environment lacks `Bio` and
+  `matplotlib`
+
+## 2026-03-10 Tree Refinement Validation
+
+Validated against the refined package outputs in
+`/Users/romanjavorek/chytrid_chs/morning_review_package`:
+
+- `division1_support_qc.pdf`: present
+- `division2_support_qc.pdf`: present
+- `division3_support_qc.pdf`: present
+- `endobioticum_only_support_qc.pdf`: present
+- `division1_clean_full.pdf/.png`: present
+- `division2_clean_full.pdf/.png`: present
+- `division3_clean_full.pdf/.png`: present
+- `division2_clean_pruned.pdf/.png`: present
+- `division3_clean_pruned.pdf/.png`: present
+- `endobioticum_only_clean.pdf/.png`: present
+
+Validated figure-state checks:
+
+- all accessions are labeled on the three full division trees
+- endobioticum tips remain highlighted and the selected representatives remain
+  bolded
+- the seven endobioticum former class IV tips are presented as
+  `INTERNAL_PROVISIONAL:IV-like`, not canonical IV
+- Division 3 still explicitly states that `Synchytrium endobioticum` has `0`
+  tips
+- the endobioticum-only tree uses white-backed accession boxes plus bracket
+  annotations for `I/II/III`, `IV-like`, `V/VII`, and `V/VII-like`
+
+Validated long-branch outputs:
+
+- `long_branch_audit.tsv`: `44` audited rows
+- `long_branch_decisions.tsv`: `44` decision rows
+- `LONG_BRANCH_NOTES.md`: present
+
+Support wording check:
+
+- all figure context and captions describe FastTree values as `SH-like local
+  support values`
+
+## 2026-03-10 RT-qPCR Planning Validation
+
+Validated against `/Users/romanjavorek/chytrid_chs/primer_design_review`:
+
+- `representative_target_metadata.tsv`: `4` rows
+- `representative_gene_primer_windows.tsv`: `8` rows
+- `representative_primer_pairs.tsv`: `8` rows
+- `class_state_marker_feasibility.tsv`: `4` rows
+- `reference_gene_candidates.tsv`: `8` rows
+
+Validated assay-planning state:
+
+- all four representative targets received candidate RT-qPCR window nominations
+- all four representative targets received a best and backup draft primer pair
+- all eight draft pairs remain `PROVISIONAL_REQUIRES_MANUAL_CHECK`
+- no shared class/state marker was justified for `I/II/III`, `IV-like`,
+  `V/VII`, or `V/VII-like`
+
+Validated limitation state:
+
+- the representative primer pairs remain exact-site-shared with the paired
+  ortholog from the alternate local endobioticum assembly
+- the package therefore supports conservative representative-locus assay
+  planning, not accession-exclusive wet-lab claims
+- `TPX41830.1` remains present only as a caution comparator and was not used as
+  a representative assay target
 - `Batrachochytrium dendrobatidis`: `52` candidates, `17` motor-linked, `0` unresolved
 - `Chytriomyces hyalinus`: `70` candidates, `14` motor-linked, `0` unresolved
 
@@ -149,3 +292,71 @@ Required wording:
 
 - FastTree support values must be described as `SH-like local support values`
   and not as bootstrap support.
+
+## 2026-03-10 Conventional PCR Primer-Selection Validation
+
+Validated against `/Users/romanjavorek/chytrid_chs/primer_selection_package`:
+
+- `full_length_similarity_matrix.tsv`: `16 x 16`
+- `cs2_similarity_matrix.tsv`: `16 x 16`
+- `unique_locus_clusters.tsv`: `16` rows
+- `gene_structure_master.tsv`: `16` rows
+- `sequence_provenance.tsv`: `16` rows
+- `primer_candidate_table.tsv`: `41` rows
+- `off_target_screen_endobioticum.tsv`: `41` rows
+- `off_target_screen_potato.tsv`: `41` rows
+- `primer_priority_shortlist.tsv`: `8` ranked designable targets
+
+Validated biological interpretation:
+
+- the 16 loci resolve into `9` primer-planning units under the current exact
+  CDS/CS2 similarity and discriminatory-window rules
+- only `TPX47919.1` remains a practical accession-level `UNIQUE_LOCUS` target
+  in the current 16-gene panel
+- seven cross-assembly pairs behave as `ORTHOLOG_PAIR_LIKE` shared targets and
+  should not be overclaimed as accession-exclusive assays
+- `TPX41830.1` remains blocked as a low-confidence unique-assay substrate
+  because the fallback translated CDS does not exactly match the authoritative
+  atlas protein
+
+Validated specificity boundary:
+
+- exact off-target screening was run against the 16 endobioticum CHS CDSs
+- exact primer-sequence screening was run across both local endobioticum
+  genome assemblies
+- no mismatch-tolerant BLAST, primer3, or in silico PCR engine was available
+  locally for this pass
+- no local potato genome FASTA was found in the searched project, Documents,
+  or Downloads paths, so potato off-target screening is explicitly blocked
+
+## 2026-03-10 Validation Round 1
+
+Validated with local files only:
+
+- `morning_review_package/`
+- `primer_selection_package/`
+- `figures_clean/`
+- `chytrid-chs-atlas-private/output/classifier_validation_20260310/`
+- `codex_handoff_complete/`
+
+Validated outcomes:
+
+- endobioticum candidate count is `16` in the current endobioticum tables and
+  current CDS FASTA packages
+- Division 3 remains explicitly `0` endobioticum tips in the current tree
+  authority
+- current representative set remains `TPX47488.1`, `TPX39855.1`,
+  `TPX48765.1`, `TPX46496.1`, and `ABK35072.1`
+- `TPX41830.1` caution remains present in the current candidate-facing tables
+- `codex_handoff_complete/` was patched as a fallback package so it no longer
+  presents stale canonical `IV`/`V/VII-like` current-state claims and now
+  directs tree consumers to `figures_clean/`
+
+Documented discrepancies:
+
+- repo-root shorthand `output/classifier_validation_20260310/` is not a real
+  local path; the real local path is
+  `chytrid-chs-atlas-private/output/classifier_validation_20260310/`
+- `morning_review_package/FIGURE_CAPTIONS.md` and
+  `morning_review_package/QC/FIGURE_QC.md` remain retained but superseded for
+  current tree authority by `figures_clean/`

@@ -1,31 +1,33 @@
 # START_HERE
 
-This folder is the portable handoff package for the current authoritative `Synchytrium endobioticum` CHS state.
+This folder is the compact fallback handoff package for the current `Synchytrium endobioticum` CHS review state.
 
 Current project state:
-- authoritative atlas build: `/tmp/chs_atlas_build_hmm_v6_final` (ephemeral, mirrored here in `ATLAS_SNAPSHOT/`)
-- authoritative downstream checkpoint package: `/Users/romanjavorek/chytrid_chs/tonights_primer_ready_deliverables`
-- compact supervisor-facing merged table source: `/Users/romanjavorek/chytrid_chs/codex_export_for_new_chat/ENDOBIOTICUM_MASTER_TABLE.tsv`
+- authoritative endobioticum tables, representatives, and alignments: `/Users/romanjavorek/chytrid_chs/morning_review_package`
+- current tree figures and support authority: `/Users/romanjavorek/chytrid_chs/figures_clean`
+- post-refactor classifier delta context: `/Users/romanjavorek/chytrid_chs/chytrid-chs-atlas-private/output/classifier_validation_20260310`
+- authoritative atlas root: `/tmp/chs_atlas_build_hmm_v6_final`
 - verified target-species candidate count: `16`
-- class split: `5 / 7 / 2 / 2 / 0`
+- current endobioticum interpretation: `canonical I/II/III=5, INTERNAL_PROVISIONAL:IV-like=7, canonical V/VII=2, INTERNAL_PROVISIONAL:V/VII-like=2, Division 3/class VI in endobioticum=0`
 - motor-linked candidates: `4`
 
 Read first:
 1. `CODEX_PASTE_READY.md`
 2. `CURRENT_STATE.md`
 3. `AUTHORITATIVE_PROVENANCE.md`
-4. `TABLES/SUPERVISOR_SUMMARY.md`
-5. `TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
-6. `FIGURES/division2_highlight_endobioticum.png`
+4. `TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv`
+5. `TABLES/ENDOBIOTICUM_SUMMARY.md`
+6. `/Users/romanjavorek/chytrid_chs/figures_clean/endobioticum_only_presentation.pdf`
 
 Single most important caution:
-- Trees and candidate profiling are atlas-native, but genome mapping and gene structure are current best downstream outputs that depend on fallback local `Synchytrium endobioticum` genome assets because the atlas has no native coordinate rows.
+- The seven old Division 2 `Cyt-b5 + CS2` endobioticum calls are now `INTERNAL_PROVISIONAL:IV-like`; they must not be presented as canonical class IV.
 
 What another Codex chat should assume:
-- This folder supersedes older handoff notes and old repo-local checkpoint summaries.
-- Division 3 truly has `0` target-species tips; absence is real, not missing data.
+- This folder is a compact fallback handoff, not the primary tree authority.
+- Use `/Users/romanjavorek/chytrid_chs/figures_clean` for current IQ-TREE figures and support context.
+- Division 3 truly has `0` endobioticum tips.
 
 What another Codex chat should not assume:
-- Do not assume old repo outputs are current just because they are inside the repository.
-- Do not assume mapping/gene structure claims are atlas-native.
-- Do not assume primer files are the focus of this package.
+- Do not present `INTERNAL_PROVISIONAL:IV-like` or `INTERNAL_PROVISIONAL:V/VII-like` as canonical fungal classes.
+- Do not treat compact handoff figures as current tree authority.
+- Do not ignore the `TPX41830.1` translation-mismatch caution.

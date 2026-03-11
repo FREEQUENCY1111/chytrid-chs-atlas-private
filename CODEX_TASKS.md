@@ -1,5 +1,21 @@
 # Codex Development Tasks - Chytrid CHS Pipeline
 
+## 2026-03-11 Supersession Note
+
+This file is retained as a historical task ledger from older pipeline phases.
+It predates the current validated local authority chain.
+
+Before using any task list here, check:
+
+- `CURRENT_LOCAL_AUDIT.md`
+- `AUTHORITY_MAP_REFRESH.md`
+- `validation_round1/VALIDATION_ROUND1.md`
+- `figures_clean/TREE_CONTEXT_NOTES.md`
+- `morning_review_package/START_HERE.md`
+
+Do not use this file alone to infer the current post-refactor endobioticum
+state.
+
 ## Priority Task Overview
 
 This document outlines specific tasks for Codex to audit, refactor, and extend the chytrid CHS analysis pipeline. Tasks are ordered by critical dependencies and scientific impact.

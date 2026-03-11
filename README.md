@@ -1,68 +1,83 @@
 # Chytrid CHS Atlas and Deliverables
 
-This repository contains the chytrid chitin synthase (CHS) analysis codebase,
-the current corrected atlas tooling, and the curated handoff/deliverable
-packages needed for supervisor review and follow-on AI sessions.
+This repository contains the local working CHS codebase, validated review
+packages, and curated handoff materials for the chytrid chitin synthase atlas.
 
-This is a prepared GitHub snapshot, not a dump of every scratch file ever
-produced in the project.
+This is not a dump of every generated artifact. The current repository state is
+layered, and the authoritative files are split by subsystem.
 
-## What Is Authoritative
+## Current Authority Map
+
+Active current authority:
+
+- `validation_round1/`
+  - local consistency audit and final authority map
+- `figures_clean/`
+  - current tree figures, tree interpretation, and tree QC authority
+- `morning_review_package/`
+  - current endobioticum tables, representatives, alignments, and meeting-ready
+    interpretation
+- `primer_design_review/`
+  - current representative-gene RT-qPCR planning layer
+- `primer_selection_package/`
+  - current locus/cluster uniqueness and conventional-PCR planning layer
+- `chytrid-chs-atlas-private/output/classifier_validation_20260310/`
+  - current post-refactor classifier delta authority inside the nested repo
+
+Fallback only:
 
 - `codex_handoff_complete/`
-  - the full portable handoff package for a fresh Codex or Claude session
-- `tonights_primer_ready_deliverables/`
-  - the current synced downstream checkpoint package kept inside the repo
+  - compact synced fallback handoff package
+
+Historical but retained:
+
+- `morning_review_package/FIGURE_CAPTIONS.md`
+- `morning_review_package/QC/FIGURE_QC.md`
 - `codex_export_for_new_chat/`
-  - the compact endobioticum-focused export subset
 - `todays_deliverables/`
-  - the earlier validated supervisor-review package and retained subset tree
-- `chs_atlas.py`, `chs`, `comprehensive_chs_pipeline_fixed.py`
-  - the core atlas / pipeline entry points used for the validated v6 state
+- `tonights_primer_ready_deliverables/`
 
-## Current Validated State
+## Current Validated CHS State
 
-- validated atlas state: v6 local/custom HMM-backed atlas
-- atlas candidate count: `1344`
-- target species: `Synchytrium endobioticum`
-- target-species candidate count: `16`
-- target-species class split: `I/II/III=5`, `IV=7`, `V/VII=2`,
-  `V/VII-like=2`, `VI=0`
-- motor-linked target-species candidates: `4`
-- Division 3 / Class VI target-species tips: `0`
-- mapping and gene-structure outputs remain fallback-dependent because the
-  authoritative atlas has no native coordinate rows
+- atlas candidates: `1344`
+- `Synchytrium endobioticum` CHS candidates: `16`
+- representatives: `TPX47488.1`, `TPX39855.1`, `TPX48765.1`, `TPX46496.1`,
+  `ABK35072.1`
+- current endobioticum interpretation:
+  - canonical `I/II/III`
+  - `INTERNAL_PROVISIONAL:IV-like`
+  - conservative `V/VII`
+  - `INTERNAL_PROVISIONAL:V/VII-like`
+  - Division 3 absent in endobioticum
+- `TPX41830.1` remains a required caution case in current candidate-facing
+  outputs
 
-FastTree support values in this repository must be described as
-`SH-like local support values`, not bootstrap values.
+Current tree-support language:
+
+- `figures_clean/` is IQ-TREE based and should be described as `SH-aLRT/UFBoot`
+- older FastTree outputs, when referenced historically, should be described as
+  `SH-like local support values`
+- do not casually call support values generic bootstrap
 
 ## Start Here
 
 For a human reviewer:
 
-1. Read [README.md](/Users/romanjavorek/chytrid_chs/README.md).
-2. Open [codex_handoff_complete/START_HERE.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/START_HERE.md).
-3. Open [codex_handoff_complete/TABLES/SUPERVISOR_SUMMARY.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/TABLES/SUPERVISOR_SUMMARY.md).
-4. Review [codex_handoff_complete/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv).
+1. Open [CURRENT_LOCAL_AUDIT.md](/Users/romanjavorek/chytrid_chs/CURRENT_LOCAL_AUDIT.md).
+2. Open [figures_clean/TREE_CONTEXT_NOTES.md](/Users/romanjavorek/chytrid_chs/figures_clean/TREE_CONTEXT_NOTES.md).
+3. Open [morning_review_package/START_HERE.md](/Users/romanjavorek/chytrid_chs/morning_review_package/START_HERE.md).
+4. Review [morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv](/Users/romanjavorek/chytrid_chs/morning_review_package/TABLES/ENDOBIOTICUM_MASTER_TABLE.tsv).
 
 For a new Codex session:
 
-1. Read [AGENTS.md](/Users/romanjavorek/chytrid_chs/AGENTS.md),
-   [PROJECT_CONTEXT.md](/Users/romanjavorek/chytrid_chs/PROJECT_CONTEXT.md),
-   and [CODEX_TASKS.md](/Users/romanjavorek/chytrid_chs/CODEX_TASKS.md).
-2. Open [codex_handoff_complete/START_HERE.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/START_HERE.md).
-3. Paste [codex_handoff_complete/CODEX_PASTE_READY.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/CODEX_PASTE_READY.md) into the new chat.
-
-For a new Claude session:
-
-1. Open [codex_handoff_complete/PROMPTS/next_claude_session.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/PROMPTS/next_claude_session.md).
+1. Read [AGENTS.md](/Users/romanjavorek/chytrid_chs/AGENTS.md).
+2. Read [CURRENT_LOCAL_AUDIT.md](/Users/romanjavorek/chytrid_chs/CURRENT_LOCAL_AUDIT.md) and [AUTHORITY_MAP_REFRESH.md](/Users/romanjavorek/chytrid_chs/AUTHORITY_MAP_REFRESH.md).
+3. Use [codex_handoff_complete/START_HERE.md](/Users/romanjavorek/chytrid_chs/codex_handoff_complete/START_HERE.md) only as the compact fallback handoff.
 
 ## Repository Notes
 
-- The repo contains many historical root-level outputs that predate the
-  validated v6 atlas rerun. They are not the recommended starting point.
-- The GitHub upload plan and curated inclusion list are documented in
-  [GITHUB_UPLOAD_PLAN.md](/Users/romanjavorek/chytrid_chs/GITHUB_UPLOAD_PLAN.md)
-  and
-  [GITHUB_FILE_INVENTORY.tsv](/Users/romanjavorek/chytrid_chs/GITHUB_FILE_INVENTORY.tsv).
-- No GitHub push is performed from this repo-prep step.
+- The parent repo and `chytrid-chs-atlas-private/` are separate Git histories.
+  Do not parent-commit the nested repo blindly.
+- The raw atlas CLI remains useful for smoke tests, but the current
+  supervisor-facing truth is the post-refactor layered authority above, not the
+  raw atlas summary alone.
