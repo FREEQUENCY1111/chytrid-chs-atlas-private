@@ -1,0 +1,17 @@
+sequence_id	canonical_class	internal_provisional_class	confidence	division	tree_partition	domain_architecture	genome_accession	mapping_status	representative_flag	notes
+TPX36409.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006535955.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX39855.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006535955.1	annotation_backed_fallback_gff	yes	Fallback mapping exact translation match confirmed.
+TPX41830.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006535955.1	annotation_backed_fallback_gff	no	Fallback mapping caution: translated CDS differs from authoritative protein.
+TPX46105.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX46496.1	NA	INTERNAL_PROVISIONAL:V/VII-like	provisional	Division 2	v_vii_like_cs2	MMD + Cyt-b5 + CS2	GCA_006535955.1	annotation_backed_fallback_gff	yes	Fallback mapping exact translation match confirmed.
+TPX46809.1	NA	INTERNAL_PROVISIONAL:V/VII-like	provisional	Division 2	v_vii_like_cs2	MMD + Cyt-b5 + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX47488.1	I/II/III	NA	provisional	Division 1	i_ii_iii_cs2	CS1 + CS1N + CS2	GCA_006535955.1	annotation_backed_fallback_gff	yes	Fallback mapping exact translation match confirmed.
+TPX47489.1	I/II/III	NA	provisional	Division 1	i_ii_iii_cs2	CS1 + CS1N + CS2	GCA_006535955.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX47919.1	I/II/III	NA	provisional	Division 1	i_ii_iii_cs2	CS1 + CS1N + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX48765.1	V/VII	NA	supported	Division 2	v_vii_cs2	MMD + Cyt-b5 + CS2 + DEK	GCA_006536045.1	annotation_backed_fallback_gff	yes	Fallback mapping exact translation match confirmed.
+TPX49293.1	I/II/III	NA	provisional	Division 1	i_ii_iii_cs2	CS1 + CS1N + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX49294.1	I/II/III	NA	provisional	Division 1	i_ii_iii_cs2	CS1 + CS1N + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX51047.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX51448.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006536045.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX53428.1	NA	INTERNAL_PROVISIONAL:IV-like	provisional	Division 2	iv_cs2	Cyt-b5 + CS2	GCA_006535955.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
+TPX54351.1	V/VII	NA	supported	Division 2	v_vii_cs2	MMD + Cyt-b5 + CS2 + DEK	GCA_006535955.1	annotation_backed_fallback_gff	no	Fallback mapping exact translation match confirmed.
