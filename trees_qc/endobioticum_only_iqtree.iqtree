@@ -1,0 +1,234 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: /Users/romanjavorek/chytrid_chs/trees_qc/inputs/endobioticum_only.aligned.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20260310
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 16 sequences with 784 amino-acid sites
+Number of constant sites: 269 (= 34.3112% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 269 (= 34.3112% of all sites)
+Number of parsimony informative sites: 475
+Number of distinct site patterns: 612
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: LG+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+LG+G4             -8457.783   16975.565 - 1.28e-08   16978.036 - 1.12e-07   17115.498 +    0.924
+LG+I+G4           -8456.954   16975.907 - 1.08e-08   16978.546 - 8.68e-08   17120.504 +   0.0756
+LG+R4             -8454.123   16978.247 - 3.35e-09   16981.616 - 1.87e-08   17141.501 - 2.09e-06
+BLOSUM62+G4       -8483.010   17026.019 - 1.42e-19   17028.489 - 1.24e-18   17165.952 - 1.02e-11
+BLOSUM62+I+G4     -8480.125   17022.250 - 9.33e-19   17024.889 - 7.51e-18   17166.847 - 6.54e-12
+LG+F+G4           -8421.017   16940.034 +    0.665   16946.710 +    0.711   17168.590 - 2.74e-12
+WAG+I+G4          -8482.795   17027.591 - 6.46e-20   17030.229 -  5.2e-19   17172.188 - 4.53e-13
+WAG+G4            -8486.586   17033.172 - 3.97e-21   17035.642 - 3.47e-20   17173.104 - 2.86e-13
+LG+F+I+G4         -8420.869   16941.739 +    0.284   16948.696 +    0.263   17174.959 - 1.13e-13
+VT+G4             -8488.930   17037.860 - 3.81e-22   17040.330 - 3.33e-21   17177.792 - 2.75e-14
+VT+I+G4           -8486.181   17034.361 - 2.19e-21   17037.000 - 1.76e-20   17178.958 - 1.53e-14
+BLOSUM62+R4       -8480.825   17031.651 - 8.49e-21   17035.020 - 4.74e-20   17194.905 - 5.28e-18
+WAG+R4            -8481.701   17033.401 - 3.54e-21   17036.770 - 1.97e-20   17196.655 -  2.2e-18
+LG+F+R4           -8418.591   16945.182 +   0.0507   16953.330 -    0.026   17197.060 -  1.8e-18
+VT+R4             -8485.913   17041.826 - 5.24e-23   17045.194 - 2.92e-22   17205.080 - 3.26e-20
+WAG+F+G4          -8442.482   16982.964 - 3.17e-10   16989.640 - 3.39e-10   17211.520 -  1.3e-21
+WAG+F+I+G4        -8440.244   16980.489 - 1.09e-09   16987.447 - 1.01e-09   17213.709 - 4.36e-22
+VT+F+G4           -8450.750   16999.500 - 8.13e-14   17006.176 - 8.69e-14   17228.057 - 3.34e-25
+VT+F+I+G4         -8448.938   16997.877 - 1.83e-13   17004.834 -  1.7e-13   17231.097 - 7.31e-26
+WAG+F+R4          -8439.836   16987.672 - 3.01e-11   16995.820 - 1.54e-11   17239.550 - 1.07e-27
+VT+F+R4           -8448.954   17005.908 -  3.3e-15   17014.056 - 1.69e-15   17257.786 - 1.17e-31
+BLOSUM62+F+G4     -8466.049   17030.098 - 1.84e-20   17036.774 - 1.97e-20   17258.655 - 7.58e-32
+BLOSUM62+F+I+G4   -8463.598   17027.196 - 7.88e-20   17034.153 - 7.31e-20   17260.416 - 3.14e-32
+JTT+G4            -8539.811   17139.622 - 3.04e-44   17142.092 - 2.66e-43   17279.555 - 2.19e-36
+JTT+I+G4          -8537.781   17137.563 - 8.52e-44   17140.201 - 6.85e-43   17282.159 - 5.97e-37
+BLOSUM62+F+R4     -8464.344   17036.688 - 6.84e-22   17044.836 -  3.5e-22   17288.566 - 2.42e-38
+JTT+R4            -8537.670   17145.340 - 1.74e-45   17148.709 - 9.73e-45   17308.595 - 1.08e-42
+DAYHOFF+F+G4      -8496.078   17090.156 - 1.68e-33   17096.831 - 1.79e-33   17318.712 - 6.89e-45
+DAYHOFF+F+I+G4    -8494.523   17089.045 - 2.92e-33   17096.003 - 2.71e-33   17322.266 - 1.17e-45
+JTT+F+G4          -8500.036   17098.073 -  3.2e-35   17104.749 - 3.42e-35   17326.629 - 1.32e-46
+JTT+F+I+G4        -8499.104   17098.209 - 2.99e-35   17105.167 - 2.78e-35   17331.429 - 1.19e-47
+DAYHOFF+F+R4      -8494.489   17096.979 - 5.53e-35   17105.127 - 2.83e-35   17348.857 - 1.96e-51
+JTT+F+R4          -8499.340   17106.679 - 4.33e-37   17114.827 - 2.22e-37   17358.557 - 1.54e-53
+DAYHOFF+G4        -8597.306   17254.611 - 3.26e-69   17257.081 - 2.85e-68   17394.544 - 2.35e-61
+DAYHOFF+I+G4      -8594.031   17250.061 - 3.17e-68   17252.700 - 2.55e-67   17394.658 - 2.22e-61
+DAYHOFF+R4        -8591.905   17253.810 - 4.87e-69   17257.179 - 2.72e-68   17417.064 - 3.03e-66
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1279
+
+ Category  Relative_rate  Proportion
+  1         0.1617         0.2500
+  2         0.5121         0.2500
+  3         1.0183         0.2500
+  4         2.3079         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8457.7810 (s.e. 191.3584)
+Unconstrained log-likelihood (without tree): -4865.9104
+Number of free parameters (#branches + #model parameters): 30
+Akaike information criterion (AIC) score: 16975.5620
+Corrected Akaike information criterion (AICc) score: 16978.0321
+Bayesian information criterion (BIC) score: 17115.4943
+
+Total tree length (sum of branch lengths): 8.1813
+Sum of internal branch lengths: 4.7083 (57.5492% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'TPX36409.1' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--TPX36409.1
+|
+|               +**TPX39855.1
+|          +----| (100/100)
+|          |    +**TPX51047.1
+|       +--| (24/55)
+|       |  +----TPX41830.1
+|    +--| (98.2/94)
+|    |  |          +**TPX46496.1
+|    |  |       +--| (100/100)
+|    |  |       |  +**TPX46809.1
+|    |  |  +----| (99.3/82)
+|    |  |  |    |   +**TPX48765.1
+|    |  |  |    +---| (100/100)
+|    |  |  |        +**TPX54351.1
+|    |  +--| (88.8/85)
+|    |     |                                              +**TPX47488.1
+|    |     |                                        +-----| (100/100)
+|    |     |                                        |     +**TPX49293.1
+|    |     |                                     +--| (71.3/76)
+|    |     |                                     |  |      +**TPX47489.1
+|    |     |                                     |  +------| (99.9/100)
+|    |     |                                     |         +**TPX49294.1
+|    |     +-------------------------------------| (100/100)
+|    |                                           +----TPX47919.1
++----| (100/100)
+|    |   +**TPX51448.1
+|    +---| (100/100)
+|        +**TPX53428.1
+|
++--TPX46105.1
+
+Tree in newick format:
+
+(TPX36409.1:0.0292724616,((((TPX39855.1:0.0000010000,TPX51047.1:0.0000010000)100/100:0.4154776968,TPX41830.1:0.4458581100)24/55:0.0756466469,(((TPX46496.1:0.0000010000,TPX46809.1:0.0000010000)100/100:0.2797125686,(TPX48765.1:0.0000010000,TPX54351.1:0.0000010000)100/100:0.3573680449)99.3/82:0.4578887215,(((TPX47488.1:0.0000010000,TPX49293.1:0.0000010000)100/100:0.5022256768,(TPX47489.1:0.0000010000,TPX49294.1:0.0000010000)99.9/100:0.6291189210)71.3/76:0.2723171596,TPX47919.1:0.4261280491)100/100:3.0730554310)88.8/85:0.2288775883)98.2/94:0.1440884470,(TPX51448.1:0.0000010000,TPX53428.1:0.0000010000)100/100:0.3776749641)100/100:0.4564235439,TPX46105.1:0.0101958309);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8457.788382
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--TPX36409.1
+|
+|               +--TPX39855.1
+|          +----| (100)
+|          |    +--TPX51047.1
+|       +--| (55)
+|       |  +----TPX41830.1
+|    +--| (94)
+|    |  |          +--TPX46496.1
+|    |  |       +--| (100)
+|    |  |       |  +--TPX46809.1
+|    |  |  +----| (82)
+|    |  |  |    |   +--TPX48765.1
+|    |  |  |    +---| (100)
+|    |  |  |        +--TPX54351.1
+|    |  +--| (85)
+|    |     |                                              +--TPX47488.1
+|    |     |                                        +-----| (100)
+|    |     |                                        |     +--TPX49293.1
+|    |     |                                     +--| (76)
+|    |     |                                     |  |      +--TPX47489.1
+|    |     |                                     |  +------| (100)
+|    |     |                                     |         +--TPX49294.1
+|    |     +-------------------------------------| (100)
+|    |                                           +----TPX47919.1
++----| (100)
+|    |   +--TPX51448.1
+|    +---| (100)
+|        +--TPX53428.1
+|
++--TPX46105.1
+
+
+Consensus tree in newick format: 
+
+(TPX36409.1:0.0290351250,((((TPX39855.1:0.0000022462,TPX51047.1:0.0000022462)100:0.4153411452,TPX41830.1:0.4456803296)55:0.0756622665,(((TPX46496.1:0.0000022462,TPX46809.1:0.0000022462)100:0.2795637820,(TPX48765.1:0.0000022462,TPX54351.1:0.0000022462)100:0.3573227418)82:0.4548642160,(((TPX47488.1:0.0000022462,TPX49293.1:0.0000022462)100:0.5019812437,(TPX47489.1:0.0000022462,TPX49294.1:0.0000022462)100:0.6287014547)76:0.2729331839,TPX47919.1:0.4251705303)100:3.0709257665)85:0.2309798817)94:0.1440847576,(TPX51448.1:0.0000022462,TPX53428.1:0.0000022462)100:0.3775300527)100:0.4562145933,TPX46105.1:0.0103583627);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/romanjavorek/chytrid_chs/trees_qc/endobioticum_only_iqtree.treefile -m "LG+G4{1.12785}" --length 784
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/endobioticum_only.aligned.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/romanjavorek/chytrid_chs/trees_qc/inputs/endobioticum_only.aligned.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Mar 10 11:51:07 2026
+Total CPU time used: 131.196205 seconds (0h:2m:11s)
+Total wall-clock time used: 146.8396139 seconds (0h:2m:26s)
+
