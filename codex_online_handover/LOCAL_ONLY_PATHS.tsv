@@ -1,0 +1,9 @@
+path	category	why_it_matters	codex_online_action
+/tmp/chs_atlas_build_hmm_v6_final/	hmm_build_assets	Likely contains local HMM build/cached artifacts needed for corrected domain rerun.	Check existence and inventory; if missing in cloud, mark rerun blocked and request transfer.
+checkpoint3_coordinate_mapping/assets	fallback_genome_gff	Fallback genome/GFF assets used for coordinate mapping workflows.	Verify available files before running coordinate integration; document gaps.
+./ (repo root) uncommitted HMM assets	uncommitted_assets	Some required HMM profiles may exist locally but not be committed.	Run git status and explicit file checks; do not assume GitHub contains these assets.
+trees_qc/inputs/	phylogeny_inputs	Inputs used for tree QC/rebuild workflows.	Verify presence and provenance before regenerating trees.
+trees_qc/start_trees/	phylogeny_start_trees	Starting trees for controlled reruns/comparisons.	Use when reproducing prior tree runs; document if absent.
+/workspace/chytrid-chs-atlas-private	nested_repo_context	Separate repo context can be confused with parent project state.	Always confirm active git root and branch before edits.
+TPX47919.1 unique-locus package	analysis_package_legacy	Older package may support locus-level context but not final current framing.	Reference as historical/legacy package only.
+Representative confirmation panel	analysis_package_current	Confirms four biology-facing endobioticum targets as biological anchors.	Use as current biological confirmation; do not claim gene-specific genomic PCR order recommendation.
